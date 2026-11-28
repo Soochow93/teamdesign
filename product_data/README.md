@@ -7,7 +7,7 @@
 - `projects/` 保存现有团建成品的拆解结果，每个时间段或服务项通过 `component_id` 关联组件。
 - `relations.json` 保存目的地、组件、成品项目之间的关系图。
 - `catalog.json` 保存字段、分类和随机组合规则。
-- `source_text/` 保存原始 PDF 的副本，便于人工回溯。原始文件夹 `productlibrary/` 与 `product/` 未改动。
+- `productlibrary/` 保存产品库 PDF 原始文件，便于人工回溯。原始项目方案文件夹 `product/` 未改动。
 
 ## 数据层级
 
