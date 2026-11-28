@@ -1,0 +1,32 @@
+{
+  "id": "comp_anji_lodging_wanda_courtyard",
+  "name": "安吉万怡酒店",
+  "destination_id": "dest_anji",
+  "category": "lodging",
+  "description": "4钻酒店，2024年全新装修，234间房，床宽约1.35米。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/安吉产品介绍.pdf",
+  "source_pages": [
+    19
+  ],
+  "status": "active",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": ""
+  },
+  "rating": "4钻",
+  "room_count": 234,
+  "opening_year": 2024,
+  "used_in_projects": [],
+  "image_candidates": [
+    "assets/components/pages/anji/page-19-01.jpg",
+    "assets/components/pages/anji/page-19-02.jpg",
+    "assets/components/pages/anji/page-19-03.jpg",
+    "assets/components/pages/anji/page-19-04.jpg",
+    "assets/components/pages/anji/page-19-05.jpg",
+    "assets/components/pages/anji/page-19-06.jpg"
+  ],
+  "image": "assets/components/pages/anji/page-19-01.jpg"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "comp_qd_lodging_wanfeng",
+  "name": "千岛湖万枫酒店",
+  "destination_id": "dest_qiandaohu",
+  "category": "lodging",
+  "description": "4钻酒店，2023年开业，151间客房，位于千岛湖镇核心区域，配备儿童乐园、健身房和泳池。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/千岛湖产品介绍.pdf",
+  "source_pages": [
+    10
+  ],
+  "status": "active",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": ""
+  },
+  "rating": "4钻",
+  "room_count": 151,
+  "opening_year": 2023,
+  "used_in_projects": [],
+  "image_candidates": [
+    "assets/components/pages/qiandaohu/page-10-01.jpg",
+    "assets/components/pages/qiandaohu/page-10-02.jpg",
+    "assets/components/pages/qiandaohu/page-10-03.jpg",
+    "assets/components/pages/qiandaohu/page-10-04.jpg",
+    "assets/components/pages/qiandaohu/page-10-05.jpg",
+    "assets/components/pages/qiandaohu/page-10-06.jpg"
+  ],
+  "image": "assets/components/pages/qiandaohu/page-10-01.jpg"
+}

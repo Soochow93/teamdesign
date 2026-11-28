@@ -1,0 +1,45 @@
+{
+  "id": "comp_project_activity_luhe_choice",
+  "name": "麓禾村营地娱乐三选一",
+  "destination_id": "dest_anji",
+  "category": "activity",
+  "description": "脚踏小火车、皮划艇、射箭、卡丁车以及蚕丝团扇、古法无患子手工皂、钓鱼等项目中按套餐选择。",
+  "source_scope": "project_only",
+  "source_pdf": null,
+  "source_pages": [],
+  "status": "active",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": ""
+  },
+  "observed_only": true,
+  "choice_rule": "按套餐或现场选择",
+  "used_in_projects": [],
+  "image_candidates": [
+    "assets/components/pages/anji/page-01-01.jpg",
+    "assets/components/pages/anji/page-02-04.jpg",
+    "assets/components/pages/anji/page-04-01.jpg",
+    "assets/components/pages/anji/page-05-04.jpg",
+    "assets/components/pages/anji/page-07-01.jpg",
+    "assets/components/pages/anji/page-08-04.jpg",
+    "assets/components/pages/anji/page-10-01.jpg",
+    "assets/components/pages/anji/page-11-04.jpg",
+    "assets/components/pages/anji/page-13-01.jpg",
+    "assets/components/pages/anji/page-14-04.jpg",
+    "assets/components/pages/anji/page-16-01.jpg",
+    "assets/components/pages/anji/page-17-04.jpg",
+    "assets/components/pages/anji/page-19-01.jpg",
+    "assets/components/pages/anji/page-20-04.jpg",
+    "assets/components/pages/anji/page-22-01.jpg",
+    "assets/components/pages/anji/page-23-04.jpg",
+    "assets/components/pages/anji/page-25-01.jpg",
+    "assets/components/pages/anji/page-28-06.jpg"
+  ],
+  "image": "assets/components/pages/anji/page-01-01.jpg",
+  "source_pdfs": [
+    "product/11.21:22 永康25人团建（莫干山）.pdf",
+    "product/11.21 50人一日游（麓禾村）.pdf"
+  ]
+}

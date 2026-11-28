@@ -1,0 +1,37 @@
+{
+  "id": "comp_anji_meal_jiaying",
+  "name": "云上草原佳盈饭店",
+  "destination_id": "dest_anji",
+  "category": "meal",
+  "description": "位于安吉县山川乡，距离云上草原游客中心约3分钟车程，旁有停车场。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/安吉产品介绍.pdf",
+  "source_pages": [
+    25
+  ],
+  "status": "active",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": ""
+  },
+  "tags": [
+    "正餐",
+    "近景区",
+    "停车方便"
+  ],
+  "used_in_projects": [
+    "proj_anji_yunshang_caoyuan_day50",
+    "proj_anji_yunshang_overnight40"
+  ],
+  "image_candidates": [
+    "assets/components/pages/anji/page-25-01.jpg",
+    "assets/components/pages/anji/page-25-02.jpg",
+    "assets/components/pages/anji/page-25-03.jpg",
+    "assets/components/pages/anji/page-25-04.jpg",
+    "assets/components/pages/anji/page-25-05.jpg",
+    "assets/components/pages/anji/page-25-06.jpg"
+  ],
+  "image": "assets/components/pages/anji/page-25-01.jpg"
+}

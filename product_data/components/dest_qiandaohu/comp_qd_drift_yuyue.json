@@ -1,0 +1,34 @@
+{
+  "id": "comp_qd_drift_yuyue",
+  "name": "鱼跃龙门漂流",
+  "destination_id": "dest_qiandaohu",
+  "category": "activity",
+  "description": "全程约3.6公里，峡谷激流与落差体验，适合寻求刺激的团队。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/千岛湖产品介绍.pdf",
+  "source_pages": [
+    9
+  ],
+  "status": "active",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": ""
+  },
+  "distance": "约3.6km",
+  "tags": [
+    "漂流",
+    "刺激"
+  ],
+  "used_in_projects": [],
+  "image_candidates": [
+    "assets/components/pages/qiandaohu/page-09-01.jpg",
+    "assets/components/pages/qiandaohu/page-09-02.jpg",
+    "assets/components/pages/qiandaohu/page-09-03.jpg",
+    "assets/components/pages/qiandaohu/page-09-04.jpg",
+    "assets/components/pages/qiandaohu/page-09-05.jpg",
+    "assets/components/pages/qiandaohu/page-09-06.jpg"
+  ],
+  "image": "assets/components/pages/qiandaohu/page-09-01.jpg"
+}

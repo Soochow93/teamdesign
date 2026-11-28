@@ -1,0 +1,37 @@
+{
+  "id": "comp_qd_cycling",
+  "name": "沿湖骑行",
+  "destination_id": "dest_qiandaohu",
+  "category": "activity",
+  "description": "教练讲解基础知识并全程领骑，经典路线单程约7.5公里，往返约15公里，可按时长与体力定制。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/千岛湖产品介绍.pdf",
+  "source_pages": [
+    1
+  ],
+  "status": "active",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": ""
+  },
+  "duration": "按路线定制",
+  "distance": "经典路线往返约15km",
+  "tags": [
+    "骑行",
+    "教练"
+  ],
+  "used_in_projects": [
+    "proj_qiandaohu_yuefu_25"
+  ],
+  "image_candidates": [
+    "assets/components/pages/qiandaohu/page-01-01.jpg",
+    "assets/components/pages/qiandaohu/page-01-02.jpg",
+    "assets/components/pages/qiandaohu/page-01-03.jpg",
+    "assets/components/pages/qiandaohu/page-01-04.jpg",
+    "assets/components/pages/qiandaohu/page-01-05.jpg",
+    "assets/components/pages/qiandaohu/page-01-06.jpg"
+  ],
+  "image": "assets/components/pages/qiandaohu/page-01-01.jpg"
+}

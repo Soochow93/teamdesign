@@ -1,0 +1,118 @@
+{
+  "id": "proj_anji_yunxiangzhi_25",
+  "name": "25人团建-安吉",
+  "destination_id": "dest_anji",
+  "source_pdf": "product/11.21:22 永康25人团建（安吉）.pdf",
+  "participants": "约25人",
+  "duration_days": 2,
+  "items": [
+    {
+      "component_id": "comp_shared_transport_charter_bus",
+      "category": "transport",
+      "role": "集合出发",
+      "source_text": "集合出发",
+      "time": "09:00-12:30",
+      "inclusion_status": "unknown",
+      "status": "observed"
+    },
+    {
+      "component_id": "comp_project_meal_anji_jia_ying",
+      "category": "meal",
+      "role": "午餐",
+      "source_text": "佳盈饭店（云上草原店）",
+      "time": "12:30-13:30",
+      "inclusion_status": "unknown",
+      "status": "observed"
+    },
+    {
+      "component_id": "comp_project_lodging_anji_yunxiangzhi",
+      "category": "lodging",
+      "role": "住宿",
+      "source_text": "入住云相知民宿",
+      "time": "13:30-次日09:00",
+      "inclusion_status": "unknown",
+      "status": "observed"
+    },
+    {
+      "component_id": "comp_project_activity_hotel_leisure",
+      "category": "activity",
+      "role": "住宿娱乐",
+      "source_text": "KTV、棋牌室、桌球、乒乓球、游戏机、娃娃机、健身器材",
+      "time": "13:30-17:00",
+      "inclusion_status": "unknown",
+      "status": "observed"
+    },
+    {
+      "component_id": "comp_anji_camp_tent_bbq",
+      "category": "bbq_camp",
+      "role": "晚餐烧烤",
+      "source_text": "安吉帐篷烧烤营地，新鲜食材自助烧烤不限量",
+      "time": "17:00-19:00",
+      "inclusion_status": "unknown",
+      "status": "observed"
+    },
+    {
+      "component_id": "comp_shared_breakfast",
+      "category": "meal",
+      "role": "早餐",
+      "source_text": "酒店早餐后出发",
+      "time": "次日09:00",
+      "inclusion_status": "unknown",
+      "status": "observed"
+    },
+    {
+      "component_id": "comp_anji_scenic_dazhu_hai",
+      "category": "scenic_experience",
+      "role": "景区游览",
+      "source_text": "游览中国大竹海景区",
+      "time": "次日09:30-11:00",
+      "inclusion_status": "unknown",
+      "status": "observed"
+    },
+    {
+      "component_id": "comp_anji_meal_shanli",
+      "category": "meal",
+      "role": "午餐",
+      "source_text": "安吉山礼私房菜（上墅旗舰店）",
+      "time": "次日11:30-12:30",
+      "inclusion_status": "unknown",
+      "status": "observed"
+    },
+    {
+      "component_id": "comp_anji_scenic_yucun",
+      "category": "scenic_experience",
+      "role": "景区游览",
+      "source_text": "游览余村景区",
+      "time": "次日13:00-14:00",
+      "inclusion_status": "unknown",
+      "status": "observed"
+    }
+  ],
+  "coverage": {
+    "transport": "present",
+    "guide": "not_mentioned",
+    "ticket": "not_mentioned",
+    "bbq_camp": "present",
+    "team_building_activity": "not_mentioned",
+    "lodging": "present",
+    "insurance": "not_mentioned"
+  },
+  "notes": [
+    "文案未明确门票、导游、保险、交通车型和价格"
+  ],
+  "duplicate_of": null,
+  "coverage_notes": {
+    "present_categories": [
+      "transport",
+      "bbq_camp",
+      "lodging"
+    ],
+    "not_mentioned_categories": [
+      "guide",
+      "ticket",
+      "team_building_activity",
+      "insurance"
+    ],
+    "pricing": "未在 PDF 文本中发现明确价格字段"
+  }
+}

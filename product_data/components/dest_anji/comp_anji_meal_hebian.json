@@ -1,0 +1,33 @@
+{
+  "id": "comp_anji_meal_hebian",
+  "name": "河边人家农家乐",
+  "destination_id": "dest_anji",
+  "category": "meal",
+  "description": "本地家常菜，现炒现做，环境一般但口味有特色。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/安吉产品介绍.pdf",
+  "source_pages": [
+    26
+  ],
+  "status": "active",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": ""
+  },
+  "tags": [
+    "农家乐",
+    "本地菜"
+  ],
+  "used_in_projects": [],
+  "image_candidates": [
+    "assets/components/pages/anji/page-26-01.jpg",
+    "assets/components/pages/anji/page-26-02.jpg",
+    "assets/components/pages/anji/page-26-03.jpg",
+    "assets/components/pages/anji/page-26-04.jpg",
+    "assets/components/pages/anji/page-26-05.jpg",
+    "assets/components/pages/anji/page-26-06.jpg"
+  ],
+  "image": "assets/components/pages/anji/page-26-01.jpg"
+}

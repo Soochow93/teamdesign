@@ -1,0 +1,36 @@
+{
+  "id": "comp_tl_scenic_yaolin",
+  "name": "瑶琳仙境",
+  "destination_id": "dest_tonglu",
+  "category": "scenic_experience",
+  "description": "大型溶洞，钟乳石、石笋和石柱景观丰富，洞内潮湿，建议穿舒适防滑鞋。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/桐庐产品介绍.pdf",
+  "source_pages": [
+    3
+  ],
+  "status": "active",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": ""
+  },
+  "duration": "建议1-2小时",
+  "tags": [
+    "溶洞",
+    "人文自然"
+  ],
+  "used_in_projects": [
+    "proj_tonglu_qingqing_25"
+  ],
+  "image_candidates": [
+    "assets/components/pages/tonglu/page-03-01.jpg",
+    "assets/components/pages/tonglu/page-03-02.jpg",
+    "assets/components/pages/tonglu/page-03-03.jpg",
+    "assets/components/pages/tonglu/page-03-04.jpg",
+    "assets/components/pages/tonglu/page-03-05.jpg",
+    "assets/components/pages/tonglu/page-03-06.jpg"
+  ],
+  "image": "assets/components/pages/tonglu/page-03-01.jpg"
+}

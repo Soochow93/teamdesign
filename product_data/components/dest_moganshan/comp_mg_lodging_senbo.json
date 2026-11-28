@@ -1,0 +1,32 @@
+{
+  "id": "comp_mg_lodging_senbo",
+  "name": "莫干山开元森泊度假酒店",
+  "destination_id": "dest_moganshan",
+  "category": "lodging",
+  "description": "5钻酒店，2019年开业，1045间房，配套开元森泊乐园。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/莫干山产品介绍.pdf",
+  "source_pages": [
+    9
+  ],
+  "status": "active",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": ""
+  },
+  "rating": "5钻",
+  "room_count": 1045,
+  "opening_year": 2019,
+  "used_in_projects": [],
+  "image_candidates": [
+    "assets/components/pages/moganshan/page-09-01.jpg",
+    "assets/components/pages/moganshan/page-09-02.jpg",
+    "assets/components/pages/moganshan/page-09-03.jpg",
+    "assets/components/pages/moganshan/page-09-04.jpg",
+    "assets/components/pages/moganshan/page-09-05.jpg",
+    "assets/components/pages/moganshan/page-09-06.jpg"
+  ],
+  "image": "assets/components/pages/moganshan/page-09-01.jpg"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "comp_anji_meal_dashenjia",
+  "name": "安吉·大婶家院子餐厅",
+  "destination_id": "dest_anji",
+  "category": "meal",
+  "description": "小院餐厅和私房菜，适合作为团队用餐。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/安吉产品介绍.pdf",
+  "source_pages": [
+    27
+  ],
+  "status": "active",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": ""
+  },
+  "tags": [
+    "私房菜",
+    "小院"
+  ],
+  "used_in_projects": [],
+  "image_candidates": [
+    "assets/components/pages/anji/page-27-01.jpg",
+    "assets/components/pages/anji/page-27-02.jpg",
+    "assets/components/pages/anji/page-27-03.jpg",
+    "assets/components/pages/anji/page-27-04.jpg",
+    "assets/components/pages/anji/page-27-05.jpg",
+    "assets/components/pages/anji/page-27-06.jpg"
+  ],
+  "image": "assets/components/pages/anji/page-27-01.jpg"
+}

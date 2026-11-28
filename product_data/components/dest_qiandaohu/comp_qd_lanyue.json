@@ -1,0 +1,35 @@
+{
+  "id": "comp_qd_lanyue",
+  "name": "揽月秘境",
+  "destination_id": "dest_qiandaohu",
+  "category": "scenic_experience",
+  "description": "雨林、复古小火车、湖畔花海、孔雀园、萌宠乐园等组合体验。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/千岛湖产品介绍.pdf",
+  "source_pages": [
+    3
+  ],
+  "status": "active",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": ""
+  },
+  "duration": "未提供",
+  "tags": [
+    "小火车",
+    "雨林",
+    "亲子"
+  ],
+  "used_in_projects": [],
+  "image_candidates": [
+    "assets/components/pages/qiandaohu/page-03-01.jpg",
+    "assets/components/pages/qiandaohu/page-03-02.jpg",
+    "assets/components/pages/qiandaohu/page-03-03.jpg",
+    "assets/components/pages/qiandaohu/page-03-04.jpg",
+    "assets/components/pages/qiandaohu/page-03-05.jpg",
+    "assets/components/pages/qiandaohu/page-03-06.jpg"
+  ],
+  "image": "assets/components/pages/qiandaohu/page-03-01.jpg"
+}

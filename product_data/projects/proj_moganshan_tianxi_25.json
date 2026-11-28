@@ -1,0 +1,109 @@
+{
+  "id": "proj_moganshan_tianxi_25",
+  "name": "25人团建-莫干山",
+  "destination_id": "dest_moganshan",
+  "source_pdf": "product/11.21:22 永康25人团建（莫干山）.pdf",
+  "participants": "约25人",
+  "duration_days": 2,
+  "items": [
+    {
+      "component_id": "comp_shared_transport_charter_bus",
+      "category": "transport",
+      "role": "集合出发",
+      "source_text": "集合出发",
+      "time": "09:00-12:00",
+      "inclusion_status": "unknown",
+      "status": "observed"
+    },
+    {
+      "component_id": "comp_project_meal_moganshan_local",
+      "category": "meal",
+      "role": "午餐",
+      "source_text": "莫干山本地特色菜",
+      "time": "12:00-13:00",
+      "inclusion_status": "unknown",
+      "status": "observed"
+    },
+    {
+      "component_id": "comp_project_camp_luhe",
+      "category": "camp",
+      "role": "营地套票",
+      "source_text": "麓禾村“山野躺平”套票，含小火车、皮划艇、射箭、卡丁车、手工体验或钓鱼三选一、西式咖啡和仓储式烧烤",
+      "time": "13:00-17:00",
+      "inclusion_status": "unknown",
+      "status": "observed"
+    },
+    {
+      "component_id": "comp_project_meal_moganshan_luhe_bbq",
+      "category": "bbq_camp",
+      "role": "烧烤",
+      "source_text": "麓禾村仓储式烧烤",
+      "time": "13:00-17:00",
+      "inclusion_status": "unknown",
+      "status": "observed"
+    },
+    {
+      "component_id": "comp_project_lodging_moganshan_tianxi",
+      "category": "lodging",
+      "role": "住宿",
+      "source_text": "入住莫干山天溪星空度假美宿，14房22张床",
+      "time": "17:00-次日09:00",
+      "inclusion_status": "unknown",
+      "status": "observed"
+    },
+    {
+      "component_id": "comp_project_activity_hotel_leisure",
+      "category": "activity",
+      "role": "住宿娱乐",
+      "source_text": "台球、乒乓球、棋牌室、桌面足球、KTV",
+      "time": "19:00-次日09:00",
+      "inclusion_status": "unknown",
+      "status": "observed"
+    },
+    {
+      "component_id": "comp_project_meal_moganshan_local",
+      "category": "meal",
+      "role": "午餐",
+      "source_text": "莫干山本地特色菜",
+      "time": "次日11:30-12:30",
+      "inclusion_status": "unknown",
+      "status": "observed"
+    },
+    {
+      "component_id": "comp_mg_scenic_yucun",
+      "category": "scenic_experience",
+      "role": "景区游览",
+      "source_text": "游览庾村景区",
+      "time": "次日12:30-13:30",
+      "inclusion_status": "unknown",
+      "status": "observed"
+    }
+  ],
+  "coverage": {
+    "transport": "present",
+    "guide": "not_mentioned",
+    "ticket": "not_mentioned",
+    "bbq_camp": "present",
+    "team_building_activity": "not_mentioned",
+    "lodging": "present",
+    "insurance": "not_mentioned"
+  },
+  "notes": [
+    "项目使用的麓禾村资料未出现在莫干山产品库 PDF 中，保留为项目观察组件"
+  ],
+  "duplicate_of": null,
+  "coverage_notes": {
+    "present_categories": [
+      "transport",
+      "bbq_camp",
+      "lodging"
+    ],
+    "not_mentioned_categories": [
+      "guide",
+      "ticket",
+      "team_building_activity",
+      "insurance"
+    ],
+    "pricing": "未在 PDF 文本中发现明确价格字段"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "comp_mg_scenic_nanxun",
+  "name": "南浔古镇",
+  "destination_id": "dest_moganshan",
+  "category": "scenic_experience",
+  "description": "5A古镇，部分景点免费，含通津桥、百间楼等，另有付费小景点、摇橹船、评弹和水上巴士。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/莫干山产品介绍.pdf",
+  "source_pages": [
+    2,
+    3
+  ],
+  "status": "active",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": ""
+  },
+  "duration": "建议2-6小时",
+  "tags": [
+    "古镇",
+    "人文",
+    "水乡"
+  ],
+  "used_in_projects": [],
+  "image_candidates": [
+    "assets/components/pages/moganshan/page-02-01.jpg",
+    "assets/components/pages/moganshan/page-02-02.jpg",
+    "assets/components/pages/moganshan/page-02-03.jpg",
+    "assets/components/pages/moganshan/page-02-04.jpg",
+    "assets/components/pages/moganshan/page-02-05.jpg",
+    "assets/components/pages/moganshan/page-02-06.jpg",
+    "assets/components/pages/moganshan/page-03-01.jpg",
+    "assets/components/pages/moganshan/page-03-02.jpg",
+    "assets/components/pages/moganshan/page-03-03.jpg",
+    "assets/components/pages/moganshan/page-03-04.jpg",
+    "assets/components/pages/moganshan/page-03-05.jpg",
+    "assets/components/pages/moganshan/page-03-06.jpg"
+  ],
+  "image": "assets/components/pages/moganshan/page-02-01.jpg"
+}

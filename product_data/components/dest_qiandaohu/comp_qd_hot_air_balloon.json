@@ -1,0 +1,34 @@
+{
+  "id": "comp_qd_hot_air_balloon",
+  "name": "理想花园热气球",
+  "destination_id": "dest_qiandaohu",
+  "category": "activity",
+  "description": "根据天气飞行约60-100米，飞行时间约8-10分钟，单热气球乘坐2-8人。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/千岛湖产品介绍.pdf",
+  "source_pages": [
+    5
+  ],
+  "status": "active",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": ""
+  },
+  "duration": "约1-2小时含等待",
+  "tags": [
+    "热气球",
+    "观景"
+  ],
+  "used_in_projects": [],
+  "image_candidates": [
+    "assets/components/pages/qiandaohu/page-05-01.jpg",
+    "assets/components/pages/qiandaohu/page-05-02.jpg",
+    "assets/components/pages/qiandaohu/page-05-03.jpg",
+    "assets/components/pages/qiandaohu/page-05-04.jpg",
+    "assets/components/pages/qiandaohu/page-05-05.jpg",
+    "assets/components/pages/qiandaohu/page-05-06.jpg"
+  ],
+  "image": "assets/components/pages/qiandaohu/page-05-01.jpg"
+}

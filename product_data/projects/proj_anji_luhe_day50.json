@@ -1,0 +1,82 @@
+{
+  "id": "proj_anji_luhe_day50",
+  "name": "50人一日游-麓禾村",
+  "destination_id": "dest_anji",
+  "source_pdf": "product/11.21 50人一日游（麓禾村）.pdf",
+  "participants": "约50人",
+  "duration_days": 1,
+  "items": [
+    {
+      "component_id": "comp_shared_transport_charter_bus",
+      "category": "transport",
+      "role": "集合出发",
+      "source_text": "集合出发麓禾村营地",
+      "time": "08:00-09:30",
+      "inclusion_status": "unknown",
+      "status": "observed"
+    },
+    {
+      "component_id": "comp_shared_team_lawn_collaboration",
+      "category": "team_building_activity",
+      "role": "开场团建",
+      "source_text": "草坪协作类团建游戏，破冰+分组+协作类游戏3个",
+      "time": "09:30-11:00",
+      "inclusion_status": "included",
+      "status": "observed"
+    },
+    {
+      "component_id": "comp_project_meal_luhe_bbq_or_roast",
+      "category": "meal",
+      "role": "午餐",
+      "source_text": "麓禾村仓储式烧烤或者烤肉2选1",
+      "time": "11:00-12:00",
+      "inclusion_status": "unknown",
+      "status": "observed"
+    },
+    {
+      "component_id": "comp_project_camp_luhe",
+      "category": "camp",
+      "role": "营地游玩",
+      "source_text": "脚踏小火车、皮划艇、射箭、卡丁车、手工体验或钓鱼三选一、西式咖啡",
+      "time": "12:00-15:00",
+      "inclusion_status": "unknown",
+      "status": "observed"
+    },
+    {
+      "component_id": "comp_project_activity_luhe_offroad",
+      "category": "activity",
+      "role": "附加项目",
+      "source_text": "额外安排5km越野车，两人一台车",
+      "time": "12:00-15:00",
+      "inclusion_status": "unknown",
+      "status": "observed"
+    }
+  ],
+  "coverage": {
+    "transport": "present",
+    "guide": "not_mentioned",
+    "ticket": "not_mentioned",
+    "bbq_camp": "not_mentioned",
+    "team_building_activity": "present",
+    "lodging": "not_mentioned",
+    "insurance": "not_mentioned"
+  },
+  "notes": [
+    "麓禾村不在现有目的地产品库 PDF 中，作为项目观察组件保存"
+  ],
+  "duplicate_of": null,
+  "coverage_notes": {
+    "present_categories": [
+      "transport",
+      "team_building_activity"
+    ],
+    "not_mentioned_categories": [
+      "guide",
+      "ticket",
+      "bbq_camp",
+      "lodging",
+      "insurance"
+    ],
+    "pricing": "未在 PDF 文本中发现明确价格字段"
+  }
+}

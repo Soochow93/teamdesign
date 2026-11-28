@@ -1,0 +1,109 @@
+{
+  "id": "proj_tonglu_qingqing_25",
+  "name": "25人团建-桐庐",
+  "destination_id": "dest_tonglu",
+  "source_pdf": "product/11.21:22 永康25人团建（桐庐）.pdf",
+  "participants": "约25人",
+  "duration_days": 2,
+  "items": [
+    {
+      "component_id": "comp_shared_transport_charter_bus",
+      "category": "transport",
+      "role": "集合出发",
+      "source_text": "集合出发",
+      "time": "09:00-11:30",
+      "inclusion_status": "unknown",
+      "status": "observed"
+    },
+    {
+      "component_id": "comp_project_meal_tonglu_qixili",
+      "category": "meal",
+      "role": "午餐",
+      "source_text": "桐庐栖溪里江景餐厅用餐",
+      "time": "11:30-12:30",
+      "inclusion_status": "unknown",
+      "status": "observed"
+    },
+    {
+      "component_id": "comp_tl_scenic_yaolin",
+      "category": "scenic_experience",
+      "role": "景区游览",
+      "source_text": "瑶琳仙境",
+      "time": "12:30-14:00",
+      "inclusion_status": "unknown",
+      "status": "observed"
+    },
+    {
+      "component_id": "comp_project_lodging_tonglu_qingqing",
+      "category": "lodging",
+      "role": "住宿",
+      "source_text": "入住桐庐青清别院民宿",
+      "time": "14:30-次日09:00",
+      "inclusion_status": "unknown",
+      "status": "observed"
+    },
+    {
+      "component_id": "comp_project_activity_hotel_leisure",
+      "category": "activity",
+      "role": "住宿娱乐",
+      "source_text": "KTV、棋牌室、桌球、游戏机、儿童游乐、开放休闲区和草坪",
+      "time": "14:30-17:00",
+      "inclusion_status": "unknown",
+      "status": "observed"
+    },
+    {
+      "component_id": "comp_project_meal_tonglu_wujia",
+      "category": "meal",
+      "role": "晚餐",
+      "source_text": "桐庐吴家山庭别苑餐厅晚餐",
+      "time": "17:00-18:30",
+      "inclusion_status": "unknown",
+      "status": "observed"
+    },
+    {
+      "component_id": "comp_tl_activity_maling",
+      "category": "activity",
+      "role": "第二天活动",
+      "source_text": "马岭古道及古村落，含石舍村、茆坪村、邵家、蟹坑口村和芦茨村",
+      "time": "次日10:00-12:00",
+      "inclusion_status": "unknown",
+      "status": "observed"
+    },
+    {
+      "component_id": "comp_project_meal_tonglu_tongluren",
+      "category": "meal",
+      "role": "返程午餐",
+      "source_text": "桐庐同路人餐厅阳光店",
+      "time": "次日12:30-13:30",
+      "inclusion_status": "unknown",
+      "status": "observed"
+    }
+  ],
+  "coverage": {
+    "transport": "present",
+    "guide": "not_mentioned",
+    "ticket": "not_mentioned",
+    "bbq_camp": "not_mentioned",
+    "team_building_activity": "not_mentioned",
+    "lodging": "present",
+    "insurance": "not_mentioned"
+  },
+  "notes": [
+    "文案未明确门票、导游、保险、交通车型和价格"
+  ],
+  "duplicate_of": null,
+  "coverage_notes": {
+    "present_categories": [
+      "transport",
+      "lodging"
+    ],
+    "not_mentioned_categories": [
+      "guide",
+      "ticket",
+      "bbq_camp",
+      "team_building_activity",
+      "insurance"
+    ],
+    "pricing": "未在 PDF 文本中发现明确价格字段"
+  }
+}

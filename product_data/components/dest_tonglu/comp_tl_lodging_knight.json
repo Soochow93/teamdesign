@@ -1,0 +1,32 @@
+{
+  "id": "comp_tl_lodging_knight",
+  "name": "桐庐骑士酒店",
+  "destination_id": "dest_tonglu",
+  "category": "lodging",
+  "description": "3钻酒店，2024年开业，134间房，靠近瑶琳仙境和心跳乐园。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/桐庐产品介绍.pdf",
+  "source_pages": [
+    10
+  ],
+  "status": "active",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": ""
+  },
+  "rating": "3钻",
+  "room_count": 134,
+  "opening_year": 2024,
+  "used_in_projects": [],
+  "image_candidates": [
+    "assets/components/pages/tonglu/page-10-01.jpg",
+    "assets/components/pages/tonglu/page-10-02.jpg",
+    "assets/components/pages/tonglu/page-10-03.jpg",
+    "assets/components/pages/tonglu/page-10-04.jpg",
+    "assets/components/pages/tonglu/page-10-05.jpg",
+    "assets/components/pages/tonglu/page-10-06.jpg"
+  ],
+  "image": "assets/components/pages/tonglu/page-10-01.jpg"
+}

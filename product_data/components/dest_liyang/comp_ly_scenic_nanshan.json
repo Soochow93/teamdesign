@@ -1,0 +1,35 @@
+{
+  "id": "comp_ly_scenic_nanshan",
+  "name": "南山竹海",
+  "destination_id": "dest_liyang",
+  "category": "scenic_experience",
+  "description": "万亩竹海，含小火车、地面缆车、熊猫馆、鸡鸣村舞狮和架空索道吴越第一峰。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/溧阳产品介绍.pdf",
+  "source_pages": [
+    1
+  ],
+  "status": "active",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": ""
+  },
+  "duration": "建议3-4小时",
+  "tags": [
+    "竹海",
+    "小火车",
+    "索道"
+  ],
+  "used_in_projects": [],
+  "image_candidates": [
+    "assets/components/pages/liyang/page-01-01.jpg",
+    "assets/components/pages/liyang/page-01-02.jpg",
+    "assets/components/pages/liyang/page-01-03.jpg",
+    "assets/components/pages/liyang/page-01-04.jpg",
+    "assets/components/pages/liyang/page-01-05.jpg",
+    "assets/components/pages/liyang/page-01-06.jpg"
+  ],
+  "image": "assets/components/pages/liyang/page-01-01.jpg"
+}

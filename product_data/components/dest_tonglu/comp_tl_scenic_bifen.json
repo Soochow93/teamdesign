@@ -1,0 +1,34 @@
+{
+  "id": "comp_tl_scenic_bifen",
+  "name": "桐庐分水妙笔智慧乐园",
+  "destination_id": "dest_tonglu",
+  "category": "scenic_experience",
+  "description": "制笔研学流程包括妙笔乐园、中国钢笔画展馆、高科技软笔书法和制笔体验，钢笔可激光刻名。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/桐庐产品介绍.pdf",
+  "source_pages": [
+    5
+  ],
+  "status": "active",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": ""
+  },
+  "duration": "建议2-3小时",
+  "tags": [
+    "研学",
+    "手工体验"
+  ],
+  "used_in_projects": [],
+  "image_candidates": [
+    "assets/components/pages/tonglu/page-05-01.jpg",
+    "assets/components/pages/tonglu/page-05-02.jpg",
+    "assets/components/pages/tonglu/page-05-03.jpg",
+    "assets/components/pages/tonglu/page-05-04.jpg",
+    "assets/components/pages/tonglu/page-05-05.jpg",
+    "assets/components/pages/tonglu/page-05-06.jpg"
+  ],
+  "image": "assets/components/pages/tonglu/page-05-01.jpg"
+}

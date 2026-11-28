@@ -1,0 +1,32 @@
+{
+  "id": "comp_anji_lodging_shimao",
+  "name": "安吉世贸大酒店",
+  "destination_id": "dest_anji",
+  "category": "lodging",
+  "description": "4钻酒店，2022年开业，133间房，团队入住云端豪华房型。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/安吉产品介绍.pdf",
+  "source_pages": [
+    19
+  ],
+  "status": "active",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": ""
+  },
+  "rating": "4钻",
+  "room_count": 133,
+  "opening_year": 2022,
+  "used_in_projects": [],
+  "image_candidates": [
+    "assets/components/pages/anji/page-19-01.jpg",
+    "assets/components/pages/anji/page-19-02.jpg",
+    "assets/components/pages/anji/page-19-03.jpg",
+    "assets/components/pages/anji/page-19-04.jpg",
+    "assets/components/pages/anji/page-19-05.jpg",
+    "assets/components/pages/anji/page-19-06.jpg"
+  ],
+  "image": "assets/components/pages/anji/page-19-01.jpg"
+}

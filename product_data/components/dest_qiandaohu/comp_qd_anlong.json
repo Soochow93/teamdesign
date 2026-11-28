@@ -1,0 +1,35 @@
+{
+  "id": "comp_qd_anlong",
+  "name": "进贤湾游船及安龙漫岛",
+  "destination_id": "dest_qiandaohu",
+  "category": "scenic_experience",
+  "description": "游船约45分钟，岛上约45分钟，包含秘林仙境、栖水花廊、萌兔之家、飞鸟雀林等小景点。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/千岛湖产品介绍.pdf",
+  "source_pages": [
+    4
+  ],
+  "status": "active",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": ""
+  },
+  "duration": "约1.5小时",
+  "tags": [
+    "游船",
+    "徒步",
+    "亲子"
+  ],
+  "used_in_projects": [],
+  "image_candidates": [
+    "assets/components/pages/qiandaohu/page-04-01.jpg",
+    "assets/components/pages/qiandaohu/page-04-02.jpg",
+    "assets/components/pages/qiandaohu/page-04-03.jpg",
+    "assets/components/pages/qiandaohu/page-04-04.jpg",
+    "assets/components/pages/qiandaohu/page-04-05.jpg",
+    "assets/components/pages/qiandaohu/page-04-06.jpg"
+  ],
+  "image": "assets/components/pages/qiandaohu/page-04-01.jpg"
+}

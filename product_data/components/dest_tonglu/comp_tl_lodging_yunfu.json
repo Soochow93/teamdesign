@@ -1,0 +1,32 @@
+{
+  "id": "comp_tl_lodging_yunfu",
+  "name": "桐庐云浮山月轻奢度假美宿",
+  "destination_id": "dest_tonglu",
+  "category": "lodging",
+  "description": "3星民宿，2024年开业，12标3大，配备KTV、棋牌室、泳池、桌游和餐厅。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/桐庐产品介绍.pdf",
+  "source_pages": [
+    12
+  ],
+  "status": "active",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": ""
+  },
+  "rating": "3星民宿",
+  "room_count": 15,
+  "opening_year": 2024,
+  "used_in_projects": [],
+  "image_candidates": [
+    "assets/components/pages/tonglu/page-12-01.jpg",
+    "assets/components/pages/tonglu/page-12-02.jpg",
+    "assets/components/pages/tonglu/page-12-03.jpg",
+    "assets/components/pages/tonglu/page-12-04.jpg",
+    "assets/components/pages/tonglu/page-12-05.jpg",
+    "assets/components/pages/tonglu/page-12-06.jpg"
+  ],
+  "image": "assets/components/pages/tonglu/page-12-01.jpg"
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-11-26",
+  "purpose": "将景区产品库拆分为可组合的原子产品，并建立目的地与成品团建项目的关联关系。",
+  "counts": {
+    "destinations": 6,
+    "components": 161,
+    "projects": 9,
+    "duplicate_projects": 1
+  },
+  "categories": {
+    "transport": "交通",
+    "guide": "导游",
+    "ticket": "门票",
+    "bbq_camp": "烧烤/营地",
+    "team_building_activity": "团建活动",
+    "activity": "活动",
+    "scenic_experience": "景区体验",
+    "lodging": "住宿",
+    "meal": "餐饮",
+    "insurance": "保险",
+    "wellness": "温泉/康养",
+    "camp": "营地"
+  },
+  "directories": {
+    "destinations": "destinations/",
+    "components": "components/",
+    "projects": "projects/",
+    "source_text": "source_text/",
+    "relations": "relations.json"
+  },
+  "random_combination_rules": [
+    "同一成品项目默认选择一个 destination_id，再从该目的地组件池选择景区体验、活动、餐饮、住宿、营地和团建活动。",
+    "交通、保险、导游属于跨目的地通用组件，需根据出发地、人数、服务范围和日期补全。",
+    "同一时间段不可安排两个互斥活动，活动时长总和需落在当天可用时段内。",
+    "漂流、滑雪、水上乐园、温泉和部分户外项目按季节或天气校验。",
+    "票务组件与景区体验组件分开存放，生成成品时需明确“门票是否包含、哪些项目自费”。",
+    "住宿需根据房量、床位和团队人数校验，住宿娱乐设施可以作为附属活动。",
+    "duplicate_of 非空的项目只作为历史来源记录，随机组合时不重复计入样本。"
+  ]
+}

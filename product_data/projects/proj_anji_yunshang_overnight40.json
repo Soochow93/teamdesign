@@ -1,0 +1,100 @@
+{
+  "id": "proj_anji_yunshang_overnight40",
+  "name": "40人团建-安吉宁波出发",
+  "destination_id": "dest_anji",
+  "source_pdf": "product/11.21:22 40人团建 宁波出发.pdf",
+  "participants": "约40人",
+  "duration_days": 2,
+  "items": [
+    {
+      "component_id": "comp_shared_transport_charter_bus",
+      "category": "transport",
+      "role": "集合出发",
+      "source_text": "集合出发",
+      "time": "09:00-12:30",
+      "inclusion_status": "unknown",
+      "status": "observed"
+    },
+    {
+      "component_id": "comp_anji_meal_alujia",
+      "category": "meal",
+      "role": "午餐",
+      "source_text": "舌尖上的安吉·阿露佳餐厅",
+      "time": "12:30-13:30",
+      "inclusion_status": "unknown",
+      "status": "observed"
+    },
+    {
+      "component_id": "comp_anji_lodging_yunshang_yunxi",
+      "category": "lodging",
+      "role": "住宿",
+      "source_text": "入住云上云溪酒店（3钻）",
+      "time": "14:00-次日09:00",
+      "inclusion_status": "included",
+      "status": "observed"
+    },
+    {
+      "component_id": "comp_project_activity_hotel_leisure",
+      "category": "activity",
+      "role": "住宿娱乐",
+      "source_text": "民宿内娱乐活动，自行玩耍",
+      "time": "14:00-17:00",
+      "inclusion_status": "unknown",
+      "status": "observed"
+    },
+    {
+      "component_id": "comp_anji_meal_jiaying",
+      "category": "meal",
+      "role": "晚餐",
+      "source_text": "云上草原佳盈饭店",
+      "time": "17:30-18:30",
+      "inclusion_status": "unknown",
+      "status": "observed"
+    },
+    {
+      "component_id": "comp_shared_breakfast",
+      "category": "meal",
+      "role": "早餐",
+      "source_text": "酒店早餐后出发",
+      "time": "次日09:00",
+      "inclusion_status": "included",
+      "status": "observed"
+    },
+    {
+      "component_id": "comp_anji_scenic_yunshang_caoyuan",
+      "category": "scenic_experience",
+      "role": "第二天游览",
+      "source_text": "游览云上草原，午餐自理",
+      "time": "次日09:30-16:00",
+      "inclusion_status": "unknown",
+      "status": "observed"
+    }
+  ],
+  "coverage": {
+    "transport": "present",
+    "guide": "not_mentioned",
+    "ticket": "not_mentioned",
+    "bbq_camp": "not_mentioned",
+    "team_building_activity": "not_mentioned",
+    "lodging": "present",
+    "insurance": "not_mentioned"
+  },
+  "notes": [
+    "文案未明确门票、导游、保险、交通车型和价格"
+  ],
+  "duplicate_of": null,
+  "coverage_notes": {
+    "present_categories": [
+      "transport",
+      "lodging"
+    ],
+    "not_mentioned_categories": [
+      "guide",
+      "ticket",
+      "bbq_camp",
+      "team_building_activity",
+      "insurance"
+    ],
+    "pricing": "未在 PDF 文本中发现明确价格字段"
+  }
+}

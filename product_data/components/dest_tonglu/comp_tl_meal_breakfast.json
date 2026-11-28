@@ -1,0 +1,32 @@
+{
+  "id": "comp_tl_meal_breakfast",
+  "name": "桐庐早餐推荐",
+  "destination_id": "dest_tonglu",
+  "category": "meal",
+  "description": "杨梅山小笼包、毕浦小笼包、强哥葱油饼、桐庐米粿。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/桐庐产品介绍.pdf",
+  "source_pages": [
+    12
+  ],
+  "status": "active",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": ""
+  },
+  "tags": [
+    "早餐"
+  ],
+  "used_in_projects": [],
+  "image_candidates": [
+    "assets/components/pages/tonglu/page-12-01.jpg",
+    "assets/components/pages/tonglu/page-12-02.jpg",
+    "assets/components/pages/tonglu/page-12-03.jpg",
+    "assets/components/pages/tonglu/page-12-04.jpg",
+    "assets/components/pages/tonglu/page-12-05.jpg",
+    "assets/components/pages/tonglu/page-12-06.jpg"
+  ],
+  "image": "assets/components/pages/tonglu/page-12-01.jpg"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "comp_anji_lodging_meilin",
+  "name": "安吉美林大酒店",
+  "destination_id": "dest_anji",
+  "category": "lodging",
+  "description": "4钻酒店，2015年开业，144间房，性价比高，位于安吉县城。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/安吉产品介绍.pdf",
+  "source_pages": [
+    20,
+    23
+  ],
+  "status": "active",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": ""
+  },
+  "rating": "4钻",
+  "room_count": 144,
+  "opening_year": 2015,
+  "used_in_projects": [],
+  "image_candidates": [
+    "assets/components/pages/anji/page-20-01.jpg",
+    "assets/components/pages/anji/page-20-02.jpg",
+    "assets/components/pages/anji/page-20-03.jpg",
+    "assets/components/pages/anji/page-20-04.jpg",
+    "assets/components/pages/anji/page-20-05.jpg",
+    "assets/components/pages/anji/page-20-06.jpg",
+    "assets/components/pages/anji/page-23-01.jpg",
+    "assets/components/pages/anji/page-23-02.jpg",
+    "assets/components/pages/anji/page-23-03.jpg",
+    "assets/components/pages/anji/page-23-04.jpg",
+    "assets/components/pages/anji/page-23-05.jpg",
+    "assets/components/pages/anji/page-23-06.jpg"
+  ],
+  "image": "assets/components/pages/anji/page-20-01.jpg"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "comp_project_meal_anji_jia_ying",
+  "name": "佳盈饭店云上草原店",
+  "destination_id": "dest_anji",
+  "category": "meal",
+  "description": "项目中安排的佳盈饭店云上草原店用餐，来源项目文案中写作佳盈饭店或云上草原佳盈饭店。",
+  "source_scope": "project_only",
+  "source_pdf": null,
+  "source_pages": [],
+  "status": "active",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": ""
+  },
+  "observed_only": true,
+  "used_in_projects": [
+    "proj_anji_yunxiangzhi_25"
+  ],
+  "image_candidates": [
+    "assets/components/pages/anji/page-01-01.jpg",
+    "assets/components/pages/anji/page-02-04.jpg",
+    "assets/components/pages/anji/page-04-01.jpg",
+    "assets/components/pages/anji/page-05-04.jpg",
+    "assets/components/pages/anji/page-07-01.jpg",
+    "assets/components/pages/anji/page-08-04.jpg",
+    "assets/components/pages/anji/page-10-01.jpg",
+    "assets/components/pages/anji/page-11-04.jpg",
+    "assets/components/pages/anji/page-13-01.jpg",
+    "assets/components/pages/anji/page-14-04.jpg",
+    "assets/components/pages/anji/page-16-01.jpg",
+    "assets/components/pages/anji/page-17-04.jpg",
+    "assets/components/pages/anji/page-19-01.jpg",
+    "assets/components/pages/anji/page-20-04.jpg",
+    "assets/components/pages/anji/page-22-01.jpg",
+    "assets/components/pages/anji/page-23-04.jpg",
+    "assets/components/pages/anji/page-25-01.jpg",
+    "assets/components/pages/anji/page-28-06.jpg"
+  ],
+  "image": "assets/components/pages/anji/page-01-01.jpg"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "comp_mg_meal_dongdafang",
+  "name": "德清东大方田博园店",
+  "destination_id": "dest_moganshan",
+  "category": "meal",
+  "description": "德清本地连锁餐厅。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/莫干山产品介绍.pdf",
+  "source_pages": [
+    9
+  ],
+  "status": "active",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": ""
+  },
+  "tags": [
+    "正餐"
+  ],
+  "used_in_projects": [],
+  "image_candidates": [
+    "assets/components/pages/moganshan/page-09-01.jpg",
+    "assets/components/pages/moganshan/page-09-02.jpg",
+    "assets/components/pages/moganshan/page-09-03.jpg",
+    "assets/components/pages/moganshan/page-09-04.jpg",
+    "assets/components/pages/moganshan/page-09-05.jpg",
+    "assets/components/pages/moganshan/page-09-06.jpg"
+  ],
+  "image": "assets/components/pages/moganshan/page-09-01.jpg"
+}

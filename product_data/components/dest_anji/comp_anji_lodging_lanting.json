@@ -1,0 +1,32 @@
+{
+  "id": "comp_anji_lodging_lanting",
+  "name": "兰亭溪畔民宿",
+  "destination_id": "dest_anji",
+  "category": "lodging",
+  "description": "2021年开业，22间房44张床，配备泳池、桌球、乒乓球、KTV和棋牌室。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/安吉产品介绍.pdf",
+  "source_pages": [
+    22
+  ],
+  "status": "active",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": ""
+  },
+  "room_count": 22,
+  "beds": 44,
+  "opening_year": 2021,
+  "used_in_projects": [],
+  "image_candidates": [
+    "assets/components/pages/anji/page-22-01.jpg",
+    "assets/components/pages/anji/page-22-02.jpg",
+    "assets/components/pages/anji/page-22-03.jpg",
+    "assets/components/pages/anji/page-22-04.jpg",
+    "assets/components/pages/anji/page-22-05.jpg",
+    "assets/components/pages/anji/page-22-06.jpg"
+  ],
+  "image": "assets/components/pages/anji/page-22-01.jpg"
+}

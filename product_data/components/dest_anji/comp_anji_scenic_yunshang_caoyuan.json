@@ -1,0 +1,51 @@
+{
+  "id": "comp_anji_scenic_yunshang_caoyuan",
+  "name": "云上草原景区",
+  "destination_id": "dest_anji",
+  "category": "scenic_experience",
+  "description": "海拔1168米，乘索道上山，分为高山草原、悬崖心跳乐园和仙侠小镇。高山草原含休闲项目，悬崖乐园含刺激项目，仙侠小镇适合古风拍照、表演和 NPC 互动。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/安吉产品介绍.pdf",
+  "source_pages": [
+    1,
+    2
+  ],
+  "status": "active",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": ""
+  },
+  "duration": "建议按半日或一日安排",
+  "season": [
+    "春秋",
+    "冬季滑雪",
+    "仙侠镇夜游"
+  ],
+  "tags": [
+    "自然风光",
+    "高空刺激",
+    "古风拍照",
+    "索道"
+  ],
+  "used_in_projects": [
+    "proj_anji_yunshang_caoyuan_day50",
+    "proj_anji_yunshang_overnight40"
+  ],
+  "image_candidates": [
+    "assets/components/pages/anji/page-01-01.jpg",
+    "assets/components/pages/anji/page-01-02.jpg",
+    "assets/components/pages/anji/page-01-03.jpg",
+    "assets/components/pages/anji/page-01-04.jpg",
+    "assets/components/pages/anji/page-01-05.jpg",
+    "assets/components/pages/anji/page-01-06.jpg",
+    "assets/components/pages/anji/page-02-01.jpg",
+    "assets/components/pages/anji/page-02-02.jpg",
+    "assets/components/pages/anji/page-02-03.jpg",
+    "assets/components/pages/anji/page-02-04.jpg",
+    "assets/components/pages/anji/page-02-05.jpg",
+    "assets/components/pages/anji/page-02-06.jpg"
+  ],
+  "image": "assets/components/pages/anji/page-01-01.jpg"
+}

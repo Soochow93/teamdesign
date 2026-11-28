@@ -1,0 +1,39 @@
+{
+  "id": "comp_anji_lodging_jiale_bi",
+  "name": "开元嘉乐比度假酒店",
+  "destination_id": "dest_anji",
+  "category": "lodging",
+  "description": "5钻酒店，2022年开业，151间房，配备 KTV、棋牌室、健身房、泳池、会议室、宴会厅和嘉乐比乐园，冬季开放小山汤泉。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/安吉产品介绍.pdf",
+  "source_pages": [
+    15,
+    16
+  ],
+  "status": "active",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": ""
+  },
+  "rating": "5钻",
+  "room_count": 151,
+  "opening_year": 2022,
+  "used_in_projects": [],
+  "image_candidates": [
+    "assets/components/pages/anji/page-15-01.jpg",
+    "assets/components/pages/anji/page-15-02.jpg",
+    "assets/components/pages/anji/page-15-03.jpg",
+    "assets/components/pages/anji/page-15-04.jpg",
+    "assets/components/pages/anji/page-15-05.jpg",
+    "assets/components/pages/anji/page-15-06.jpg",
+    "assets/components/pages/anji/page-16-01.jpg",
+    "assets/components/pages/anji/page-16-02.jpg",
+    "assets/components/pages/anji/page-16-03.jpg",
+    "assets/components/pages/anji/page-16-04.jpg",
+    "assets/components/pages/anji/page-16-05.jpg",
+    "assets/components/pages/anji/page-16-06.jpg"
+  ],
+  "image": "assets/components/pages/anji/page-15-01.jpg"
+}

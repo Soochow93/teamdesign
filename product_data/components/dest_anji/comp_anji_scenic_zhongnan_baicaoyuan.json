@@ -1,0 +1,35 @@
+{
+  "id": "comp_anji_scenic_zhongnan_baicaoyuan",
+  "name": "中南百草园",
+  "destination_id": "dest_anji",
+  "category": "scenic_experience",
+  "description": "综合性景区，包含植物世界、动物世界、运动世界、七大免费表演和多项免费游乐项目。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/安吉产品介绍.pdf",
+  "source_pages": [
+    4
+  ],
+  "status": "active",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": ""
+  },
+  "duration": "未提供",
+  "tags": [
+    "动植物",
+    "游乐设施",
+    "亲子"
+  ],
+  "used_in_projects": [],
+  "image_candidates": [
+    "assets/components/pages/anji/page-04-01.jpg",
+    "assets/components/pages/anji/page-04-02.jpg",
+    "assets/components/pages/anji/page-04-03.jpg",
+    "assets/components/pages/anji/page-04-04.jpg",
+    "assets/components/pages/anji/page-04-05.jpg",
+    "assets/components/pages/anji/page-04-06.jpg"
+  ],
+  "image": "assets/components/pages/anji/page-04-01.jpg"
+}

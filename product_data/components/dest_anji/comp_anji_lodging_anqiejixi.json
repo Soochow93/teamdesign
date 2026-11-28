@@ -1,0 +1,32 @@
+{
+  "id": "comp_anji_lodging_anqiejixi",
+  "name": "安且吉兮城市品牌酒店",
+  "destination_id": "dest_anji",
+  "category": "lodging",
+  "description": "4钻酒店，2019年开业，96间房，靠近各大景区，团队预订可免费升级悦享双床房。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/安吉产品介绍.pdf",
+  "source_pages": [
+    18
+  ],
+  "status": "active",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": ""
+  },
+  "rating": "4钻",
+  "room_count": 96,
+  "opening_year": 2019,
+  "used_in_projects": [],
+  "image_candidates": [
+    "assets/components/pages/anji/page-18-01.jpg",
+    "assets/components/pages/anji/page-18-02.jpg",
+    "assets/components/pages/anji/page-18-03.jpg",
+    "assets/components/pages/anji/page-18-04.jpg",
+    "assets/components/pages/anji/page-18-05.jpg",
+    "assets/components/pages/anji/page-18-06.jpg"
+  ],
+  "image": "assets/components/pages/anji/page-18-01.jpg"
+}

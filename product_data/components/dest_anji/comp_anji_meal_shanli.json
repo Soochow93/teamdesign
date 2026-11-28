@@ -1,0 +1,35 @@
+{
+  "id": "comp_anji_meal_shanli",
+  "name": "安吉山礼私房菜",
+  "destination_id": "dest_anji",
+  "category": "meal",
+  "description": "环境较好的私房菜餐厅，位于上墅。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/安吉产品介绍.pdf",
+  "source_pages": [
+    25
+  ],
+  "status": "active",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": ""
+  },
+  "tags": [
+    "正餐",
+    "私房菜"
+  ],
+  "used_in_projects": [
+    "proj_anji_yunxiangzhi_25"
+  ],
+  "image_candidates": [
+    "assets/components/pages/anji/page-25-01.jpg",
+    "assets/components/pages/anji/page-25-02.jpg",
+    "assets/components/pages/anji/page-25-03.jpg",
+    "assets/components/pages/anji/page-25-04.jpg",
+    "assets/components/pages/anji/page-25-05.jpg",
+    "assets/components/pages/anji/page-25-06.jpg"
+  ],
+  "image": "assets/components/pages/anji/page-25-01.jpg"
+}

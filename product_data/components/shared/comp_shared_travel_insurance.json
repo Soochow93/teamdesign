@@ -1,0 +1,23 @@
+{
+  "id": "comp_shared_travel_insurance",
+  "name": "旅游意外保险",
+  "destination_id": "shared",
+  "category": "insurance",
+  "description": "现有 PDF 未明确记载保险配置。保留为项目生成时可选的标准组件。",
+  "source_scope": "project_only",
+  "source_pdf": null,
+  "source_pages": [],
+  "status": "active",
+  "combination": {
+    "randomizable": false,
+    "requires_confirmation": [
+      "承保范围",
+      "保额",
+      "出行日期"
+    ],
+    "incompatible_with": [],
+    "notes": "当前资料未提供具体保险产品"
+  },
+  "observed_only": true,
+  "used_in_projects": []
+}

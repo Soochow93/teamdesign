@@ -1,0 +1,29 @@
+{
+  "id": "comp_shared_transport_charter_bus",
+  "name": "团队包车/集合出发",
+  "destination_id": "shared",
+  "category": "transport",
+  "description": "项目中出现集合出发或乘坐包车，但车型、座位数、出发地和价格需按项目补充。",
+  "source_scope": "project_only",
+  "source_pdf": null,
+  "source_pages": [],
+  "status": "active",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": ""
+  },
+  "capacity": null,
+  "observed_only": true,
+  "used_in_projects": [
+    "proj_anji_yunshang_caoyuan_day50",
+    "proj_anji_jiale_bi_day50",
+    "proj_anji_luhe_day50",
+    "proj_anji_yunshang_overnight40",
+    "proj_qiandaohu_yuefu_25",
+    "proj_anji_yunxiangzhi_25",
+    "proj_tonglu_qingqing_25",
+    "proj_moganshan_tianxi_25"
+  ]
+}

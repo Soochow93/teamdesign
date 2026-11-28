@@ -1,0 +1,42 @@
+{
+  "id": "comp_project_meal_tonglu_wujia",
+  "name": "桐庐吴家山庭别苑餐厅",
+  "destination_id": "dest_tonglu",
+  "category": "meal",
+  "description": "项目中安排的晚餐餐厅。",
+  "source_scope": "project_only",
+  "source_pdf": null,
+  "source_pages": [],
+  "status": "active",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": ""
+  },
+  "observed_only": true,
+  "used_in_projects": [
+    "proj_tonglu_qingqing_25"
+  ],
+  "image_candidates": [
+    "assets/components/pages/tonglu/page-01-01.jpg",
+    "assets/components/pages/tonglu/page-01-05.jpg",
+    "assets/components/pages/tonglu/page-02-03.jpg",
+    "assets/components/pages/tonglu/page-03-01.jpg",
+    "assets/components/pages/tonglu/page-03-05.jpg",
+    "assets/components/pages/tonglu/page-04-03.jpg",
+    "assets/components/pages/tonglu/page-05-01.jpg",
+    "assets/components/pages/tonglu/page-05-05.jpg",
+    "assets/components/pages/tonglu/page-06-03.jpg",
+    "assets/components/pages/tonglu/page-07-01.jpg",
+    "assets/components/pages/tonglu/page-07-05.jpg",
+    "assets/components/pages/tonglu/page-08-03.jpg",
+    "assets/components/pages/tonglu/page-09-01.jpg",
+    "assets/components/pages/tonglu/page-09-05.jpg",
+    "assets/components/pages/tonglu/page-10-03.jpg",
+    "assets/components/pages/tonglu/page-11-01.jpg",
+    "assets/components/pages/tonglu/page-11-05.jpg",
+    "assets/components/pages/tonglu/page-12-06.jpg"
+  ],
+  "image": "assets/components/pages/tonglu/page-01-01.jpg"
+}

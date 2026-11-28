@@ -1,0 +1,45 @@
+{
+  "id": "comp_project_lodging_qiandaohu_yuefu",
+  "name": "千岛湖悦府度假村包栋",
+  "destination_id": "dest_qiandaohu",
+  "category": "lodging",
+  "description": "项目中使用的12幢包栋，16房30床，含早餐，配备棋牌室、KTV和台球。",
+  "source_scope": "project_only",
+  "source_pdf": null,
+  "source_pages": [],
+  "status": "active",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": ""
+  },
+  "observed_only": true,
+  "room_count": 16,
+  "beds": 30,
+  "breakfast_included": true,
+  "used_in_projects": [
+    "proj_qiandaohu_yuefu_25"
+  ],
+  "image_candidates": [
+    "assets/components/pages/qiandaohu/page-01-01.jpg",
+    "assets/components/pages/qiandaohu/page-01-05.jpg",
+    "assets/components/pages/qiandaohu/page-02-03.jpg",
+    "assets/components/pages/qiandaohu/page-03-01.jpg",
+    "assets/components/pages/qiandaohu/page-03-05.jpg",
+    "assets/components/pages/qiandaohu/page-04-03.jpg",
+    "assets/components/pages/qiandaohu/page-05-01.jpg",
+    "assets/components/pages/qiandaohu/page-05-05.jpg",
+    "assets/components/pages/qiandaohu/page-06-03.jpg",
+    "assets/components/pages/qiandaohu/page-07-01.jpg",
+    "assets/components/pages/qiandaohu/page-07-05.jpg",
+    "assets/components/pages/qiandaohu/page-08-03.jpg",
+    "assets/components/pages/qiandaohu/page-09-01.jpg",
+    "assets/components/pages/qiandaohu/page-09-05.jpg",
+    "assets/components/pages/qiandaohu/page-10-03.jpg",
+    "assets/components/pages/qiandaohu/page-11-01.jpg",
+    "assets/components/pages/qiandaohu/page-11-05.jpg",
+    "assets/components/pages/qiandaohu/page-13-06.jpg"
+  ],
+  "image": "assets/components/pages/qiandaohu/page-01-01.jpg"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "comp_anji_lodging_daisy_wyndham",
+  "name": "安吉戴斯温德姆酒店",
+  "destination_id": "dest_anji",
+  "category": "lodging",
+  "description": "4钻酒店，2025年开业，113间房，其中双床房96间。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/安吉产品介绍.pdf",
+  "source_pages": [
+    18
+  ],
+  "status": "active",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": ""
+  },
+  "rating": "4钻",
+  "room_count": 113,
+  "opening_year": 2025,
+  "used_in_projects": [],
+  "image_candidates": [
+    "assets/components/pages/anji/page-18-01.jpg",
+    "assets/components/pages/anji/page-18-02.jpg",
+    "assets/components/pages/anji/page-18-03.jpg",
+    "assets/components/pages/anji/page-18-04.jpg",
+    "assets/components/pages/anji/page-18-05.jpg",
+    "assets/components/pages/anji/page-18-06.jpg"
+  ],
+  "image": "assets/components/pages/anji/page-18-01.jpg"
+}

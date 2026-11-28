@@ -1,0 +1,32 @@
+{
+  "id": "comp_anji_lodging_greenland",
+  "name": "绿地铂骊酒店",
+  "destination_id": "dest_anji",
+  "category": "lodging",
+  "description": "4钻酒店，2021年开业，228间房，配备洗衣房、健身房、泳池、棋牌室、KTV和会议室。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/安吉产品介绍.pdf",
+  "source_pages": [
+    20
+  ],
+  "status": "active",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": ""
+  },
+  "rating": "4钻",
+  "room_count": 228,
+  "opening_year": 2021,
+  "used_in_projects": [],
+  "image_candidates": [
+    "assets/components/pages/anji/page-20-01.jpg",
+    "assets/components/pages/anji/page-20-02.jpg",
+    "assets/components/pages/anji/page-20-03.jpg",
+    "assets/components/pages/anji/page-20-04.jpg",
+    "assets/components/pages/anji/page-20-05.jpg",
+    "assets/components/pages/anji/page-20-06.jpg"
+  ],
+  "image": "assets/components/pages/anji/page-20-01.jpg"
+}

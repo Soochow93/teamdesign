@@ -1,0 +1,37 @@
+{
+  "id": "comp_tl_lodging_congshan",
+  "name": "桐庐从栅汤泉度假酒店",
+  "destination_id": "dest_tonglu",
+  "category": "lodging",
+  "description": "4钻民宿型酒店，2021年开业，70间房，配备草坪烧烤、泳池、会议室、休息区、台球和健身房，冬季有汤泉。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/桐庐产品介绍.pdf",
+  "source_pages": [
+    11
+  ],
+  "status": "active",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": ""
+  },
+  "rating": "4钻",
+  "room_count": 70,
+  "opening_year": 2021,
+  "tags": [
+    "汤泉",
+    "烧烤",
+    "会议"
+  ],
+  "used_in_projects": [],
+  "image_candidates": [
+    "assets/components/pages/tonglu/page-11-01.jpg",
+    "assets/components/pages/tonglu/page-11-02.jpg",
+    "assets/components/pages/tonglu/page-11-03.jpg",
+    "assets/components/pages/tonglu/page-11-04.jpg",
+    "assets/components/pages/tonglu/page-11-05.jpg",
+    "assets/components/pages/tonglu/page-11-06.jpg"
+  ],
+  "image": "assets/components/pages/tonglu/page-11-01.jpg"
+}

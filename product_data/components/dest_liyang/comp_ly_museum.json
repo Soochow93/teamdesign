@@ -1,0 +1,35 @@
+{
+  "id": "comp_ly_museum",
+  "name": "溧阳博物馆",
+  "destination_id": "dest_liyang",
+  "category": "scenic_experience",
+  "description": "免费博物馆，涵盖史前文明、古代历史、民俗文化和近现代发展，适合历史文化与拍照。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/溧阳产品介绍.pdf",
+  "source_pages": [
+    4
+  ],
+  "status": "active",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": ""
+  },
+  "duration": "建议1-2小时",
+  "ticket": "free",
+  "tags": [
+    "博物馆",
+    "免费"
+  ],
+  "used_in_projects": [],
+  "image_candidates": [
+    "assets/components/pages/liyang/page-04-01.jpg",
+    "assets/components/pages/liyang/page-04-02.jpg",
+    "assets/components/pages/liyang/page-04-03.jpg",
+    "assets/components/pages/liyang/page-04-04.jpg",
+    "assets/components/pages/liyang/page-04-05.jpg",
+    "assets/components/pages/liyang/page-04-06.jpg"
+  ],
+  "image": "assets/components/pages/liyang/page-04-01.jpg"
+}

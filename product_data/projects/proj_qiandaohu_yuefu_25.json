@@ -1,0 +1,109 @@
+{
+  "id": "proj_qiandaohu_yuefu_25",
+  "name": "25人团建-千岛湖",
+  "destination_id": "dest_qiandaohu",
+  "source_pdf": "product/11.21:22 永康25人团建（千岛湖）.pdf",
+  "participants": "约25人",
+  "duration_days": 2,
+  "items": [
+    {
+      "component_id": "comp_shared_transport_charter_bus",
+      "category": "transport",
+      "role": "集合出发",
+      "source_text": "集合出发",
+      "time": "09:00-11:30",
+      "inclusion_status": "unknown",
+      "status": "observed"
+    },
+    {
+      "component_id": "comp_project_meal_qiandaohu_local",
+      "category": "meal",
+      "role": "午餐",
+      "source_text": "千岛湖本地特色菜",
+      "time": "11:30-12:30",
+      "inclusion_status": "unknown",
+      "status": "observed"
+    },
+    {
+      "component_id": "comp_project_lodging_qiandaohu_yuefu",
+      "category": "lodging",
+      "role": "住宿",
+      "source_text": "入住千岛湖悦府度假村，12幢包栋16房30床，含早",
+      "time": "13:00-次日09:00",
+      "inclusion_status": "included",
+      "status": "observed"
+    },
+    {
+      "component_id": "comp_project_activity_hotel_leisure",
+      "category": "activity",
+      "role": "住宿娱乐",
+      "source_text": "别墅棋牌、KTV、台球",
+      "time": "13:00-次日09:00",
+      "inclusion_status": "unknown",
+      "status": "observed"
+    },
+    {
+      "component_id": "comp_qd_cycling",
+      "category": "activity",
+      "role": "沿湖活动",
+      "source_text": "沿湖骑行，经典路线往返约15km",
+      "time": "15:00-17:00",
+      "inclusion_status": "unknown",
+      "status": "observed"
+    },
+    {
+      "component_id": "comp_qd_camp_lakeview",
+      "category": "bbq_camp",
+      "role": "晚餐烧烤",
+      "source_text": "一线湖景营地自助烧烤",
+      "time": "17:00-19:00",
+      "inclusion_status": "unknown",
+      "status": "observed"
+    },
+    {
+      "component_id": "comp_project_hiking_qiandaohu_tuofeng",
+      "category": "activity",
+      "role": "第二天活动",
+      "source_text": "千岛湖驼峰顶徒步",
+      "time": "次日09:30-11:00",
+      "inclusion_status": "unknown",
+      "status": "observed"
+    },
+    {
+      "component_id": "comp_project_meal_qiandaohu_local",
+      "category": "meal",
+      "role": "返程午餐",
+      "source_text": "千岛湖本地特色菜",
+      "time": "次日11:00-12:00",
+      "inclusion_status": "unknown",
+      "status": "observed"
+    }
+  ],
+  "coverage": {
+    "transport": "present",
+    "guide": "not_mentioned",
+    "ticket": "not_mentioned",
+    "bbq_camp": "present",
+    "team_building_activity": "not_mentioned",
+    "lodging": "present",
+    "insurance": "not_mentioned"
+  },
+  "notes": [
+    "另一份“千岛湖”项目 PDF 与本文件内容完全一致"
+  ],
+  "duplicate_of": null,
+  "coverage_notes": {
+    "present_categories": [
+      "transport",
+      "bbq_camp",
+      "lodging"
+    ],
+    "not_mentioned_categories": [
+      "guide",
+      "ticket",
+      "team_building_activity",
+      "insurance"
+    ],
+    "pricing": "未在 PDF 文本中发现明确价格字段"
+  }
+}

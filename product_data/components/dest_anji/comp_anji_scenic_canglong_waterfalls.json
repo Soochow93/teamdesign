@@ -1,0 +1,35 @@
+{
+  "id": "comp_anji_scenic_canglong_waterfalls",
+  "name": "藏龙百瀑",
+  "destination_id": "dest_anji",
+  "category": "scenic_experience",
+  "description": "瀑布群景区，大小瀑布100多处，最大垂直落差约60米，是江南天然氧吧和《卧虎藏龙》取景地之一。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/安吉产品介绍.pdf",
+  "source_pages": [
+    9
+  ],
+  "status": "active",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": ""
+  },
+  "duration": "未提供",
+  "tags": [
+    "瀑布",
+    "徒步",
+    "自然风光"
+  ],
+  "used_in_projects": [],
+  "image_candidates": [
+    "assets/components/pages/anji/page-09-01.jpg",
+    "assets/components/pages/anji/page-09-02.jpg",
+    "assets/components/pages/anji/page-09-03.jpg",
+    "assets/components/pages/anji/page-09-04.jpg",
+    "assets/components/pages/anji/page-09-05.jpg",
+    "assets/components/pages/anji/page-09-06.jpg"
+  ],
+  "image": "assets/components/pages/anji/page-09-01.jpg"
+}

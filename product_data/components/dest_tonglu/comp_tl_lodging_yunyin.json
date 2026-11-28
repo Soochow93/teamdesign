@@ -1,0 +1,32 @@
+{
+  "id": "comp_tl_lodging_yunyin",
+  "name": "桐庐云隐曦岸国际酒店",
+  "destination_id": "dest_tonglu",
+  "category": "lodging",
+  "description": "5钻酒店，2021年开业，189间客房，配备健身房、台球、棋牌室、KTV、乒乓球室和儿童乐园。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/桐庐产品介绍.pdf",
+  "source_pages": [
+    9
+  ],
+  "status": "active",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": ""
+  },
+  "rating": "5钻",
+  "room_count": 189,
+  "opening_year": 2021,
+  "used_in_projects": [],
+  "image_candidates": [
+    "assets/components/pages/tonglu/page-09-01.jpg",
+    "assets/components/pages/tonglu/page-09-02.jpg",
+    "assets/components/pages/tonglu/page-09-03.jpg",
+    "assets/components/pages/tonglu/page-09-04.jpg",
+    "assets/components/pages/tonglu/page-09-05.jpg",
+    "assets/components/pages/tonglu/page-09-06.jpg"
+  ],
+  "image": "assets/components/pages/tonglu/page-09-01.jpg"
+}

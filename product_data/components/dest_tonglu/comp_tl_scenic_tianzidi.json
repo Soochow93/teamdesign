@@ -1,0 +1,34 @@
+{
+  "id": "comp_tl_scenic_tianzidi",
+  "name": "天子地山野乐园",
+  "destination_id": "dest_tonglu",
+  "category": "scenic_experience",
+  "description": "户外乐园，含紫绫纤手、凌空飞步、云梯天桥、天空之境、幻石龙宫、雪豹飞车和紫龙峡高空漂流。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/桐庐产品介绍.pdf",
+  "source_pages": [
+    2
+  ],
+  "status": "active",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": ""
+  },
+  "duration": "建议3-4小时",
+  "tags": [
+    "户外乐园",
+    "高空漂流"
+  ],
+  "used_in_projects": [],
+  "image_candidates": [
+    "assets/components/pages/tonglu/page-02-01.jpg",
+    "assets/components/pages/tonglu/page-02-02.jpg",
+    "assets/components/pages/tonglu/page-02-03.jpg",
+    "assets/components/pages/tonglu/page-02-04.jpg",
+    "assets/components/pages/tonglu/page-02-05.jpg",
+    "assets/components/pages/tonglu/page-02-06.jpg"
+  ],
+  "image": "assets/components/pages/tonglu/page-02-01.jpg"
+}

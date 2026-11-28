@@ -1,0 +1,32 @@
+{
+  "id": "comp_anji_lodging_banshan_yinzhu",
+  "name": "半山隐竹酒店",
+  "destination_id": "dest_anji",
+  "category": "lodging",
+  "description": "5钻酒店，2023年开业，202间房，云上草原官方酒店，配备娱乐设施、会议室、亲子乐园和冬季洞穴温汤，有接驳车到索道站。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/安吉产品介绍.pdf",
+  "source_pages": [
+    21
+  ],
+  "status": "active",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": ""
+  },
+  "rating": "5钻",
+  "room_count": 202,
+  "opening_year": 2023,
+  "used_in_projects": [],
+  "image_candidates": [
+    "assets/components/pages/anji/page-21-01.jpg",
+    "assets/components/pages/anji/page-21-02.jpg",
+    "assets/components/pages/anji/page-21-03.jpg",
+    "assets/components/pages/anji/page-21-04.jpg",
+    "assets/components/pages/anji/page-21-05.jpg",
+    "assets/components/pages/anji/page-21-06.jpg"
+  ],
+  "image": "assets/components/pages/anji/page-21-01.jpg"
+}

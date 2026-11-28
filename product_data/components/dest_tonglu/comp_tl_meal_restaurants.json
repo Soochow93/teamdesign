@@ -1,0 +1,33 @@
+{
+  "id": "comp_tl_meal_restaurants",
+  "name": "桐庐餐饮推荐集合",
+  "destination_id": "dest_tonglu",
+  "category": "meal",
+  "description": "包含桐庐老革命饭店、瑶琳栖溪里江景餐厅、吴家大院、娘家饭店、老同学饭店、故里日落餐厅、桐庐胖婆饭店等多家餐厅。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/桐庐产品介绍.pdf",
+  "source_pages": [
+    12
+  ],
+  "status": "active",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": ""
+  },
+  "tags": [
+    "正餐",
+    "餐厅集合"
+  ],
+  "used_in_projects": [],
+  "image_candidates": [
+    "assets/components/pages/tonglu/page-12-01.jpg",
+    "assets/components/pages/tonglu/page-12-02.jpg",
+    "assets/components/pages/tonglu/page-12-03.jpg",
+    "assets/components/pages/tonglu/page-12-04.jpg",
+    "assets/components/pages/tonglu/page-12-05.jpg",
+    "assets/components/pages/tonglu/page-12-06.jpg"
+  ],
+  "image": "assets/components/pages/tonglu/page-12-01.jpg"
+}

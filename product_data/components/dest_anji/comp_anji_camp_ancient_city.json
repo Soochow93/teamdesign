@@ -1,0 +1,36 @@
+{
+  "id": "comp_anji_camp_ancient_city",
+  "name": "安吉古城营地",
+  "destination_id": "dest_anji",
+  "category": "camp",
+  "description": "位于县城北部，春季有花，环境较好。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/安吉产品介绍.pdf",
+  "source_pages": [
+    13
+  ],
+  "status": "active",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": ""
+  },
+  "season": [
+    "春季"
+  ],
+  "tags": [
+    "营地",
+    "赏花"
+  ],
+  "used_in_projects": [],
+  "image_candidates": [
+    "assets/components/pages/anji/page-13-01.jpg",
+    "assets/components/pages/anji/page-13-02.jpg",
+    "assets/components/pages/anji/page-13-03.jpg",
+    "assets/components/pages/anji/page-13-04.jpg",
+    "assets/components/pages/anji/page-13-05.jpg",
+    "assets/components/pages/anji/page-13-06.jpg"
+  ],
+  "image": "assets/components/pages/anji/page-13-01.jpg"
+}

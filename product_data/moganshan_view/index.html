@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>莫干山产品拆解 · 团建组件图鉴</title><link rel="icon" href="favicon.svg" type="image/svg+xml">
+<style>
+:root {
+  --ink:#1d2b26; --muted:#64726b; --paper:#f2f0e8; --cream:#f8f7f1; --pine:#163f35; --deep:#0f2a25;
+  --sage:#7a9b82; --ochre:#bd9651; --rust:#b56d4f; --blue:#668b91; --line:rgba(29,43,38,.14);
+  --serif: Georgia, 'Songti SC', 'STSong', serif; --sans: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+}
+*{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);line-height:1.6} 
+.hero{min-height:620px;position:relative;overflow:hidden;background:var(--deep);color:#fff;display:flex;align-items:flex-end}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,39,33,.96) 0%,rgba(11,39,33,.75) 34%,rgba(11,39,33,.15) 75%),url('images/hero-1.jpg') center/cover no-repeat;filter:saturate(.82)}
+.hero::after{content:"";position:absolute;inset:auto 0 0;height:34%;background:linear-gradient(0deg,rgba(10,31,27,.8),transparent)}
+.hero-inner{position:relative;z-index:1;width:min(1180px,calc(100% - 48px));margin:0 auto;padding:72px 0 66px}
+.eyebrow{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#c4d4c8;margin-bottom:18px}
+.hero h1{font-family:var(--serif);font-size:clamp(54px,8vw,110px);font-weight:400;letter-spacing:-.05em;line-height:.92;margin:0 0 22px;max-width:720px}
+.hero-sub{font-size:18px;max-width:580px;color:#e0e9e2;margin:0 0 32px}
+.hero-meta{display:flex;flex-wrap:wrap;gap:12px}
+.stat{border:1px solid rgba(255,255,255,.28);padding:10px 16px;min-width:115px;background:rgba(8,34,29,.34);backdrop-filter:blur(8px)}
+.stat strong{display:block;font-family:var(--serif);font-size:28px;font-weight:400;line-height:1} .stat span{font-size:12px;color:#c4d4c8}
+main{width:min(1180px,calc(100% - 48px));margin:0 auto;padding:38px 0 90px}
+.intro{display:grid;grid-template-columns:1.35fr .65fr;gap:40px;padding:30px 0 40px;border-bottom:1px solid var(--line)}
+.intro h2{font-family:var(--serif);font-size:32px;font-weight:400;line-height:1.1;margin:0 0 13px} .intro p{max-width:680px;color:var(--muted);margin:0}
+.relation{background:#e4e5d9;padding:22px 24px;border-left:4px solid var(--pine)} .relation h3{font-size:12px;letter-spacing:.12em;text-transform:uppercase;margin:0 0 12px;color:var(--pine)} .relation p{font-family:var(--serif);font-size:20px;line-height:1.35;color:var(--pine);margin:0}
+.toolbar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:28px 0 6px;position:sticky;top:0;background:linear-gradient(var(--paper) 70%,rgba(242,240,232,0));z-index:3}
+.filter{border:1px solid var(--line);background:transparent;color:var(--ink);padding:9px 14px;font:inherit;font-size:13px;cursor:pointer;transition:.18s ease} .filter:hover,.filter.active{background:var(--pine);color:#fff;border-color:var(--pine)}
+.search{margin-left:auto;min-width:220px;border:1px solid var(--line);background:rgba(255,255,255,.36);padding:10px 13px;font:inherit;color:var(--ink);outline:none} .search:focus{border-color:var(--pine)}
+.section{padding:58px 0 10px} .section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:20px} .section-head>div{display:flex;align-items:baseline;gap:16px} .section-head h2{font-family:var(--serif);font-size:36px;font-weight:400;letter-spacing:-.03em;margin:0} .section-head p{margin:0;color:var(--muted);font-size:13px} .section-index{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:var(--cream);border:1px solid var(--line);display:flex;flex-direction:column;min-height:100%;overflow:hidden;transition:transform .2s ease, box-shadow .2s ease} .card:hover{transform:translateY(-3px);box-shadow:0 15px 30px rgba(15,42,37,.09)}
+.card-media{height:190px;position:relative;overflow:hidden;background:#dfe4da} .card-media img{width:100%;height:100%;object-fit:cover;object-position:center;filter:saturate(.82) contrast(.97)} .page-mark{position:absolute;bottom:0;left:0;right:0;padding:7px 12px;font-size:11px;color:#fff;background:linear-gradient(transparent,rgba(11,33,28,.8))}
+.card-body{padding:18px 19px 16px;display:flex;flex-direction:column;flex:1} .card-kicker{font-size:11px;color:var(--muted);display:flex;align-items:center;gap:7px} .dot{width:7px;height:7px;border-radius:50%;background:var(--sage)} .ochre .dot{background:var(--ochre)} .rust .dot{background:var(--rust)} .pine .dot{background:var(--pine)} .blue .dot{background:var(--blue)} .type-code{margin-left:auto;font-size:10px;opacity:.65}
+.card h3{font-family:var(--serif);font-size:25px;font-weight:400;line-height:1.1;margin:10px 0 8px} .card p{font-size:13px;color:var(--muted);margin:0 0 15px;line-height:1.65} .meta{display:flex;flex-wrap:wrap;gap:7px;margin-top:auto;padding-top:10px} .meta span{font-size:11px;color:var(--ink);background:#ecebe4;padding:4px 7px} .card-footer{border-top:1px solid var(--line);margin-top:14px;padding-top:12px;display:flex;justify-content:space-between;gap:10px;align-items:end} .tags{display:flex;gap:5px;flex-wrap:wrap} .tag{font-size:10px;color:var(--pine);border-bottom:1px solid rgba(22,63,53,.3)} .use-count{font-size:10px;color:var(--pine);white-space:nowrap} .use-count.muted{color:#8a928c}
+.logic{margin:72px 0 20px;padding:32px;background:var(--pine);color:#fff;display:grid;grid-template-columns:.8fr 1.2fr;gap:34px;align-items:center} .logic h2{font-family:var(--serif);font-weight:400;font-size:36px;line-height:1.05;margin:0 0 12px} .logic p{color:#d6e3d9;margin:0;max-width:330px} .flow{display:flex;align-items:center;flex-wrap:wrap;gap:9px} .flow span{padding:10px 12px;border:1px solid rgba(255,255,255,.26);font-size:13px;background:rgba(255,255,255,.06)} .flow i{font-style:normal;color:#bcd4bf}
+.project-only{margin-top:40px;border-top:1px solid var(--line);padding-top:30px} .project-only h2{font-family:var(--serif);font-weight:400;font-size:28px;margin:0 0 8px} .project-only>p{color:var(--muted);font-size:13px;margin:0 0 18px} .mini-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px} .mini-card{padding:18px;background:#e9e6da;border-left:3px solid var(--rust)} .mini-card h3{font-family:var(--serif);font-weight:400;font-size:21px;margin:7px 0} .mini-card p{color:var(--muted);font-size:12px;margin:0 0 12px} .mini-type{font-size:10px;color:var(--rust);letter-spacing:.1em} code{font-size:10px;color:#6d756f;word-break:break-all}
+footer{border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:12px;display:flex;justify-content:space-between;gap:20px}
+.hidden{display:none!important}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}.intro,.logic{grid-template-columns:1fr}.search{margin-left:0;flex:1}}
+@media(max-width:620px){.hero{min-height:590px}.hero-inner,main{width:min(100% - 30px,1180px)}.hero h1{font-size:56px}.grid,.mini-grid{grid-template-columns:1fr}.section-head{display:block}.section-head p{margin-top:8px}.toolbar{position:static}.card-media{height:220px}footer{display:block}}
+</style>
+</head>
+<body>
+<header class="hero"><div class="hero-inner"><div class="eyebrow">Destination library / Moganshan · Deqing</div><h1>莫干山<br><em>团建组件图鉴</em></h1><p class="hero-sub">从山地人文、户外乐园到烧烤营地与住宿，把一份景区介绍拆成可组合、可替换、可追溯的单独产品。</p><div class="hero-meta"><div class="stat"><strong>19</strong><span>产品库组件</span></div><div class="stat"><strong>7</strong><span>景区体验</span></div><div class="stat"><strong>7</strong><span>住宿资源</span></div><div class="stat"><strong>2</strong><span>营地与烧烤</span></div></div></div></header>
+<main>
+  <section class="intro"><div><h2>一座山的五种组合方式</h2><p>莫干山产品库的核心结构是“人文景区 + 户外挑战 + 山野营地 + 度假住宿 + 本地餐饮”。景区体验、营地、住宿和餐饮可以按人数、天数与预算自由替换。</p></div><div class="relation"><h3>组合关系</h3><p>景区体验<br><span>→</span> 导游<br><span>→</span> 营地 / 住宿<br><span>→</span> 餐饮 / 团建活动</p></div></section>
+  <div class="toolbar"><button class="filter active" data-filter="all">全部 18</button><button class="filter" data-filter="scenic_experience">景区 7</button><button class="filter" data-filter="bbq_camp">营地 2</button><button class="filter" data-filter="lodging">住宿 7</button><button class="filter" data-filter="meal">餐饮 2</button><input class="search" id="search" placeholder="搜索产品名称或关键词" aria-label="搜索产品名称或关键词"></div>
+  <section class="section" data-section="scenic_experience">
+      <div class="section-head"><div><span class="section-index">07</span><h2>景区体验</h2></div><p>景区 / experience · 7 个独立组件</p></div>
+      <div class="grid"><article class="card sage" data-category="scenic_experience" data-search="天际森谷 户外乐园，一票通含滑板车、竹海漂流、小火车、缆车、探险塔、玻璃观景台、溜索、滑道、空中漫步、射箭、滑草等。 户外乐园 高空 竹海">
+      <div class="card-media"><img src="images/page-01.png" alt="天际森谷 原始资料页面" loading="lazy"><div class="page-mark">莫干山产品介绍 · p.1, p.2</div></div>
+      <div class="card-body">
+        <div class="card-kicker"><span class="dot"></span>景区体验<span class="type-code">景区 / experience</span></div>
+        <h3>天际森谷</h3>
+        <p>户外乐园，一票通含滑板车、竹海漂流、小火车、缆车、探险塔、玻璃观景台、溜索、滑道、空中漫步、射箭、滑草等。</p>
+        <div class="meta"><span>建议3-4小时</span></div>
+        <div class="card-footer"><div class="tags"><span class="tag">户外乐园</span><span class="tag">高空</span><span class="tag">竹海</span></div><span class="use-count muted">暂未出现在现有成品</span></div>
+      </div>
+    </article><article class="card sage" data-category="scenic_experience" data-search="莫干山风景区 人文景区，建议路线包括毛主席下榻处、剑池、荫山街、旭光台、武陵村、白云山馆和大坑景区，适合导游讲解。 人文 徒步 导游讲解">
+      <div class="card-media"><img src="images/page-01.png" alt="莫干山风景区 原始资料页面" loading="lazy"><div class="page-mark">莫干山产品介绍 · p.1</div></div>
+      <div class="card-body">
+        <div class="card-kicker"><span class="dot"></span>景区体验<span class="type-code">景区 / experience</span></div>
+        <h3>莫干山风景区</h3>
+        <p>人文景区，建议路线包括毛主席下榻处、剑池、荫山街、旭光台、武陵村、白云山馆和大坑景区，适合导游讲解。</p>
+        <div class="meta"><span>建议4-6小时</span></div>
+        <div class="card-footer"><div class="tags"><span class="tag">人文</span><span class="tag">徒步</span><span class="tag">导游讲解</span></div><span class="use-count muted">暂未出现在现有成品</span></div>
+      </div>
+    </article><article class="card sage" data-category="scenic_experience" data-search="南浔古镇 5A古镇，部分景点免费，含通津桥、百间楼等，另有付费小景点、摇橹船、评弹和水上巴士。 古镇 人文 水乡">
+      <div class="card-media"><img src="images/page-02.png" alt="南浔古镇 原始资料页面" loading="lazy"><div class="page-mark">莫干山产品介绍 · p.2, p.3</div></div>
+      <div class="card-body">
+        <div class="card-kicker"><span class="dot"></span>景区体验<span class="type-code">景区 / experience</span></div>
+        <h3>南浔古镇</h3>
+        <p>5A古镇，部分景点免费，含通津桥、百间楼等，另有付费小景点、摇橹船、评弹和水上巴士。</p>
+        <div class="meta"><span>建议2-6小时</span></div>
+        <div class="card-footer"><div class="tags"><span class="tag">古镇</span><span class="tag">人文</span><span class="tag">水乡</span></div><span class="use-count muted">暂未出现在现有成品</span></div>
+      </div>
+    </article><article class="card sage" data-category="scenic_experience" data-search="江南瑶坞 山上户外乐园，含索道、落日城堡、云端飞车、龙吟漂流、天空之桥和轨道滑车。 户外乐园 索道">
+      <div class="card-media"><img src="images/page-02.png" alt="江南瑶坞 原始资料页面" loading="lazy"><div class="page-mark">莫干山产品介绍 · p.2</div></div>
+      <div class="card-body">
+        <div class="card-kicker"><span class="dot"></span>景区体验<span class="type-code">景区 / experience</span></div>
+        <h3>江南瑶坞</h3>
+        <p>山上户外乐园，含索道、落日城堡、云端飞车、龙吟漂流、天空之桥和轨道滑车。</p>
+        <div class="meta"><span>建议2-3小时</span></div>
+        <div class="card-footer"><div class="tags"><span class="tag">户外乐园</span><span class="tag">索道</span></div><span class="use-count muted">暂未出现在现有成品</span></div>
+      </div>
+    </article><article class="card sage" data-category="scenic_experience" data-search="大熊户外乐园 套票含越野车、真人CS、射箭、小火车，赠送飞盘、桌游、台球、篮球和儿童乐园，可选桨板、皮划艇、天幕烧烤和路亚钓鱼。 户外运动 越野车 真人CS">
+      <div class="card-media"><img src="images/page-03.png" alt="大熊户外乐园 原始资料页面" loading="lazy"><div class="page-mark">莫干山产品介绍 · p.3</div></div>
+      <div class="card-body">
+        <div class="card-kicker"><span class="dot"></span>景区体验<span class="type-code">景区 / experience</span></div>
+        <h3>大熊户外乐园</h3>
+        <p>套票含越野车、真人CS、射箭、小火车，赠送飞盘、桌游、台球、篮球和儿童乐园，可选桨板、皮划艇、天幕烧烤和路亚钓鱼。</p>
+        <div class="meta"><span>建议3-4小时</span></div>
+        <div class="card-footer"><div class="tags"><span class="tag">户外运动</span><span class="tag">越野车</span><span class="tag">真人CS</span></div><span class="use-count muted">暂未出现在现有成品</span></div>
+      </div>
+    </article><article class="card sage" data-category="scenic_experience" data-search="庾村 免费民国风情小镇，含老车站旧址、钟楼、文创店、咖啡馆和民宿。 免费 小镇 人文">
+      <div class="card-media"><img src="images/page-04.png" alt="庾村 原始资料页面" loading="lazy"><div class="page-mark">莫干山产品介绍 · p.4</div></div>
+      <div class="card-body">
+        <div class="card-kicker"><span class="dot"></span>景区体验<span class="type-code">景区 / experience</span></div>
+        <h3>庾村</h3>
+        <p>免费民国风情小镇，含老车站旧址、钟楼、文创店、咖啡馆和民宿。</p>
+        <div class="meta"><span>建议1-2小时</span><span>免费</span></div>
+        <div class="card-footer"><div class="tags"><span class="tag">免费</span><span class="tag">小镇</span><span class="tag">人文</span></div><span class="use-count">成品项目引用 1 次</span></div>
+      </div>
+    </article><article class="card sage" data-category="scenic_experience" data-search="碧坞龙潭 竹林峡谷中的溪流、瀑布和碧潭，适合避暑纳凉和轻徒步。 瀑布 徒步">
+      <div class="card-media"><img src="images/page-04.png" alt="碧坞龙潭 原始资料页面" loading="lazy"><div class="page-mark">莫干山产品介绍 · p.4</div></div>
+      <div class="card-body">
+        <div class="card-kicker"><span class="dot"></span>景区体验<span class="type-code">景区 / experience</span></div>
+        <h3>碧坞龙潭</h3>
+        <p>竹林峡谷中的溪流、瀑布和碧潭，适合避暑纳凉和轻徒步。</p>
+        <div class="meta"><span>建议1-2小时</span></div>
+        <div class="card-footer"><div class="tags"><span class="tag">瀑布</span><span class="tag">徒步</span></div><span class="use-count muted">暂未出现在现有成品</span></div>
+      </div>
+    </article></div>
+    </section>
+<section class="section" data-section="bbq_camp">
+      <div class="section-head"><div><span class="section-index">02</span><h2>营地与烧烤</h2></div><p>营地 / camp · 2 个独立组件</p></div>
+      <div class="grid"><article class="card rust" data-category="bbq_camp" data-search="大熊户外营地 可安排天幕烧烤、篝火晚会和团建活动，园区有真人CS、越野车、射箭、台球、麻将、草坪和儿童乐园。 烧烤 篝火 团建">
+      <div class="card-media"><img src="images/page-05.png" alt="大熊户外营地 原始资料页面" loading="lazy"><div class="page-mark">莫干山产品介绍 · p.5</div></div>
+      <div class="card-body">
+        <div class="card-kicker"><span class="dot"></span>营地与烧烤<span class="type-code">营地 / camp</span></div>
+        <h3>大熊户外营地</h3>
+        <p>可安排天幕烧烤、篝火晚会和团建活动，园区有真人CS、越野车、射箭、台球、麻将、草坪和儿童乐园。</p>
+        <div class="meta"></div>
+        <div class="card-footer"><div class="tags"><span class="tag">烧烤</span><span class="tag">篝火</span><span class="tag">团建</span></div><span class="use-count muted">暂未出现在现有成品</span></div>
+      </div>
+    </article><article class="card rust" data-category="bbq_camp" data-search="幕野拾光营地 湖畔烧烤、篝火晚会和团建活动，靠近天际森谷。 湖畔烧烤 篝火 团建">
+      <div class="card-media"><img src="images/page-05.png" alt="幕野拾光营地 原始资料页面" loading="lazy"><div class="page-mark">莫干山产品介绍 · p.5</div></div>
+      <div class="card-body">
+        <div class="card-kicker"><span class="dot"></span>营地与烧烤<span class="type-code">营地 / camp</span></div>
+        <h3>幕野拾光营地</h3>
+        <p>湖畔烧烤、篝火晚会和团建活动，靠近天际森谷。</p>
+        <div class="meta"></div>
+        <div class="card-footer"><div class="tags"><span class="tag">湖畔烧烤</span><span class="tag">篝火</span><span class="tag">团建</span></div><span class="use-count muted">暂未出现在现有成品</span></div>
+      </div>
+    </article></div>
+    </section><section class="section" data-section="lodging">
+      <div class="section-head"><div><span class="section-index">07</span><h2>住宿资源</h2></div><p>住宿 / stay · 7 个独立组件</p></div>
+      <div class="grid"><article class="card pine" data-category="lodging" data-search="莫干山开元颐居度假酒店 5钻酒店，2022年开业，125间客房，配备台球、乒乓球、棋牌室、会议室、大草坪和植物房。 ">
+      <div class="card-media"><img src="images/page-06.png" alt="莫干山开元颐居度假酒店 原始资料页面" loading="lazy"><div class="page-mark">莫干山产品介绍 · p.6</div></div>
+      <div class="card-body">
+        <div class="card-kicker"><span class="dot"></span>住宿资源<span class="type-code">住宿 / stay</span></div>
+        <h3>莫干山开元颐居度假酒店</h3>
+        <p>5钻酒店，2022年开业，125间客房，配备台球、乒乓球、棋牌室、会议室、大草坪和植物房。</p>
+        <div class="meta"><span>5钻</span><span>125间房</span></div>
+        <div class="card-footer"><div class="tags"></div><span class="use-count muted">暂未出现在现有成品</span></div>
+      </div>
+    </article><article class="card pine" data-category="lodging" data-search="龙山湖高尔夫度假酒店 4钻酒店，2022年开业，66间客房，每个房间赠送高尔夫练习球30个。 ">
+      <div class="card-media"><img src="images/page-06.png" alt="龙山湖高尔夫度假酒店 原始资料页面" loading="lazy"><div class="page-mark">莫干山产品介绍 · p.6</div></div>
+      <div class="card-body">
+        <div class="card-kicker"><span class="dot"></span>住宿资源<span class="type-code">住宿 / stay</span></div>
+        <h3>龙山湖高尔夫度假酒店</h3>
+        <p>4钻酒店，2022年开业，66间客房，每个房间赠送高尔夫练习球30个。</p>
+        <div class="meta"><span>4钻</span><span>66间房</span></div>
+        <div class="card-footer"><div class="tags"></div><span class="use-count muted">暂未出现在现有成品</span></div>
+      </div>
+    </article><article class="card pine" data-category="lodging" data-search="德清天安云谷亚朵酒店 4钻酒店，2023年开业，131间房。 ">
+      <div class="card-media"><img src="images/page-07.png" alt="德清天安云谷亚朵酒店 原始资料页面" loading="lazy"><div class="page-mark">莫干山产品介绍 · p.7</div></div>
+      <div class="card-body">
+        <div class="card-kicker"><span class="dot"></span>住宿资源<span class="type-code">住宿 / stay</span></div>
+        <h3>德清天安云谷亚朵酒店</h3>
+        <p>4钻酒店，2023年开业，131间房。</p>
+        <div class="meta"><span>4钻</span><span>131间房</span></div>
+        <div class="card-footer"><div class="tags"></div><span class="use-count muted">暂未出现在现有成品</span></div>
+      </div>
+    </article><article class="card pine" data-category="lodging" data-search="德清星程酒店 3钻酒店，2022年开业，92间房，位置方便。 ">
+      <div class="card-media"><img src="images/page-07.png" alt="德清星程酒店 原始资料页面" loading="lazy"><div class="page-mark">莫干山产品介绍 · p.7</div></div>
+      <div class="card-body">
+        <div class="card-kicker"><span class="dot"></span>住宿资源<span class="type-code">住宿 / stay</span></div>
+        <h3>德清星程酒店</h3>
+        <p>3钻酒店，2022年开业，92间房，位置方便。</p>
+        <div class="meta"><span>3钻</span><span>92间房</span></div>
+        <div class="card-footer"><div class="tags"></div><span class="use-count muted">暂未出现在现有成品</span></div>
+      </div>
+    </article><article class="card pine" data-category="lodging" data-search="德清云朵酒店 3钻酒店，2020年开业，56间房，性价比酒店。 ">
+      <div class="card-media"><img src="images/page-08.png" alt="德清云朵酒店 原始资料页面" loading="lazy"><div class="page-mark">莫干山产品介绍 · p.8</div></div>
+      <div class="card-body">
+        <div class="card-kicker"><span class="dot"></span>住宿资源<span class="type-code">住宿 / stay</span></div>
+        <h3>德清云朵酒店</h3>
+        <p>3钻酒店，2020年开业，56间房，性价比酒店。</p>
+        <div class="meta"><span>3钻</span><span>56间房</span></div>
+        <div class="card-footer"><div class="tags"></div><span class="use-count muted">暂未出现在现有成品</span></div>
+      </div>
+    </article><article class="card pine" data-category="lodging" data-search="莫干山泊心沐野温泉美宿 3星民宿，2021年开业，27间房，配备KTV、台球、麻将和游戏机。 ">
+      <div class="card-media"><img src="images/page-08.png" alt="莫干山泊心沐野温泉美宿 原始资料页面" loading="lazy"><div class="page-mark">莫干山产品介绍 · p.8</div></div>
+      <div class="card-body">
+        <div class="card-kicker"><span class="dot"></span>住宿资源<span class="type-code">住宿 / stay</span></div>
+        <h3>莫干山泊心沐野温泉美宿</h3>
+        <p>3星民宿，2021年开业，27间房，配备KTV、台球、麻将和游戏机。</p>
+        <div class="meta"><span>3星民宿</span><span>27间房</span></div>
+        <div class="card-footer"><div class="tags"></div><span class="use-count muted">暂未出现在现有成品</span></div>
+      </div>
+    </article><article class="card pine" data-category="lodging" data-search="莫干山开元森泊度假酒店 5钻酒店，2019年开业，1045间房，配套开元森泊乐园。 ">
+      <div class="card-media"><img src="images/page-09.png" alt="莫干山开元森泊度假酒店 原始资料页面" loading="lazy"><div class="page-mark">莫干山产品介绍 · p.9</div></div>
+      <div class="card-body">
+        <div class="card-kicker"><span class="dot"></span>住宿资源<span class="type-code">住宿 / stay</span></div>
+        <h3>莫干山开元森泊度假酒店</h3>
+        <p>5钻酒店，2019年开业，1045间房，配套开元森泊乐园。</p>
+        <div class="meta"><span>5钻</span><span>1045间房</span></div>
+        <div class="card-footer"><div class="tags"></div><span class="use-count muted">暂未出现在现有成品</span></div>
+      </div>
+    </article></div>
+    </section><section class="section" data-section="meal">
+      <div class="section-head"><div><span class="section-index">02</span><h2>餐饮资源</h2></div><p>餐饮 / meal · 2 个独立组件</p></div>
+      <div class="grid"><article class="card blue" data-category="meal" data-search="德清东大方田博园店 德清本地连锁餐厅。 正餐">
+      <div class="card-media"><img src="images/page-09.png" alt="德清东大方田博园店 原始资料页面" loading="lazy"><div class="page-mark">莫干山产品介绍 · p.9</div></div>
+      <div class="card-body">
+        <div class="card-kicker"><span class="dot"></span>餐饮资源<span class="type-code">餐饮 / meal</span></div>
+        <h3>德清东大方田博园店</h3>
+        <p>德清本地连锁餐厅。</p>
+        <div class="meta"></div>
+        <div class="card-footer"><div class="tags"><span class="tag">正餐</span></div><span class="use-count muted">暂未出现在现有成品</span></div>
+      </div>
+    </article><article class="card blue" data-category="meal" data-search="莫干兰庭餐厅 民国风餐厅。 正餐 民国风">
+      <div class="card-media"><img src="images/page-10.png" alt="莫干兰庭餐厅 原始资料页面" loading="lazy"><div class="page-mark">莫干山产品介绍 · p.10</div></div>
+      <div class="card-body">
+        <div class="card-kicker"><span class="dot"></span>餐饮资源<span class="type-code">餐饮 / meal</span></div>
+        <h3>莫干兰庭餐厅</h3>
+        <p>民国风餐厅。</p>
+        <div class="meta"></div>
+        <div class="card-footer"><div class="tags"><span class="tag">正餐</span><span class="tag">民国风</span></div><span class="use-count muted">暂未出现在现有成品</span></div>
+      </div>
+    </article></div>
+    </section>
+  <section class="logic"><div><h2>从组件到成品</h2><p>生成项目时只需要保存组件 ID 与本次行程参数，组件详情继续在产品库中维护。</p></div><div class="flow"><span>莫干山风景区</span><i>+</i><span>导游讲解</span><i>+</i><span>大熊户外</span><i>+</i><span>营地烧烤</span><i>+</i><span>酒店</span></div></section>
+  <section class="project-only"><h2>成品项目里额外出现的莫干山组件</h2><p>以下内容出现在现有莫干山成品方案中，但没有出现在莫干山产品库 PDF 里，因此单独标记为项目来源。</p><div class="mini-grid"><div class="mini-card"><span class="mini-type">项目来源</span><h3>莫干山天溪星空度假美宿</h3><p>项目中使用的民宿，14房22张床，配备台球、乒乓球、棋牌室、桌面足球和KTV。</p><code>comp_project_lodging_moganshan_tianxi</code></div><div class="mini-card"><span class="mini-type">项目来源</span><h3>莫干山本地特色菜</h3><p>项目中安排的莫干山本地特色菜用餐，具体餐厅未指明。</p><code>comp_project_meal_moganshan_local</code></div><div class="mini-card"><span class="mini-type">项目来源</span><h3>麓禾村仓储式烧烤</h3><p>项目中安排的麓禾村仓储式自助烧烤。</p><code>comp_project_meal_moganshan_luhe_bbq</code></div></div></section>
+  <footer><span>来源：莫干山产品介绍.pdf · 页面缩略图来自原始 PDF 渲染</span><span>结构化数据 · product_data/components/dest_moganshan</span></footer>
+</main>
+<script>
+const buttons=[...document.querySelectorAll('.filter')];
+const cards=[...document.querySelectorAll('.card')];
+const sections=[...document.querySelectorAll('.section')];
+const search=document.querySelector('#search');
+let active='all';
+function apply(){const q=search.value.trim().toLowerCase();cards.forEach(card=>{const category=card.dataset.category;const text=card.dataset.search.toLowerCase();const show=(active==='all'||category===active)&&(!q||text.includes(q));card.classList.toggle('hidden',!show)});sections.forEach(section=>{const visible=section.querySelectorAll('.card:not(.hidden)').length;section.classList.toggle('hidden',visible===0)})}
+buttons.forEach(btn=>btn.addEventListener('click',()=>{active=btn.dataset.filter;buttons.forEach(b=>b.classList.toggle('active',b===btn));apply()}));
+search.addEventListener('input',apply);
+</script>
+</body></html>

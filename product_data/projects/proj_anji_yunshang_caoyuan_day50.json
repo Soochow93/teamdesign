@@ -1,0 +1,73 @@
+{
+  "id": "proj_anji_yunshang_caoyuan_day50",
+  "name": "50人一日游-云上草原",
+  "destination_id": "dest_anji",
+  "source_pdf": "product/11.21 50人一日游（云上草原）.pdf",
+  "participants": "约50人",
+  "duration_days": 1,
+  "items": [
+    {
+      "component_id": "comp_shared_transport_charter_bus",
+      "category": "transport",
+      "role": "集合出发",
+      "source_text": "集合出发安吉帐篷烧烤营地",
+      "time": "08:00-10:00",
+      "inclusion_status": "unknown",
+      "status": "observed"
+    },
+    {
+      "component_id": "comp_shared_team_lawn_collaboration",
+      "category": "team_building_activity",
+      "role": "开场团建",
+      "source_text": "草坪协作类团建游戏，破冰+分组+协作类游戏3个",
+      "time": "10:00-11:30",
+      "inclusion_status": "included",
+      "status": "observed"
+    },
+    {
+      "component_id": "comp_anji_meal_jiaying",
+      "category": "meal",
+      "role": "午餐",
+      "source_text": "云上草原佳盈饭店",
+      "time": "11:50-12:30",
+      "inclusion_status": "unknown",
+      "status": "observed"
+    },
+    {
+      "component_id": "comp_anji_scenic_yunshang_caoyuan",
+      "category": "scenic_experience",
+      "role": "核心游览",
+      "source_text": "游览云上草原，含高山草原、悬崖心跳乐园、仙侠小镇",
+      "time": "12:30-17:00",
+      "inclusion_status": "unknown",
+      "status": "observed"
+    }
+  ],
+  "coverage": {
+    "transport": "present",
+    "guide": "not_mentioned",
+    "ticket": "not_mentioned",
+    "bbq_camp": "not_mentioned",
+    "team_building_activity": "present",
+    "lodging": "not_mentioned",
+    "insurance": "not_mentioned"
+  },
+  "notes": [
+    "文案未明确门票、导游、保险、交通车型和价格"
+  ],
+  "duplicate_of": null,
+  "coverage_notes": {
+    "present_categories": [
+      "transport",
+      "team_building_activity"
+    ],
+    "not_mentioned_categories": [
+      "guide",
+      "ticket",
+      "bbq_camp",
+      "lodging",
+      "insurance"
+    ],
+    "pricing": "未在 PDF 文本中发现明确价格字段"
+  }
+}

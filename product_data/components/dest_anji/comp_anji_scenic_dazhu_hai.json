@@ -1,0 +1,36 @@
+{
+  "id": "comp_anji_scenic_dazhu_hai",
+  "name": "中国大竹海景区",
+  "destination_id": "dest_anji",
+  "category": "scenic_experience",
+  "description": "万亩竹海景区，曾为《卧虎藏龙》拍摄地，滑车、玻璃桥等项目需二次消费。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/安吉产品介绍.pdf",
+  "source_pages": [
+    7
+  ],
+  "status": "active",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": ""
+  },
+  "duration": "未提供",
+  "tags": [
+    "竹海",
+    "影视取景"
+  ],
+  "used_in_projects": [
+    "proj_anji_yunxiangzhi_25"
+  ],
+  "image_candidates": [
+    "assets/components/pages/anji/page-07-01.jpg",
+    "assets/components/pages/anji/page-07-02.jpg",
+    "assets/components/pages/anji/page-07-03.jpg",
+    "assets/components/pages/anji/page-07-04.jpg",
+    "assets/components/pages/anji/page-07-05.jpg",
+    "assets/components/pages/anji/page-07-06.jpg"
+  ],
+  "image": "assets/components/pages/anji/page-07-01.jpg"
+}

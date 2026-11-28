@@ -1,0 +1,32 @@
+{
+  "id": "comp_anji_lodging_pulun",
+  "name": "璞伦酒店",
+  "destination_id": "dest_anji",
+  "category": "lodging",
+  "description": "4钻酒店，2026年开业，约122间房，配备会议室、棋牌室和洗衣房。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/安吉产品介绍.pdf",
+  "source_pages": [
+    15
+  ],
+  "status": "active",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": ""
+  },
+  "rating": "4钻",
+  "room_count": 122,
+  "opening_year": 2026,
+  "used_in_projects": [],
+  "image_candidates": [
+    "assets/components/pages/anji/page-15-01.jpg",
+    "assets/components/pages/anji/page-15-02.jpg",
+    "assets/components/pages/anji/page-15-03.jpg",
+    "assets/components/pages/anji/page-15-04.jpg",
+    "assets/components/pages/anji/page-15-05.jpg",
+    "assets/components/pages/anji/page-15-06.jpg"
+  ],
+  "image": "assets/components/pages/anji/page-15-01.jpg"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "comp_qd_lodging_xian",
+  "name": "千岛湖希岸酒店",
+  "destination_id": "dest_qiandaohu",
+  "category": "lodging",
+  "description": "3钻酒店，2023年开业，75间客房，配备会议室和健身房。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/千岛湖产品介绍.pdf",
+  "source_pages": [
+    11
+  ],
+  "status": "active",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": ""
+  },
+  "rating": "3钻",
+  "room_count": 75,
+  "opening_year": 2023,
+  "used_in_projects": [],
+  "image_candidates": [
+    "assets/components/pages/qiandaohu/page-11-01.jpg",
+    "assets/components/pages/qiandaohu/page-11-02.jpg",
+    "assets/components/pages/qiandaohu/page-11-03.jpg",
+    "assets/components/pages/qiandaohu/page-11-04.jpg",
+    "assets/components/pages/qiandaohu/page-11-05.jpg",
+    "assets/components/pages/qiandaohu/page-11-06.jpg"
+  ],
+  "image": "assets/components/pages/qiandaohu/page-11-01.jpg"
+}

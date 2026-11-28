@@ -1,0 +1,34 @@
+{
+  "id": "comp_anji_activity_bonfire",
+  "name": "篝火音乐晚会",
+  "destination_id": "dest_anji",
+  "category": "team_building_activity",
+  "description": "含篝火一堆、教练、音响和话筒，带玩游戏约1小时，内容可按现场氛围调整。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/安吉产品介绍.pdf",
+  "source_pages": [
+    14
+  ],
+  "status": "active",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": ""
+  },
+  "duration": "约1小时",
+  "tags": [
+    "篝火",
+    "互动游戏"
+  ],
+  "used_in_projects": [],
+  "image_candidates": [
+    "assets/components/pages/anji/page-14-01.jpg",
+    "assets/components/pages/anji/page-14-02.jpg",
+    "assets/components/pages/anji/page-14-03.jpg",
+    "assets/components/pages/anji/page-14-04.jpg",
+    "assets/components/pages/anji/page-14-05.jpg",
+    "assets/components/pages/anji/page-14-06.jpg"
+  ],
+  "image": "assets/components/pages/anji/page-14-01.jpg"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "comp_anji_meal_wangxiansheng",
+  "name": "王先笙家香味灵峰店",
+  "destination_id": "dest_anji",
+  "category": "meal",
+  "description": "环境较好的餐厅，适合作为灵峰度假区附近正餐。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/安吉产品介绍.pdf",
+  "source_pages": [
+    26
+  ],
+  "status": "active",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": ""
+  },
+  "tags": [
+    "正餐"
+  ],
+  "used_in_projects": [],
+  "image_candidates": [
+    "assets/components/pages/anji/page-26-01.jpg",
+    "assets/components/pages/anji/page-26-02.jpg",
+    "assets/components/pages/anji/page-26-03.jpg",
+    "assets/components/pages/anji/page-26-04.jpg",
+    "assets/components/pages/anji/page-26-05.jpg",
+    "assets/components/pages/anji/page-26-06.jpg"
+  ],
+  "image": "assets/components/pages/anji/page-26-01.jpg"
+}

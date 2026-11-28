@@ -1,0 +1,49 @@
+{
+  "id": "comp_anji_ticket_yunshang_caoyuan",
+  "name": "云上草原门票及索道",
+  "destination_id": "dest_anji",
+  "category": "ticket",
+  "description": "云上草原的入园与索道交通票组件。产品库未给出价格，部分项目可能另行收费。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/安吉产品介绍.pdf",
+  "source_pages": [
+    1,
+    2
+  ],
+  "status": "active",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [
+      "出行日期",
+      "票型",
+      "是否含索道",
+      "自费项目"
+    ],
+    "incompatible_with": [],
+    "notes": ""
+  },
+  "related_to": [
+    "comp_anji_scenic_yunshang_caoyuan"
+  ],
+  "price_status": "未提供",
+  "notes": [
+    "园区30+项目不限次数畅玩",
+    "哈逗车、冰雪世界、魔鬼秋千、云际小火车需要自费"
+  ],
+  "used_in_projects": [],
+  "image_candidates": [
+    "assets/components/pages/anji/page-01-01.jpg",
+    "assets/components/pages/anji/page-01-02.jpg",
+    "assets/components/pages/anji/page-01-03.jpg",
+    "assets/components/pages/anji/page-01-04.jpg",
+    "assets/components/pages/anji/page-01-05.jpg",
+    "assets/components/pages/anji/page-01-06.jpg",
+    "assets/components/pages/anji/page-02-01.jpg",
+    "assets/components/pages/anji/page-02-02.jpg",
+    "assets/components/pages/anji/page-02-03.jpg",
+    "assets/components/pages/anji/page-02-04.jpg",
+    "assets/components/pages/anji/page-02-05.jpg",
+    "assets/components/pages/anji/page-02-06.jpg"
+  ],
+  "image": "assets/components/pages/anji/page-01-01.jpg"
+}

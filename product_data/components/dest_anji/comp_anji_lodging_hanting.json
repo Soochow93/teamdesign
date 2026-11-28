@@ -1,0 +1,32 @@
+{
+  "id": "comp_anji_lodging_hanting",
+  "name": "安吉汉庭酒店",
+  "destination_id": "dest_anji",
+  "category": "lodging",
+  "description": "产品库在餐厅介绍段落后列出该酒店名称，未提供房量、星级或配套详情。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/安吉产品介绍.pdf",
+  "source_pages": [
+    24
+  ],
+  "status": "active",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": ""
+  },
+  "notes": [
+    "原始资料仅出现名称，待补充具体信息"
+  ],
+  "used_in_projects": [],
+  "image_candidates": [
+    "assets/components/pages/anji/page-24-01.jpg",
+    "assets/components/pages/anji/page-24-02.jpg",
+    "assets/components/pages/anji/page-24-03.jpg",
+    "assets/components/pages/anji/page-24-04.jpg",
+    "assets/components/pages/anji/page-24-05.jpg",
+    "assets/components/pages/anji/page-24-06.jpg"
+  ],
+  "image": "assets/components/pages/anji/page-24-01.jpg"
+}

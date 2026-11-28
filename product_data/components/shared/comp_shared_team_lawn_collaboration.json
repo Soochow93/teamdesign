@@ -1,0 +1,25 @@
+{
+  "id": "comp_shared_team_lawn_collaboration",
+  "name": "草坪协作类团建游戏",
+  "destination_id": "shared",
+  "category": "team_building_activity",
+  "description": "包含破冰、分组和3个协作类游戏，含协作类道具，时长约1.5小时。",
+  "source_scope": "project_only",
+  "source_pdf": null,
+  "source_pages": [],
+  "status": "active",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": ""
+  },
+  "duration": "约1.5小时",
+  "participants": "适用于团队人数，具体按场地确认",
+  "observed_only": true,
+  "used_in_projects": [
+    "proj_anji_yunshang_caoyuan_day50",
+    "proj_anji_jiale_bi_day50",
+    "proj_anji_luhe_day50"
+  ]
+}

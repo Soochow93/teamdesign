@@ -1,0 +1,35 @@
+{
+  "id": "comp_qd_drift_wangzigu",
+  "name": "王子谷漂流",
+  "destination_id": "dest_qiandaohu",
+  "category": "activity",
+  "description": "全程约4公里，落差约100米，急流、浅滩和缓潭结合，身高要求约1.2米。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/千岛湖产品介绍.pdf",
+  "source_pages": [
+    9
+  ],
+  "status": "active",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": ""
+  },
+  "distance": "约4km",
+  "height_requirement": "约1.2m",
+  "tags": [
+    "漂流",
+    "亲子/刺激"
+  ],
+  "used_in_projects": [],
+  "image_candidates": [
+    "assets/components/pages/qiandaohu/page-09-01.jpg",
+    "assets/components/pages/qiandaohu/page-09-02.jpg",
+    "assets/components/pages/qiandaohu/page-09-03.jpg",
+    "assets/components/pages/qiandaohu/page-09-04.jpg",
+    "assets/components/pages/qiandaohu/page-09-05.jpg",
+    "assets/components/pages/qiandaohu/page-09-06.jpg"
+  ],
+  "image": "assets/components/pages/qiandaohu/page-09-01.jpg"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "comp_qd_lodging_puwei",
+  "name": "千岛湖璞蔚逸趣度假村",
+  "destination_id": "dest_qiandaohu",
+  "category": "lodging",
+  "description": "4钻度假村，2025年开业，271间客房，配备桌球、乒乓球、桌面足球和健身房。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/千岛湖产品介绍.pdf",
+  "source_pages": [
+    12
+  ],
+  "status": "active",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": ""
+  },
+  "rating": "4钻",
+  "room_count": 271,
+  "opening_year": 2025,
+  "used_in_projects": [],
+  "image_candidates": [
+    "assets/components/pages/qiandaohu/page-12-01.jpg",
+    "assets/components/pages/qiandaohu/page-12-02.jpg",
+    "assets/components/pages/qiandaohu/page-12-03.jpg",
+    "assets/components/pages/qiandaohu/page-12-04.jpg",
+    "assets/components/pages/qiandaohu/page-12-05.jpg",
+    "assets/components/pages/qiandaohu/page-12-06.jpg"
+  ],
+  "image": "assets/components/pages/qiandaohu/page-12-01.jpg"
+}

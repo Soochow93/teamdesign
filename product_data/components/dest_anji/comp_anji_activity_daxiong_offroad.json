@@ -1,0 +1,37 @@
+{
+  "id": "comp_anji_activity_daxiong_offroad",
+  "name": "大熊越野车中级涉水赛道",
+  "destination_id": "dest_anji",
+  "category": "activity",
+  "description": "全程涉水，训练场约10-15分钟，赛道体验约30分钟，刺激程度约4，适合大多数人。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/安吉产品介绍.pdf",
+  "source_pages": [
+    3
+  ],
+  "status": "active",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [
+      "身高/年龄限制",
+      "天气",
+      "驾驶资格"
+    ],
+    "incompatible_with": [],
+    "notes": ""
+  },
+  "duration": "约40-45分钟",
+  "related_to": [
+    "comp_anji_scenic_daxiong"
+  ],
+  "used_in_projects": [],
+  "image_candidates": [
+    "assets/components/pages/anji/page-03-01.jpg",
+    "assets/components/pages/anji/page-03-02.jpg",
+    "assets/components/pages/anji/page-03-03.jpg",
+    "assets/components/pages/anji/page-03-04.jpg",
+    "assets/components/pages/anji/page-03-05.jpg",
+    "assets/components/pages/anji/page-03-06.jpg"
+  ],
+  "image": "assets/components/pages/anji/page-03-01.jpg"
+}

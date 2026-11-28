@@ -1,0 +1,35 @@
+{
+  "id": "comp_anji_scenic_zhebei_canyon",
+  "name": "浙北大峡谷",
+  "destination_id": "dest_anji",
+  "category": "scenic_experience",
+  "description": "峡谷秘境、瀑布、山间步道与12个玩乐项目，可徒步上山或选择索道。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/安吉产品介绍.pdf",
+  "source_pages": [
+    5
+  ],
+  "status": "active",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": ""
+  },
+  "duration": "未提供",
+  "tags": [
+    "峡谷",
+    "徒步",
+    "高空项目"
+  ],
+  "used_in_projects": [],
+  "image_candidates": [
+    "assets/components/pages/anji/page-05-01.jpg",
+    "assets/components/pages/anji/page-05-02.jpg",
+    "assets/components/pages/anji/page-05-03.jpg",
+    "assets/components/pages/anji/page-05-04.jpg",
+    "assets/components/pages/anji/page-05-05.jpg",
+    "assets/components/pages/anji/page-05-06.jpg"
+  ],
+  "image": "assets/components/pages/anji/page-05-01.jpg"
+}

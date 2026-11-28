@@ -1,0 +1,45 @@
+{
+  "id": "comp_tl_activity_maling",
+  "name": "马岭古道及古村落",
+  "destination_id": "dest_tonglu",
+  "category": "activity",
+  "description": "精华段约3公里，串联石舍村、茆坪村、邵家、蟹坑口村和芦茨村，可体验吊桥、水坝和划船。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/桐庐产品介绍.pdf",
+  "source_pages": [
+    4,
+    5
+  ],
+  "status": "active",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": ""
+  },
+  "duration": "建议2小时",
+  "distance": "全线约12km，精华段约3km",
+  "tags": [
+    "徒步",
+    "古村落",
+    "玩水"
+  ],
+  "used_in_projects": [
+    "proj_tonglu_qingqing_25"
+  ],
+  "image_candidates": [
+    "assets/components/pages/tonglu/page-04-01.jpg",
+    "assets/components/pages/tonglu/page-04-02.jpg",
+    "assets/components/pages/tonglu/page-04-03.jpg",
+    "assets/components/pages/tonglu/page-04-04.jpg",
+    "assets/components/pages/tonglu/page-04-05.jpg",
+    "assets/components/pages/tonglu/page-04-06.jpg",
+    "assets/components/pages/tonglu/page-05-01.jpg",
+    "assets/components/pages/tonglu/page-05-02.jpg",
+    "assets/components/pages/tonglu/page-05-03.jpg",
+    "assets/components/pages/tonglu/page-05-04.jpg",
+    "assets/components/pages/tonglu/page-05-05.jpg",
+    "assets/components/pages/tonglu/page-05-06.jpg"
+  ],
+  "image": "assets/components/pages/tonglu/page-04-01.jpg"
+}

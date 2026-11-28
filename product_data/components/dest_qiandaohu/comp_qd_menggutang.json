@@ -1,0 +1,36 @@
+{
+  "id": "comp_qd_menggutang",
+  "name": "梦姑塘文化公园",
+  "destination_id": "dest_qiandaohu",
+  "category": "scenic_experience",
+  "description": "免费开放的城市山地公园，可徒步、祈福、登高观湖。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/千岛湖产品介绍.pdf",
+  "source_pages": [
+    4
+  ],
+  "status": "active",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": ""
+  },
+  "duration": "未提供",
+  "ticket": "free",
+  "tags": [
+    "免费",
+    "徒步",
+    "人文"
+  ],
+  "used_in_projects": [],
+  "image_candidates": [
+    "assets/components/pages/qiandaohu/page-04-01.jpg",
+    "assets/components/pages/qiandaohu/page-04-02.jpg",
+    "assets/components/pages/qiandaohu/page-04-03.jpg",
+    "assets/components/pages/qiandaohu/page-04-04.jpg",
+    "assets/components/pages/qiandaohu/page-04-05.jpg",
+    "assets/components/pages/qiandaohu/page-04-06.jpg"
+  ],
+  "image": "assets/components/pages/qiandaohu/page-04-01.jpg"
+}

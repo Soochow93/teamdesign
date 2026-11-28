@@ -1,0 +1,35 @@
+{
+  "id": "comp_qd_center_cruise",
+  "name": "千岛湖豪华休闲游",
+  "destination_id": "dest_qiandaohu",
+  "category": "scenic_experience",
+  "description": "中心湖区游船加登岛，游玩梅峰岛和月光岛，游船上自助午餐，游船随机不指定。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/千岛湖产品介绍.pdf",
+  "source_pages": [
+    2
+  ],
+  "status": "active",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": ""
+  },
+  "duration": "未提供",
+  "tags": [
+    "游船",
+    "登岛",
+    "午餐"
+  ],
+  "used_in_projects": [],
+  "image_candidates": [
+    "assets/components/pages/qiandaohu/page-02-01.jpg",
+    "assets/components/pages/qiandaohu/page-02-02.jpg",
+    "assets/components/pages/qiandaohu/page-02-03.jpg",
+    "assets/components/pages/qiandaohu/page-02-04.jpg",
+    "assets/components/pages/qiandaohu/page-02-05.jpg",
+    "assets/components/pages/qiandaohu/page-02-06.jpg"
+  ],
+  "image": "assets/components/pages/qiandaohu/page-02-01.jpg"
+}

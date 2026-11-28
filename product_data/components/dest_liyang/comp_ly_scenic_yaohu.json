@@ -1,0 +1,42 @@
+{
+  "id": "comp_ly_scenic_yaohu",
+  "name": "窑湖小镇",
+  "destination_id": "dest_liyang",
+  "category": "scenic_experience",
+  "description": "主题乐园式度假小镇，含6.2公里云上小火车、陶文化体验、日间表演和夜间水秀烟花。位于宜兴，距离溧阳较近。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/溧阳产品介绍.pdf",
+  "source_pages": [
+    2,
+    3
+  ],
+  "status": "active",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": ""
+  },
+  "duration": "未提供",
+  "tags": [
+    "小镇",
+    "小火车",
+    "夜游"
+  ],
+  "used_in_projects": [],
+  "image_candidates": [
+    "assets/components/pages/liyang/page-02-01.jpg",
+    "assets/components/pages/liyang/page-02-02.jpg",
+    "assets/components/pages/liyang/page-02-03.jpg",
+    "assets/components/pages/liyang/page-02-04.jpg",
+    "assets/components/pages/liyang/page-02-05.jpg",
+    "assets/components/pages/liyang/page-02-06.jpg",
+    "assets/components/pages/liyang/page-03-01.jpg",
+    "assets/components/pages/liyang/page-03-02.jpg",
+    "assets/components/pages/liyang/page-03-03.jpg",
+    "assets/components/pages/liyang/page-03-04.jpg",
+    "assets/components/pages/liyang/page-03-05.jpg",
+    "assets/components/pages/liyang/page-03-06.jpg"
+  ],
+  "image": "assets/components/pages/liyang/page-02-01.jpg"
+}

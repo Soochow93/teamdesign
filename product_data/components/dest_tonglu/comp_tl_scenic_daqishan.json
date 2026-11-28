@@ -1,0 +1,35 @@
+{
+  "id": "comp_tl_scenic_daqishan",
+  "name": "大奇山森林公园",
+  "destination_id": "dest_tonglu",
+  "category": "scenic_experience",
+  "description": "爬山、溯溪、玩水和徒步一体，含果冻湖、小蓝湖、水帘瀑布、峡谷和轻松步道。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/桐庐产品介绍.pdf",
+  "source_pages": [
+    3
+  ],
+  "status": "active",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": ""
+  },
+  "duration": "建议2-3小时",
+  "tags": [
+    "森林",
+    "溯溪",
+    "徒步"
+  ],
+  "used_in_projects": [],
+  "image_candidates": [
+    "assets/components/pages/tonglu/page-03-01.jpg",
+    "assets/components/pages/tonglu/page-03-02.jpg",
+    "assets/components/pages/tonglu/page-03-03.jpg",
+    "assets/components/pages/tonglu/page-03-04.jpg",
+    "assets/components/pages/tonglu/page-03-05.jpg",
+    "assets/components/pages/tonglu/page-03-06.jpg"
+  ],
+  "image": "assets/components/pages/tonglu/page-03-01.jpg"
+}

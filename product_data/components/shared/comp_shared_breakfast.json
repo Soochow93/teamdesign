@@ -1,0 +1,22 @@
+{
+  "id": "comp_shared_breakfast",
+  "name": "酒店早餐",
+  "destination_id": "shared",
+  "category": "meal",
+  "description": "住宿方案中出现酒店早餐或早餐后出发。具体是否包含需按住宿产品确认。",
+  "source_scope": "project_only",
+  "source_pdf": null,
+  "source_pages": [],
+  "status": "active",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": ""
+  },
+  "observed_only": true,
+  "used_in_projects": [
+    "proj_anji_yunshang_overnight40",
+    "proj_anji_yunxiangzhi_25"
+  ]
+}

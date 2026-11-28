@@ -1,0 +1,37 @@
+{
+  "id": "comp_qd_water_park",
+  "name": "希尔顿水上乐园",
+  "destination_id": "dest_qiandaohu",
+  "category": "scenic_experience",
+  "description": "欢乐套票含游艇、香蕉船、电瓶船、皮划艇、水上闯关、步行球、水上魔毯和萌宠滑滑梯，适合夏季。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/千岛湖产品介绍.pdf",
+  "source_pages": [
+    8
+  ],
+  "status": "active",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": ""
+  },
+  "duration": "建议3-4小时",
+  "season": [
+    "夏季"
+  ],
+  "tags": [
+    "水上乐园",
+    "皮划艇"
+  ],
+  "used_in_projects": [],
+  "image_candidates": [
+    "assets/components/pages/qiandaohu/page-08-01.jpg",
+    "assets/components/pages/qiandaohu/page-08-02.jpg",
+    "assets/components/pages/qiandaohu/page-08-03.jpg",
+    "assets/components/pages/qiandaohu/page-08-04.jpg",
+    "assets/components/pages/qiandaohu/page-08-05.jpg",
+    "assets/components/pages/qiandaohu/page-08-06.jpg"
+  ],
+  "image": "assets/components/pages/qiandaohu/page-08-01.jpg"
+}

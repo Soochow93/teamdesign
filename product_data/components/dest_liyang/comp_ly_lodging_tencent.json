@@ -1,0 +1,31 @@
+{
+  "id": "comp_ly_lodging_tencent",
+  "name": "溧阳腾讯智慧云酒店",
+  "destination_id": "dest_liyang",
+  "category": "lodging",
+  "description": "3钻酒店，74间客房，配备会议室，性价比之选。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/溧阳产品介绍.pdf",
+  "source_pages": [
+    9
+  ],
+  "status": "active",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": ""
+  },
+  "rating": "3钻",
+  "room_count": 74,
+  "used_in_projects": [],
+  "image_candidates": [
+    "assets/components/pages/liyang/page-09-01.jpg",
+    "assets/components/pages/liyang/page-09-02.jpg",
+    "assets/components/pages/liyang/page-09-03.jpg",
+    "assets/components/pages/liyang/page-09-04.jpg",
+    "assets/components/pages/liyang/page-09-05.jpg",
+    "assets/components/pages/liyang/page-09-06.jpg"
+  ],
+  "image": "assets/components/pages/liyang/page-09-01.jpg"
+}

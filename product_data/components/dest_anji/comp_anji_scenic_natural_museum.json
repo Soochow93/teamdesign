@@ -1,0 +1,35 @@
+{
+  "id": "comp_anji_scenic_natural_museum",
+  "name": "浙江自然博物馆安吉馆",
+  "destination_id": "dest_anji",
+  "category": "scenic_experience",
+  "description": "大型自然博物馆，分地质馆、贝林馆、海洋馆、自然艺术馆、恐龙馆和生态馆，适合科普教育与亲子研学。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/安吉产品介绍.pdf",
+  "source_pages": [
+    8
+  ],
+  "status": "active",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": ""
+  },
+  "duration": "未提供",
+  "tags": [
+    "博物馆",
+    "研学",
+    "亲子"
+  ],
+  "used_in_projects": [],
+  "image_candidates": [
+    "assets/components/pages/anji/page-08-01.jpg",
+    "assets/components/pages/anji/page-08-02.jpg",
+    "assets/components/pages/anji/page-08-03.jpg",
+    "assets/components/pages/anji/page-08-04.jpg",
+    "assets/components/pages/anji/page-08-05.jpg",
+    "assets/components/pages/anji/page-08-06.jpg"
+  ],
+  "image": "assets/components/pages/anji/page-08-01.jpg"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "comp_qd_lodging_renli",
+  "name": "千岛湖仁里民宿",
+  "destination_id": "dest_qiandaohu",
+  "category": "lodging",
+  "description": "里商店民宿，26间房，约50平方米起，配备泳池、儿童乐园、餐厅、台球、会议室和KTV。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/千岛湖产品介绍.pdf",
+  "source_pages": [
+    13
+  ],
+  "status": "active",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": ""
+  },
+  "room_count": 26,
+  "tags": [
+    "民宿",
+    "湖景/度假",
+    "亲子"
+  ],
+  "used_in_projects": [],
+  "image_candidates": [
+    "assets/components/pages/qiandaohu/page-13-01.jpg",
+    "assets/components/pages/qiandaohu/page-13-02.jpg",
+    "assets/components/pages/qiandaohu/page-13-03.jpg",
+    "assets/components/pages/qiandaohu/page-13-04.jpg",
+    "assets/components/pages/qiandaohu/page-13-05.jpg",
+    "assets/components/pages/qiandaohu/page-13-06.jpg"
+  ],
+  "image": "assets/components/pages/qiandaohu/page-13-01.jpg"
+}

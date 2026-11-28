@@ -1,0 +1,31 @@
+{
+  "id": "comp_ly_lodging_huafu",
+  "name": "溧阳华府智选假日酒店",
+  "destination_id": "dest_liyang",
+  "category": "lodging",
+  "description": "4钻酒店，位于市区，242间客房，配备健身房、会议室、棋牌室、儿童乐园和洗衣房。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/溧阳产品介绍.pdf",
+  "source_pages": [
+    8
+  ],
+  "status": "active",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": ""
+  },
+  "rating": "4钻",
+  "room_count": 242,
+  "used_in_projects": [],
+  "image_candidates": [
+    "assets/components/pages/liyang/page-08-01.jpg",
+    "assets/components/pages/liyang/page-08-02.jpg",
+    "assets/components/pages/liyang/page-08-03.jpg",
+    "assets/components/pages/liyang/page-08-04.jpg",
+    "assets/components/pages/liyang/page-08-05.jpg",
+    "assets/components/pages/liyang/page-08-06.jpg"
+  ],
+  "image": "assets/components/pages/liyang/page-08-01.jpg"
+}

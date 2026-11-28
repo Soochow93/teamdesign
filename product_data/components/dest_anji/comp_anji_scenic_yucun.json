@@ -1,0 +1,37 @@
+{
+  "id": "comp_anji_scenic_yucun",
+  "name": "余村",
+  "destination_id": "dest_anji",
+  "category": "scenic_experience",
+  "description": "“绿水青山就是金山银山”理念发源地，可参观图书馆、竹建筑和石碑，团队可预约观看纪录片。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/安吉产品介绍.pdf",
+  "source_pages": [
+    10
+  ],
+  "status": "active",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": ""
+  },
+  "duration": "未提供",
+  "tags": [
+    "乡村",
+    "生态文明",
+    "研学"
+  ],
+  "used_in_projects": [
+    "proj_anji_yunxiangzhi_25"
+  ],
+  "image_candidates": [
+    "assets/components/pages/anji/page-10-01.jpg",
+    "assets/components/pages/anji/page-10-02.jpg",
+    "assets/components/pages/anji/page-10-03.jpg",
+    "assets/components/pages/anji/page-10-04.jpg",
+    "assets/components/pages/anji/page-10-05.jpg",
+    "assets/components/pages/anji/page-10-06.jpg"
+  ],
+  "image": "assets/components/pages/anji/page-10-01.jpg"
+}

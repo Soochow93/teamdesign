@@ -1,0 +1,32 @@
+{
+  "id": "comp_mg_lodging_ya_duo",
+  "name": "德清天安云谷亚朵酒店",
+  "destination_id": "dest_moganshan",
+  "category": "lodging",
+  "description": "4钻酒店，2023年开业，131间房。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/莫干山产品介绍.pdf",
+  "source_pages": [
+    7
+  ],
+  "status": "active",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": ""
+  },
+  "rating": "4钻",
+  "room_count": 131,
+  "opening_year": 2023,
+  "used_in_projects": [],
+  "image_candidates": [
+    "assets/components/pages/moganshan/page-07-01.jpg",
+    "assets/components/pages/moganshan/page-07-02.jpg",
+    "assets/components/pages/moganshan/page-07-03.jpg",
+    "assets/components/pages/moganshan/page-07-04.jpg",
+    "assets/components/pages/moganshan/page-07-05.jpg",
+    "assets/components/pages/moganshan/page-07-06.jpg"
+  ],
+  "image": "assets/components/pages/moganshan/page-07-01.jpg"
+}

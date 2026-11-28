@@ -1,0 +1,32 @@
+{
+  "id": "comp_tl_lodging_vienna",
+  "name": "桐庐维也纳酒店",
+  "destination_id": "dest_tonglu",
+  "category": "lodging",
+  "description": "3钻酒店，2025年开业，93间房，靠近富春江，配备健身房和会议室。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/桐庐产品介绍.pdf",
+  "source_pages": [
+    10
+  ],
+  "status": "active",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": ""
+  },
+  "rating": "3钻",
+  "room_count": 93,
+  "opening_year": 2025,
+  "used_in_projects": [],
+  "image_candidates": [
+    "assets/components/pages/tonglu/page-10-01.jpg",
+    "assets/components/pages/tonglu/page-10-02.jpg",
+    "assets/components/pages/tonglu/page-10-03.jpg",
+    "assets/components/pages/tonglu/page-10-04.jpg",
+    "assets/components/pages/tonglu/page-10-05.jpg",
+    "assets/components/pages/tonglu/page-10-06.jpg"
+  ],
+  "image": "assets/components/pages/tonglu/page-10-01.jpg"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "comp_mg_lodging_longshan",
+  "name": "龙山湖高尔夫度假酒店",
+  "destination_id": "dest_moganshan",
+  "category": "lodging",
+  "description": "4钻酒店，2022年开业，66间客房，每个房间赠送高尔夫练习球30个。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/莫干山产品介绍.pdf",
+  "source_pages": [
+    6
+  ],
+  "status": "active",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": ""
+  },
+  "rating": "4钻",
+  "room_count": 66,
+  "opening_year": 2022,
+  "used_in_projects": [],
+  "image_candidates": [
+    "assets/components/pages/moganshan/page-06-01.jpg",
+    "assets/components/pages/moganshan/page-06-02.jpg",
+    "assets/components/pages/moganshan/page-06-03.jpg",
+    "assets/components/pages/moganshan/page-06-04.jpg",
+    "assets/components/pages/moganshan/page-06-05.jpg",
+    "assets/components/pages/moganshan/page-06-06.jpg"
+  ],
+  "image": "assets/components/pages/moganshan/page-06-01.jpg"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "comp_project_meal_moganshan_local",
+  "name": "莫干山本地特色菜",
+  "destination_id": "dest_moganshan",
+  "category": "meal",
+  "description": "项目中安排的莫干山本地特色菜用餐，具体餐厅未指明。",
+  "source_scope": "project_only",
+  "source_pdf": null,
+  "source_pages": [],
+  "status": "active",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": ""
+  },
+  "observed_only": true,
+  "used_in_projects": [
+    "proj_moganshan_tianxi_25"
+  ],
+  "image_candidates": [
+    "assets/components/pages/moganshan/page-01-01.jpg",
+    "assets/components/pages/moganshan/page-01-04.jpg",
+    "assets/components/pages/moganshan/page-02-01.jpg",
+    "assets/components/pages/moganshan/page-02-04.jpg",
+    "assets/components/pages/moganshan/page-03-01.jpg",
+    "assets/components/pages/moganshan/page-03-04.jpg",
+    "assets/components/pages/moganshan/page-04-01.jpg",
+    "assets/components/pages/moganshan/page-04-04.jpg",
+    "assets/components/pages/moganshan/page-05-01.jpg",
+    "assets/components/pages/moganshan/page-05-04.jpg",
+    "assets/components/pages/moganshan/page-06-01.jpg",
+    "assets/components/pages/moganshan/page-06-04.jpg",
+    "assets/components/pages/moganshan/page-07-01.jpg",
+    "assets/components/pages/moganshan/page-07-04.jpg",
+    "assets/components/pages/moganshan/page-08-01.jpg",
+    "assets/components/pages/moganshan/page-08-04.jpg",
+    "assets/components/pages/moganshan/page-09-01.jpg",
+    "assets/components/pages/moganshan/page-10-06.jpg"
+  ],
+  "image": "assets/components/pages/moganshan/page-01-01.jpg"
+}

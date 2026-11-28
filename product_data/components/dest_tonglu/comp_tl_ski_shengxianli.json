@@ -1,0 +1,36 @@
+{
+  "id": "comp_tl_ski_shengxianli",
+  "name": "桐庐生仙里国际滑雪场",
+  "destination_id": "dest_tonglu",
+  "category": "activity",
+  "description": "4条雪道，包括2条中级、1条初级和1条练习道，雪道面积约10万平方米。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/桐庐产品介绍.pdf",
+  "source_pages": [
+    7
+  ],
+  "status": "active",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": ""
+  },
+  "duration": "建议2-4小时",
+  "season": [
+    "冬季"
+  ],
+  "tags": [
+    "滑雪"
+  ],
+  "used_in_projects": [],
+  "image_candidates": [
+    "assets/components/pages/tonglu/page-07-01.jpg",
+    "assets/components/pages/tonglu/page-07-02.jpg",
+    "assets/components/pages/tonglu/page-07-03.jpg",
+    "assets/components/pages/tonglu/page-07-04.jpg",
+    "assets/components/pages/tonglu/page-07-05.jpg",
+    "assets/components/pages/tonglu/page-07-06.jpg"
+  ],
+  "image": "assets/components/pages/tonglu/page-07-01.jpg"
+}

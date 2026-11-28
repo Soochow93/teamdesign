@@ -1,0 +1,35 @@
+{
+  "id": "comp_anji_activity_zhangli_hiking",
+  "name": "章里古道徒步",
+  "destination_id": "dest_anji",
+  "category": "activity",
+  "description": "竹林深处的入门级徒步路线，串联乌石古道、飞瀑水雾和天然石屋，全程约8公里。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/安吉产品介绍.pdf",
+  "source_pages": [
+    12
+  ],
+  "status": "active",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": ""
+  },
+  "duration": "约2-3小时",
+  "distance": "约8km",
+  "tags": [
+    "徒步",
+    "自然风光"
+  ],
+  "used_in_projects": [],
+  "image_candidates": [
+    "assets/components/pages/anji/page-12-01.jpg",
+    "assets/components/pages/anji/page-12-02.jpg",
+    "assets/components/pages/anji/page-12-03.jpg",
+    "assets/components/pages/anji/page-12-04.jpg",
+    "assets/components/pages/anji/page-12-05.jpg",
+    "assets/components/pages/anji/page-12-06.jpg"
+  ],
+  "image": "assets/components/pages/anji/page-12-01.jpg"
+}

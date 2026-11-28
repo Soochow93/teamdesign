@@ -1,0 +1,36 @@
+{
+  "id": "comp_anji_scenic_daxiong",
+  "name": "大熊户外运动公园",
+  "destination_id": "dest_anji",
+  "category": "scenic_experience",
+  "description": "位于安吉与莫干山交界，安吉出发约30分钟。套票含越野车、真人 CS、射箭、小火车，并赠送草地飞盘、桌上足球、游戏机、台球、篮球、儿童乐园、大草地、桌游和棋牌。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/安吉产品介绍.pdf",
+  "source_pages": [
+    3
+  ],
+  "status": "active",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": ""
+  },
+  "duration": "套票建议半日",
+  "tags": [
+    "户外运动",
+    "越野车",
+    "真人CS",
+    "射箭"
+  ],
+  "used_in_projects": [],
+  "image_candidates": [
+    "assets/components/pages/anji/page-03-01.jpg",
+    "assets/components/pages/anji/page-03-02.jpg",
+    "assets/components/pages/anji/page-03-03.jpg",
+    "assets/components/pages/anji/page-03-04.jpg",
+    "assets/components/pages/anji/page-03-05.jpg",
+    "assets/components/pages/anji/page-03-06.jpg"
+  ],
+  "image": "assets/components/pages/anji/page-03-01.jpg"
+}

@@ -1,0 +1,5 @@
+.DS_Store
+.runtime/
+.playwright-cli/
+.playwright-mcp/
+tmp/

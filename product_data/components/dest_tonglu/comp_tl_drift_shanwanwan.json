@@ -1,0 +1,35 @@
+{
+  "id": "comp_tl_drift_shanwanwan",
+  "name": "山湾湾漂流",
+  "destination_id": "dest_tonglu",
+  "category": "activity",
+  "description": "全长约3.5公里，前半程刺激、后半程平缓，可坐三人，儿童身高要求约1.4米。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/桐庐产品介绍.pdf",
+  "source_pages": [
+    6
+  ],
+  "status": "active",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": ""
+  },
+  "distance": "约3.5km",
+  "height_requirement": "约1.4m",
+  "tags": [
+    "漂流",
+    "亲子"
+  ],
+  "used_in_projects": [],
+  "image_candidates": [
+    "assets/components/pages/tonglu/page-06-01.jpg",
+    "assets/components/pages/tonglu/page-06-02.jpg",
+    "assets/components/pages/tonglu/page-06-03.jpg",
+    "assets/components/pages/tonglu/page-06-04.jpg",
+    "assets/components/pages/tonglu/page-06-05.jpg",
+    "assets/components/pages/tonglu/page-06-06.jpg"
+  ],
+  "image": "assets/components/pages/tonglu/page-06-01.jpg"
+}

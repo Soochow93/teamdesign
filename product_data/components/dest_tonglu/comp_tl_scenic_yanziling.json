@@ -1,0 +1,42 @@
+{
+  "id": "comp_tl_scenic_yanziling",
+  "name": "严子陵钓台",
+  "destination_id": "dest_tonglu",
+  "category": "scenic_experience",
+  "description": "富春江小三峡游船、茶楼和登山观景结合的人文山水景区。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/桐庐产品介绍.pdf",
+  "source_pages": [
+    3,
+    4
+  ],
+  "status": "active",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": ""
+  },
+  "duration": "建议2-3小时",
+  "tags": [
+    "游船",
+    "人文",
+    "富春江"
+  ],
+  "used_in_projects": [],
+  "image_candidates": [
+    "assets/components/pages/tonglu/page-03-01.jpg",
+    "assets/components/pages/tonglu/page-03-02.jpg",
+    "assets/components/pages/tonglu/page-03-03.jpg",
+    "assets/components/pages/tonglu/page-03-04.jpg",
+    "assets/components/pages/tonglu/page-03-05.jpg",
+    "assets/components/pages/tonglu/page-03-06.jpg",
+    "assets/components/pages/tonglu/page-04-01.jpg",
+    "assets/components/pages/tonglu/page-04-02.jpg",
+    "assets/components/pages/tonglu/page-04-03.jpg",
+    "assets/components/pages/tonglu/page-04-04.jpg",
+    "assets/components/pages/tonglu/page-04-05.jpg",
+    "assets/components/pages/tonglu/page-04-06.jpg"
+  ],
+  "image": "assets/components/pages/tonglu/page-03-01.jpg"
+}

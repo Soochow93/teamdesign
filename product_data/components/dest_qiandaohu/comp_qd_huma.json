@@ -1,0 +1,35 @@
+{
+  "id": "comp_qd_huma",
+  "name": "沪马探险乐园",
+  "destination_id": "dest_qiandaohu",
+  "category": "scenic_experience",
+  "description": "一票通含滑板车、天空之岛、蹦极、缆车飞渡、玻璃旱滑道、水滑道、射击、UTV 越野车、萌宠乐园等。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/千岛湖产品介绍.pdf",
+  "source_pages": [
+    5
+  ],
+  "status": "active",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": ""
+  },
+  "duration": "建议3-4小时",
+  "tags": [
+    "户外乐园",
+    "高空",
+    "越野车"
+  ],
+  "used_in_projects": [],
+  "image_candidates": [
+    "assets/components/pages/qiandaohu/page-05-01.jpg",
+    "assets/components/pages/qiandaohu/page-05-02.jpg",
+    "assets/components/pages/qiandaohu/page-05-03.jpg",
+    "assets/components/pages/qiandaohu/page-05-04.jpg",
+    "assets/components/pages/qiandaohu/page-05-05.jpg",
+    "assets/components/pages/qiandaohu/page-05-06.jpg"
+  ],
+  "image": "assets/components/pages/qiandaohu/page-05-01.jpg"
+}

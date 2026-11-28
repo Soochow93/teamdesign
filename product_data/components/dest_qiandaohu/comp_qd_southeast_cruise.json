@@ -1,0 +1,34 @@
+{
+  "id": "comp_qd_southeast_cruise",
+  "name": "东南湖区游船",
+  "destination_id": "dest_qiandaohu",
+  "category": "scenic_experience",
+  "description": "游览黄山尖、天池岛和桂花岛，可观景、看鸟、看猴。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/千岛湖产品介绍.pdf",
+  "source_pages": [
+    3
+  ],
+  "status": "active",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": ""
+  },
+  "tags": [
+    "游船",
+    "登岛",
+    "观景"
+  ],
+  "used_in_projects": [],
+  "image_candidates": [
+    "assets/components/pages/qiandaohu/page-03-01.jpg",
+    "assets/components/pages/qiandaohu/page-03-02.jpg",
+    "assets/components/pages/qiandaohu/page-03-03.jpg",
+    "assets/components/pages/qiandaohu/page-03-04.jpg",
+    "assets/components/pages/qiandaohu/page-03-05.jpg",
+    "assets/components/pages/qiandaohu/page-03-06.jpg"
+  ],
+  "image": "assets/components/pages/qiandaohu/page-03-01.jpg"
+}

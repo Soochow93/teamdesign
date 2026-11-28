@@ -1,0 +1,33 @@
+{
+  "id": "comp_ly_meal_zhengxiaojie",
+  "name": "郑小姐的店·舌尖上的溧阳菜",
+  "destination_id": "dest_liyang",
+  "category": "meal",
+  "description": "沿街门面，环境一般但饭菜好吃，距离天目湖景区约10分钟。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/溧阳产品介绍.pdf",
+  "source_pages": [
+    6
+  ],
+  "status": "active",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": ""
+  },
+  "tags": [
+    "溧阳菜",
+    "正餐"
+  ],
+  "used_in_projects": [],
+  "image_candidates": [
+    "assets/components/pages/liyang/page-06-01.jpg",
+    "assets/components/pages/liyang/page-06-02.jpg",
+    "assets/components/pages/liyang/page-06-03.jpg",
+    "assets/components/pages/liyang/page-06-04.jpg",
+    "assets/components/pages/liyang/page-06-05.jpg",
+    "assets/components/pages/liyang/page-06-06.jpg"
+  ],
+  "image": "assets/components/pages/liyang/page-06-01.jpg"
+}
