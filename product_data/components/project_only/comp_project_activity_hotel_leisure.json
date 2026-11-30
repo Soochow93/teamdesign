@@ -1,0 +1,33 @@
+{
+  "id": "comp_project_activity_hotel_leisure",
+  "name": "酒店/民宿内自由娱乐",
+  "destination_id": null,
+  "category": "activity",
+  "description": "项目中安排入住后使用棋牌、KTV、台球、桌游等酒店或民宿设施，自行玩耍。",
+  "source_scope": "project_only",
+  "source_pdf": null,
+  "source_pages": [],
+  "status": "active",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": ""
+  },
+  "observed_only": true,
+  "used_in_projects": [
+    "proj_anji_yunshang_overnight40",
+    "proj_anji_yunxiangzhi_25",
+    "proj_moganshan_tianxi_25",
+    "proj_qiandaohu_yuefu_25",
+    "proj_tonglu_qingqing_25"
+  ],
+  "relation_label": "成品项目组件",
+  "source_pdfs": [
+    "product/11.21:22 40人团建 宁波出发.pdf",
+    "product/11.21:22 永康25人团建（安吉）.pdf",
+    "product/11.21:22 永康25人团建（莫干山）.pdf",
+    "product/11.21:22 永康25人团建（千岛湖）.pdf",
+    "product/11.21:22 永康25人团建（桐庐）.pdf"
+  ]
+}

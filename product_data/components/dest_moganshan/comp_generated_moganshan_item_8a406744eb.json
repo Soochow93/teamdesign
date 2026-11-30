@@ -1,0 +1,42 @@
+{
+  "id": "comp_generated_moganshan_item_8a406744eb",
+  "name": "南浔古镇",
+  "destination_id": "dest_moganshan",
+  "destination_ids": [
+    "dest_moganshan"
+  ],
+  "category": "scenic_experience",
+  "category_label": "景区",
+  "description": "南浔古镇是免大门票的5A景区。 南浔古镇值得打卡的免费景点有： 通津桥、百间楼，可体验便民水上巴士（3元/人），半小时一班（需 要提前排队买票），从丝绸码头到十字街码头。可体验丝业会馆，听南浔评弹，品三道茶（需要收费） ， 付费的小景点：刘氏梯号、嘉业藏书楼、小莲庄、宜园、张静江故居、张石铭故居（游玩小景点主要是 了解南浔的人文历史，建议配导游讲解服务）",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/莫干山产品介绍.pdf",
+  "source_pages": [
+    2
+  ],
+  "status": "active",
+  "relation_label": "产品库",
+  "generation_method": "pdftotext-heading-heuristic",
+  "needs_review": true,
+  "review_confidence": "medium",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": "生成草稿，发布前请人工确认名称、分类和描述。"
+  },
+  "image_candidates": [
+    "assets/components/pages/moganshan/page-03-01.jpg",
+    "assets/components/pages/moganshan/page-03-02.jpg",
+    "assets/components/pages/moganshan/page-03-03.jpg",
+    "assets/components/pages/moganshan/page-03-04.jpg",
+    "assets/components/pages/moganshan/page-03-05.jpg",
+    "assets/components/pages/moganshan/page-03-06.jpg",
+    "assets/components/pages/moganshan/page-03-07.jpg",
+    "assets/components/pages/moganshan/page-03-08.jpg",
+    "assets/components/pages/moganshan/page-03-09.jpg",
+    "assets/components/pages/moganshan/page-03-10.jpg",
+    "assets/components/pages/moganshan/page-03-11.jpg",
+    "assets/components/pages/moganshan/page-03-12.jpg"
+  ],
+  "image": "assets/components/pages/moganshan/page-03-01.jpg"
+}

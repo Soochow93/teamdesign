@@ -1,0 +1,36 @@
+{
+  "id": "comp_generated_moganshan_item_e60b84b245",
+  "name": "江南瑶坞",
+  "destination_id": "dest_moganshan",
+  "destination_ids": [
+    "dest_moganshan"
+  ],
+  "category": "scenic_experience",
+  "category_label": "景区",
+  "description": "性价比不如天际森谷 建在莫干山山上的户外乐园，在风景中玩耍，在玩耍中看风景，层叠的山峦，绿绿葱葱，坐索道上山观 赏江南小九寨。热门项目：落日城堡、云端飞车、龙吟漂流、天空之桥、轨道滑车。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/莫干山产品介绍.pdf",
+  "source_pages": [
+    2
+  ],
+  "status": "active",
+  "relation_label": "产品库",
+  "generation_method": "pdftotext-heading-heuristic",
+  "needs_review": true,
+  "review_confidence": "medium",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": "生成草稿，发布前请人工确认名称、分类和描述。"
+  },
+  "image_candidates": [
+    "assets/components/pages/moganshan/page-02-07.jpg",
+    "assets/components/pages/moganshan/page-02-08.jpg",
+    "assets/components/pages/moganshan/page-02-09.jpg",
+    "assets/components/pages/moganshan/page-02-10.jpg",
+    "assets/components/pages/moganshan/page-02-11.jpg",
+    "assets/components/pages/moganshan/page-02-12.jpg"
+  ],
+  "image": "assets/components/pages/moganshan/page-02-07.jpg"
+}

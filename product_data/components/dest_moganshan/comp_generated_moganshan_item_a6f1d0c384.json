@@ -1,0 +1,36 @@
+{
+  "id": "comp_generated_moganshan_item_a6f1d0c384",
+  "name": "天际森谷",
+  "destination_id": "dest_moganshan",
+  "destination_ids": [
+    "dest_moganshan"
+  ],
+  "category": "scenic_experience",
+  "category_label": "景区",
+  "description": "莫干山热门户外乐园，一票通项目：天际滑板车、竹海漂流、天际小火车、天际缆车、天际探险塔、高 空玻璃观景台、高空溜索、七彩滑道魔毯2号、空中漫步、时空隧道、射箭、生态滑草，赠送：疯狂大 转盘、高空探险网阵、星球营地(蹦蹦云、小溜索、天际滑梯、火山攀岩)、霍比特小村。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/莫干山产品介绍.pdf",
+  "source_pages": [
+    1
+  ],
+  "status": "active",
+  "relation_label": "产品库",
+  "generation_method": "pdftotext-heading-heuristic",
+  "needs_review": true,
+  "review_confidence": "low",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": "生成草稿，发布前请人工确认名称、分类和描述。"
+  },
+  "image_candidates": [
+    "assets/components/pages/moganshan/page-02-01.jpg",
+    "assets/components/pages/moganshan/page-02-02.jpg",
+    "assets/components/pages/moganshan/page-02-03.jpg",
+    "assets/components/pages/moganshan/page-02-04.jpg",
+    "assets/components/pages/moganshan/page-02-05.jpg",
+    "assets/components/pages/moganshan/page-02-06.jpg"
+  ],
+  "image": "assets/components/pages/moganshan/page-02-01.jpg"
+}

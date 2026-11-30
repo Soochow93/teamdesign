@@ -3,7 +3,7 @@
   "name": "景区导游讲解服务",
   "destination_id": "shared",
   "category": "guide",
-  "description": "可作为景区讲解组件。产品库明确提到莫干山风景区配导游讲解体验更佳，其他项目未明确配置。",
+  "description": "配导游讲解体验更佳",
   "source_scope": "project_only",
   "source_pdf": null,
   "source_pages": [],

@@ -4,9 +4,9 @@
   "purpose": "将景区产品库拆分为可组合的原子产品，并建立目的地与成品团建项目的关联关系。",
   "counts": {
     "destinations": 6,
-    "components": 161,
-    "projects": 9,
-    "duplicate_projects": 1
+    "components": 158,
+    "projects": 8,
+    "duplicate_projects": 0
   },
   "categories": {
     "transport": "交通",

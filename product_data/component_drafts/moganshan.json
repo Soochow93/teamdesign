@@ -1,0 +1,673 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-11-28",
+  "product": {
+    "key": "moganshan",
+    "name": "莫干山",
+    "destination_id": "dest_moganshan"
+  },
+  "source_pdf": "productlibrary/莫干山产品介绍.pdf",
+  "source_page_count": 10,
+  "generation_method": "pdftotext-heading-heuristic",
+  "needs_review": true,
+  "review_notes": [
+    "生成结果是候选组件草稿，需要人工确认组件边界、分类和描述。",
+    "项目来源内容不会自动并入产品库组件。"
+  ],
+  "components": [
+    {
+      "id": "comp_generated_moganshan_item_6431984912",
+      "name": "莫干山风景区",
+      "destination_id": "dest_moganshan",
+      "destination_ids": [
+        "dest_moganshan"
+      ],
+      "category": "scenic_experience",
+      "category_label": "景区",
+      "description": "知名度非常高，以至于莫干山都成了目的地的代名词。建议游览顺序：毛主席下塌处➡️剑池➡️荫山街 (大教堂)➡️旭光台➡️武陵村➡️白云山馆(芦花荡公园)➡️大坑景区 莫干山风景区有非常多名人名事，是一个人文景点，导游全程讲解更能领略莫干山底蕴～",
+      "source_scope": "product_library",
+      "source_pdf": "productlibrary/莫干山产品介绍.pdf",
+      "source_pages": [
+        1
+      ],
+      "status": "draft",
+      "relation_label": "产品库",
+      "generation_method": "pdftotext-heading-heuristic",
+      "needs_review": true,
+      "review_confidence": "medium",
+      "combination": {
+        "randomizable": true,
+        "requires_confirmation": [],
+        "incompatible_with": [],
+        "notes": "生成草稿，发布前请人工确认名称、分类和描述。"
+      },
+      "image_candidates": [
+        "assets/components/pages/moganshan/page-01-01.jpg",
+        "assets/components/pages/moganshan/page-01-02.jpg",
+        "assets/components/pages/moganshan/page-01-03.jpg",
+        "assets/components/pages/moganshan/page-01-04.jpg",
+        "assets/components/pages/moganshan/page-01-05.jpg",
+        "assets/components/pages/moganshan/page-01-06.jpg"
+      ],
+      "image": "assets/components/pages/moganshan/page-01-01.jpg"
+    },
+    {
+      "id": "comp_generated_moganshan_item_a6f1d0c384",
+      "name": "天际森谷",
+      "destination_id": "dest_moganshan",
+      "destination_ids": [
+        "dest_moganshan"
+      ],
+      "category": "scenic_experience",
+      "category_label": "景区",
+      "description": "莫干山热门户外乐园，一票通项目：天际滑板车、竹海漂流、天际小火车、天际缆车、天际探险塔、高 空玻璃观景台、高空溜索、七彩滑道魔毯2号、空中漫步、时空隧道、射箭、生态滑草，赠送：疯狂大 转盘、高空探险网阵、星球营地(蹦蹦云、小溜索、天际滑梯、火山攀岩)、霍比特小村。",
+      "source_scope": "product_library",
+      "source_pdf": "productlibrary/莫干山产品介绍.pdf",
+      "source_pages": [
+        1
+      ],
+      "status": "draft",
+      "relation_label": "产品库",
+      "generation_method": "pdftotext-heading-heuristic",
+      "needs_review": true,
+      "review_confidence": "low",
+      "combination": {
+        "randomizable": true,
+        "requires_confirmation": [],
+        "incompatible_with": [],
+        "notes": "生成草稿，发布前请人工确认名称、分类和描述。"
+      },
+      "image_candidates": [
+        "assets/components/pages/moganshan/page-02-01.jpg",
+        "assets/components/pages/moganshan/page-02-02.jpg",
+        "assets/components/pages/moganshan/page-02-03.jpg",
+        "assets/components/pages/moganshan/page-02-04.jpg",
+        "assets/components/pages/moganshan/page-02-05.jpg",
+        "assets/components/pages/moganshan/page-02-06.jpg"
+      ],
+      "image": "assets/components/pages/moganshan/page-02-01.jpg"
+    },
+    {
+      "id": "comp_generated_moganshan_item_e60b84b245",
+      "name": "江南瑶坞",
+      "destination_id": "dest_moganshan",
+      "destination_ids": [
+        "dest_moganshan"
+      ],
+      "category": "scenic_experience",
+      "category_label": "景区",
+      "description": "性价比不如天际森谷 建在莫干山山上的户外乐园，在风景中玩耍，在玩耍中看风景，层叠的山峦，绿绿葱葱，坐索道上山观 赏江南小九寨。热门项目：落日城堡、云端飞车、龙吟漂流、天空之桥、轨道滑车。",
+      "source_scope": "product_library",
+      "source_pdf": "productlibrary/莫干山产品介绍.pdf",
+      "source_pages": [
+        2
+      ],
+      "status": "draft",
+      "relation_label": "产品库",
+      "generation_method": "pdftotext-heading-heuristic",
+      "needs_review": true,
+      "review_confidence": "medium",
+      "combination": {
+        "randomizable": true,
+        "requires_confirmation": [],
+        "incompatible_with": [],
+        "notes": "生成草稿，发布前请人工确认名称、分类和描述。"
+      },
+      "image_candidates": [
+        "assets/components/pages/moganshan/page-02-07.jpg",
+        "assets/components/pages/moganshan/page-02-08.jpg",
+        "assets/components/pages/moganshan/page-02-09.jpg",
+        "assets/components/pages/moganshan/page-02-10.jpg",
+        "assets/components/pages/moganshan/page-02-11.jpg",
+        "assets/components/pages/moganshan/page-02-12.jpg"
+      ],
+      "image": "assets/components/pages/moganshan/page-02-07.jpg"
+    },
+    {
+      "id": "comp_generated_moganshan_item_8a406744eb",
+      "name": "南浔古镇",
+      "destination_id": "dest_moganshan",
+      "destination_ids": [
+        "dest_moganshan"
+      ],
+      "category": "scenic_experience",
+      "category_label": "景区",
+      "description": "南浔古镇是免大门票的5A景区。 南浔古镇值得打卡的免费景点有： 通津桥、百间楼，可体验便民水上巴士（3元/人），半小时一班（需 要提前排队买票），从丝绸码头到十字街码头。可体验丝业会馆，听南浔评弹，品三道茶（需要收费） ， 付费的小景点：刘氏梯号、嘉业藏书楼、小莲庄、宜园、张静江故居、张石铭故居（游玩小景点主要是 了解南浔的人文历史，建议配导游讲解服务）",
+      "source_scope": "product_library",
+      "source_pdf": "productlibrary/莫干山产品介绍.pdf",
+      "source_pages": [
+        2
+      ],
+      "status": "draft",
+      "relation_label": "产品库",
+      "generation_method": "pdftotext-heading-heuristic",
+      "needs_review": true,
+      "review_confidence": "medium",
+      "combination": {
+        "randomizable": true,
+        "requires_confirmation": [],
+        "incompatible_with": [],
+        "notes": "生成草稿，发布前请人工确认名称、分类和描述。"
+      },
+      "image_candidates": [
+        "assets/components/pages/moganshan/page-03-01.jpg",
+        "assets/components/pages/moganshan/page-03-02.jpg",
+        "assets/components/pages/moganshan/page-03-03.jpg",
+        "assets/components/pages/moganshan/page-03-04.jpg",
+        "assets/components/pages/moganshan/page-03-05.jpg",
+        "assets/components/pages/moganshan/page-03-06.jpg",
+        "assets/components/pages/moganshan/page-03-07.jpg",
+        "assets/components/pages/moganshan/page-03-08.jpg",
+        "assets/components/pages/moganshan/page-03-09.jpg",
+        "assets/components/pages/moganshan/page-03-10.jpg",
+        "assets/components/pages/moganshan/page-03-11.jpg",
+        "assets/components/pages/moganshan/page-03-12.jpg"
+      ],
+      "image": "assets/components/pages/moganshan/page-03-01.jpg"
+    },
+    {
+      "id": "comp_generated_moganshan_item_2ce5d52abe",
+      "name": "大熊户外乐园",
+      "destination_id": "dest_moganshan",
+      "destination_ids": [
+        "dest_moganshan"
+      ],
+      "category": "scenic_experience",
+      "category_label": "景区",
+      "description": "适合成人，莫干山脚下值得一玩的户外俱乐部，大熊套票一票全含：越野车（高级线路，40分钟左 右，含涉水，荒野穿越）、真人cs、射箭、小火车；赠送：草地飞盘、桌上足球、游戏机、台球、篮 球、儿童乐园、大草地、各种桌游、各种棋牌。除此以外还有桨板/皮划艇、天幕烧烤、路亚钓鱼可以 体验",
+      "source_scope": "product_library",
+      "source_pdf": "productlibrary/莫干山产品介绍.pdf",
+      "source_pages": [
+        3
+      ],
+      "status": "draft",
+      "relation_label": "产品库",
+      "generation_method": "pdftotext-heading-heuristic",
+      "needs_review": true,
+      "review_confidence": "medium",
+      "combination": {
+        "randomizable": true,
+        "requires_confirmation": [],
+        "incompatible_with": [],
+        "notes": "生成草稿，发布前请人工确认名称、分类和描述。"
+      },
+      "image_candidates": [
+        "assets/components/pages/moganshan/page-04-01.jpg",
+        "assets/components/pages/moganshan/page-04-02.jpg",
+        "assets/components/pages/moganshan/page-04-03.jpg",
+        "assets/components/pages/moganshan/page-04-04.jpg",
+        "assets/components/pages/moganshan/page-04-05.jpg",
+        "assets/components/pages/moganshan/page-04-06.jpg"
+      ],
+      "image": "assets/components/pages/moganshan/page-04-01.jpg"
+    },
+    {
+      "id": "comp_generated_moganshan_item_211c9b3329",
+      "name": "碧坞龙潭",
+      "destination_id": "dest_moganshan",
+      "destination_ids": [
+        "dest_moganshan"
+      ],
+      "category": "scenic_experience",
+      "category_label": "景区",
+      "description": "碧坞龙潭是一处幽静的山间秘境。清澈的溪流穿行于竹林峡谷之间，形成多级瀑布与碧潭，景色清幽宜 人。这里空气清新，负氧离子丰富，是避暑纳凉、亲近自然的绝佳去处。",
+      "source_scope": "product_library",
+      "source_pdf": "productlibrary/莫干山产品介绍.pdf",
+      "source_pages": [
+        4
+      ],
+      "status": "draft",
+      "relation_label": "产品库",
+      "generation_method": "pdftotext-heading-heuristic",
+      "needs_review": true,
+      "review_confidence": "low",
+      "combination": {
+        "randomizable": true,
+        "requires_confirmation": [],
+        "incompatible_with": [],
+        "notes": "生成草稿，发布前请人工确认名称、分类和描述。"
+      },
+      "image_candidates": [
+        "assets/components/pages/moganshan/page-04-07.jpg",
+        "assets/components/pages/moganshan/page-04-08.jpg",
+        "assets/components/pages/moganshan/page-04-09.jpg",
+        "assets/components/pages/moganshan/page-04-10.jpg",
+        "assets/components/pages/moganshan/page-04-11.jpg",
+        "assets/components/pages/moganshan/page-04-12.jpg"
+      ],
+      "image": "assets/components/pages/moganshan/page-04-07.jpg"
+    },
+    {
+      "id": "comp_generated_moganshan_item_982740e749",
+      "name": "庾村",
+      "destination_id": "dest_moganshan",
+      "destination_ids": [
+        "dest_moganshan"
+      ],
+      "category": "scenic_experience",
+      "category_label": "景区",
+      "description": "位于莫干山镇，地处莫干山脚下，是进入莫干山风景区的必经之路。特色民国风情小镇，庾村保留了 民国时期的建筑风格，街道上有梧桐树、莫干山老车站（庾村车站旧址）、钟楼等怀旧元素。这里聚集 了文创店铺、咖啡馆、民宿、手工艺品店等，是文艺青年的打卡地，庾村广场的钟楼上停留了很多白 鸽。",
+      "source_scope": "product_library",
+      "source_pdf": "productlibrary/莫干山产品介绍.pdf",
+      "source_pages": [
+        4
+      ],
+      "status": "draft",
+      "relation_label": "产品库",
+      "generation_method": "pdftotext-heading-heuristic",
+      "needs_review": true,
+      "review_confidence": "low",
+      "combination": {
+        "randomizable": true,
+        "requires_confirmation": [],
+        "incompatible_with": [],
+        "notes": "生成草稿，发布前请人工确认名称、分类和描述。"
+      },
+      "image_candidates": [
+        "assets/components/pages/moganshan/page-05-01.jpg",
+        "assets/components/pages/moganshan/page-05-02.jpg",
+        "assets/components/pages/moganshan/page-05-03.jpg",
+        "assets/components/pages/moganshan/page-05-04.jpg",
+        "assets/components/pages/moganshan/page-05-05.jpg",
+        "assets/components/pages/moganshan/page-05-06.jpg"
+      ],
+      "image": "assets/components/pages/moganshan/page-05-01.jpg"
+    },
+    {
+      "id": "comp_generated_moganshan_item_6f8228e413",
+      "name": "大熊户外营地",
+      "destination_id": "dest_moganshan",
+      "destination_ids": [
+        "dest_moganshan"
+      ],
+      "category": "camp",
+      "category_label": "营地",
+      "description": "天幕烧烤、篝火晚会、团建活动，营地还有娱乐设施 园区项目：真人cs+越野车+射箭+台球+麻将+草坪+儿童乐园",
+      "source_scope": "product_library",
+      "source_pdf": "productlibrary/莫干山产品介绍.pdf",
+      "source_pages": [
+        5
+      ],
+      "status": "draft",
+      "relation_label": "产品库",
+      "generation_method": "pdftotext-heading-heuristic",
+      "needs_review": false,
+      "review_confidence": "high",
+      "combination": {
+        "randomizable": true,
+        "requires_confirmation": [],
+        "incompatible_with": [],
+        "notes": "生成草稿，发布前请人工确认名称、分类和描述。"
+      },
+      "image_candidates": [
+        "assets/components/pages/moganshan/page-05-07.jpg",
+        "assets/components/pages/moganshan/page-05-08.jpg",
+        "assets/components/pages/moganshan/page-05-09.jpg",
+        "assets/components/pages/moganshan/page-05-10.jpg",
+        "assets/components/pages/moganshan/page-05-11.jpg",
+        "assets/components/pages/moganshan/page-05-12.jpg"
+      ],
+      "image": "assets/components/pages/moganshan/page-05-07.jpg"
+    },
+    {
+      "id": "comp_generated_moganshan_item_9ec9e9cdd6",
+      "name": "幕野拾光营地",
+      "destination_id": "dest_moganshan",
+      "destination_ids": [
+        "dest_moganshan"
+      ],
+      "category": "camp",
+      "category_label": "营地",
+      "description": "湖畔烧烤、篝火晚会、团建活动，靠近天际森谷",
+      "source_scope": "product_library",
+      "source_pdf": "productlibrary/莫干山产品介绍.pdf",
+      "source_pages": [
+        6
+      ],
+      "status": "draft",
+      "relation_label": "产品库",
+      "generation_method": "pdftotext-heading-heuristic",
+      "needs_review": false,
+      "review_confidence": "high",
+      "combination": {
+        "randomizable": true,
+        "requires_confirmation": [],
+        "incompatible_with": [],
+        "notes": "生成草稿，发布前请人工确认名称、分类和描述。"
+      },
+      "image_candidates": [
+        "assets/components/pages/moganshan/page-06-01.jpg",
+        "assets/components/pages/moganshan/page-06-02.jpg",
+        "assets/components/pages/moganshan/page-06-03.jpg",
+        "assets/components/pages/moganshan/page-06-04.jpg",
+        "assets/components/pages/moganshan/page-06-05.jpg",
+        "assets/components/pages/moganshan/page-06-06.jpg"
+      ],
+      "image": "assets/components/pages/moganshan/page-06-01.jpg"
+    },
+    {
+      "id": "comp_generated_moganshan_4_95ce6a927a",
+      "name": "龙山湖高尔夫度假酒店（4钻）",
+      "destination_id": "dest_moganshan",
+      "destination_ids": [
+        "dest_moganshan"
+      ],
+      "category": "lodging",
+      "category_label": "住宿",
+      "description": "2022年开业，4钻，66间客房（标间约50间），酒店环境好，每个房间赠送高尔夫练习球30个。",
+      "source_scope": "product_library",
+      "source_pdf": "productlibrary/莫干山产品介绍.pdf",
+      "source_pages": [
+        6
+      ],
+      "status": "draft",
+      "relation_label": "产品库",
+      "generation_method": "pdftotext-heading-heuristic",
+      "needs_review": false,
+      "review_confidence": "high",
+      "combination": {
+        "randomizable": true,
+        "requires_confirmation": [],
+        "incompatible_with": [],
+        "notes": "生成草稿，发布前请人工确认名称、分类和描述。"
+      },
+      "image_candidates": [
+        "assets/components/pages/moganshan/page-06-07.jpg",
+        "assets/components/pages/moganshan/page-06-08.jpg",
+        "assets/components/pages/moganshan/page-06-09.jpg",
+        "assets/components/pages/moganshan/page-06-10.jpg",
+        "assets/components/pages/moganshan/page-06-11.jpg",
+        "assets/components/pages/moganshan/page-06-12.jpg"
+      ],
+      "image": "assets/components/pages/moganshan/page-06-07.jpg"
+    },
+    {
+      "id": "comp_generated_moganshan_5_ffc88b692a",
+      "name": "莫干山开元颐居度假酒店（5钻）",
+      "destination_id": "dest_moganshan",
+      "destination_ids": [
+        "dest_moganshan"
+      ],
+      "category": "lodging",
+      "category_label": "住宿",
+      "description": "位于莫干山核心区域，2022年开业，125间客房，配套台球桌、乒乓球、棋牌室、会议室、大草坪，酒 店就像一个花园，酒店内还有一个植物房。",
+      "source_scope": "product_library",
+      "source_pdf": "productlibrary/莫干山产品介绍.pdf",
+      "source_pages": [
+        7
+      ],
+      "status": "draft",
+      "relation_label": "产品库",
+      "generation_method": "pdftotext-heading-heuristic",
+      "needs_review": false,
+      "review_confidence": "high",
+      "combination": {
+        "randomizable": true,
+        "requires_confirmation": [],
+        "incompatible_with": [],
+        "notes": "生成草稿，发布前请人工确认名称、分类和描述。"
+      },
+      "image_candidates": [
+        "assets/components/pages/moganshan/page-07-01.jpg",
+        "assets/components/pages/moganshan/page-07-02.jpg",
+        "assets/components/pages/moganshan/page-07-03.jpg",
+        "assets/components/pages/moganshan/page-07-04.jpg",
+        "assets/components/pages/moganshan/page-07-05.jpg",
+        "assets/components/pages/moganshan/page-07-06.jpg"
+      ],
+      "image": "assets/components/pages/moganshan/page-07-01.jpg"
+    },
+    {
+      "id": "comp_generated_moganshan_4_a04669d9b6",
+      "name": "德清天安云谷亚朵酒店（4钻）",
+      "destination_id": "dest_moganshan",
+      "destination_ids": [
+        "dest_moganshan"
+      ],
+      "category": "lodging",
+      "category_label": "住宿",
+      "description": "2023年开业，131个房间。",
+      "source_scope": "product_library",
+      "source_pdf": "productlibrary/莫干山产品介绍.pdf",
+      "source_pages": [
+        7
+      ],
+      "status": "draft",
+      "relation_label": "产品库",
+      "generation_method": "pdftotext-heading-heuristic",
+      "needs_review": false,
+      "review_confidence": "high",
+      "combination": {
+        "randomizable": true,
+        "requires_confirmation": [],
+        "incompatible_with": [],
+        "notes": "生成草稿，发布前请人工确认名称、分类和描述。"
+      },
+      "image_candidates": [
+        "assets/components/pages/moganshan/page-07-07.jpg",
+        "assets/components/pages/moganshan/page-07-08.jpg",
+        "assets/components/pages/moganshan/page-07-09.jpg",
+        "assets/components/pages/moganshan/page-07-10.jpg",
+        "assets/components/pages/moganshan/page-07-11.jpg",
+        "assets/components/pages/moganshan/page-07-12.jpg"
+      ],
+      "image": "assets/components/pages/moganshan/page-07-07.jpg"
+    },
+    {
+      "id": "comp_generated_moganshan_3_522b89dc58",
+      "name": "德清星程酒店（3钻酒店）",
+      "destination_id": "dest_moganshan",
+      "destination_ids": [
+        "dest_moganshan"
+      ],
+      "category": "lodging",
+      "category_label": "住宿",
+      "description": "2022年开业，92个房间（38标），性价比酒店，地理位置好，出行方便；",
+      "source_scope": "product_library",
+      "source_pdf": "productlibrary/莫干山产品介绍.pdf",
+      "source_pages": [
+        7
+      ],
+      "status": "draft",
+      "relation_label": "产品库",
+      "generation_method": "pdftotext-heading-heuristic",
+      "needs_review": false,
+      "review_confidence": "high",
+      "combination": {
+        "randomizable": true,
+        "requires_confirmation": [],
+        "incompatible_with": [],
+        "notes": "生成草稿，发布前请人工确认名称、分类和描述。"
+      },
+      "image_candidates": [
+        "assets/components/pages/moganshan/page-08-01.jpg",
+        "assets/components/pages/moganshan/page-08-02.jpg",
+        "assets/components/pages/moganshan/page-08-03.jpg",
+        "assets/components/pages/moganshan/page-08-04.jpg",
+        "assets/components/pages/moganshan/page-08-05.jpg",
+        "assets/components/pages/moganshan/page-08-06.jpg"
+      ],
+      "image": "assets/components/pages/moganshan/page-08-01.jpg"
+    },
+    {
+      "id": "comp_generated_moganshan_3_d74d933325",
+      "name": "德清云朵酒店（3钻酒店）",
+      "destination_id": "dest_moganshan",
+      "destination_ids": [
+        "dest_moganshan"
+      ],
+      "category": "lodging",
+      "category_label": "住宿",
+      "description": "2020年开业，56个房间（50标、6大），性价比酒店；",
+      "source_scope": "product_library",
+      "source_pdf": "productlibrary/莫干山产品介绍.pdf",
+      "source_pages": [
+        8
+      ],
+      "status": "draft",
+      "relation_label": "产品库",
+      "generation_method": "pdftotext-heading-heuristic",
+      "needs_review": false,
+      "review_confidence": "high",
+      "combination": {
+        "randomizable": true,
+        "requires_confirmation": [],
+        "incompatible_with": [],
+        "notes": "生成草稿，发布前请人工确认名称、分类和描述。"
+      },
+      "image_candidates": [
+        "assets/components/pages/moganshan/page-08-07.jpg",
+        "assets/components/pages/moganshan/page-08-08.jpg",
+        "assets/components/pages/moganshan/page-08-09.jpg",
+        "assets/components/pages/moganshan/page-08-10.jpg",
+        "assets/components/pages/moganshan/page-08-11.jpg",
+        "assets/components/pages/moganshan/page-08-12.jpg"
+      ],
+      "image": "assets/components/pages/moganshan/page-08-07.jpg"
+    },
+    {
+      "id": "comp_generated_moganshan_3_2dba9d3e88",
+      "name": "莫干山泊心沐野温泉美宿（3星民宿）",
+      "destination_id": "dest_moganshan",
+      "destination_ids": [
+        "dest_moganshan"
+      ],
+      "category": "lodging",
+      "category_label": "住宿",
+      "description": "2021年开业，27个房间（24标+3大），共计47个床位；民宿娱乐设施：ktv、台球、麻将、游戏机",
+      "source_scope": "product_library",
+      "source_pdf": "productlibrary/莫干山产品介绍.pdf",
+      "source_pages": [
+        8
+      ],
+      "status": "draft",
+      "relation_label": "产品库",
+      "generation_method": "pdftotext-heading-heuristic",
+      "needs_review": false,
+      "review_confidence": "high",
+      "combination": {
+        "randomizable": true,
+        "requires_confirmation": [],
+        "incompatible_with": [],
+        "notes": "生成草稿，发布前请人工确认名称、分类和描述。"
+      },
+      "image_candidates": [
+        "assets/components/pages/moganshan/page-09-01.jpg",
+        "assets/components/pages/moganshan/page-09-02.jpg",
+        "assets/components/pages/moganshan/page-09-03.jpg",
+        "assets/components/pages/moganshan/page-09-04.jpg",
+        "assets/components/pages/moganshan/page-09-05.jpg",
+        "assets/components/pages/moganshan/page-09-06.jpg"
+      ],
+      "image": "assets/components/pages/moganshan/page-09-01.jpg"
+    },
+    {
+      "id": "comp_generated_moganshan_5_612e58e700",
+      "name": "莫干山开元森泊度假酒店（5钻）",
+      "destination_id": "dest_moganshan",
+      "destination_ids": [
+        "dest_moganshan"
+      ],
+      "category": "lodging",
+      "category_label": "住宿",
+      "description": "2019年开业，1045个房间，酒店配套开元森泊乐园；",
+      "source_scope": "product_library",
+      "source_pdf": "productlibrary/莫干山产品介绍.pdf",
+      "source_pages": [
+        9
+      ],
+      "status": "draft",
+      "relation_label": "产品库",
+      "generation_method": "pdftotext-heading-heuristic",
+      "needs_review": false,
+      "review_confidence": "high",
+      "combination": {
+        "randomizable": true,
+        "requires_confirmation": [],
+        "incompatible_with": [],
+        "notes": "生成草稿，发布前请人工确认名称、分类和描述。"
+      },
+      "image_candidates": [
+        "assets/components/pages/moganshan/page-09-07.jpg",
+        "assets/components/pages/moganshan/page-09-08.jpg",
+        "assets/components/pages/moganshan/page-09-09.jpg",
+        "assets/components/pages/moganshan/page-09-10.jpg",
+        "assets/components/pages/moganshan/page-09-11.jpg",
+        "assets/components/pages/moganshan/page-09-12.jpg"
+      ],
+      "image": "assets/components/pages/moganshan/page-09-07.jpg"
+    },
+    {
+      "id": "comp_generated_moganshan_item_165afcda27",
+      "name": "德清东大方（田博园店）-本地连锁餐厅",
+      "destination_id": "dest_moganshan",
+      "destination_ids": [
+        "dest_moganshan"
+      ],
+      "category": "meal",
+      "category_label": "餐饮",
+      "description": "待人工补充产品说明。",
+      "source_scope": "product_library",
+      "source_pdf": "productlibrary/莫干山产品介绍.pdf",
+      "source_pages": [
+        9
+      ],
+      "status": "draft",
+      "relation_label": "产品库",
+      "generation_method": "pdftotext-heading-heuristic",
+      "needs_review": false,
+      "review_confidence": "high",
+      "combination": {
+        "randomizable": true,
+        "requires_confirmation": [],
+        "incompatible_with": [],
+        "notes": "生成草稿，发布前请人工确认名称、分类和描述。"
+      },
+      "image_candidates": [
+        "assets/components/pages/moganshan/page-10-01.jpg",
+        "assets/components/pages/moganshan/page-10-02.jpg",
+        "assets/components/pages/moganshan/page-10-03.jpg",
+        "assets/components/pages/moganshan/page-10-04.jpg",
+        "assets/components/pages/moganshan/page-10-05.jpg",
+        "assets/components/pages/moganshan/page-10-06.jpg"
+      ],
+      "image": "assets/components/pages/moganshan/page-10-01.jpg"
+    },
+    {
+      "id": "comp_generated_moganshan_item_7e625b8e4e",
+      "name": "莫干兰庭餐厅（民国风餐厅）",
+      "destination_id": "dest_moganshan",
+      "destination_ids": [
+        "dest_moganshan"
+      ],
+      "category": "meal",
+      "category_label": "餐饮",
+      "description": "待人工补充产品说明。",
+      "source_scope": "product_library",
+      "source_pdf": "productlibrary/莫干山产品介绍.pdf",
+      "source_pages": [
+        10
+      ],
+      "status": "draft",
+      "relation_label": "产品库",
+      "generation_method": "pdftotext-heading-heuristic",
+      "needs_review": false,
+      "review_confidence": "high",
+      "combination": {
+        "randomizable": true,
+        "requires_confirmation": [],
+        "incompatible_with": [],
+        "notes": "生成草稿，发布前请人工确认名称、分类和描述。"
+      },
+      "image_candidates": [
+        "assets/components/pages/moganshan/page-10-07.jpg",
+        "assets/components/pages/moganshan/page-10-08.jpg",
+        "assets/components/pages/moganshan/page-10-09.jpg",
+        "assets/components/pages/moganshan/page-10-10.jpg",
+        "assets/components/pages/moganshan/page-10-11.jpg",
+        "assets/components/pages/moganshan/page-10-12.jpg"
+      ],
+      "image": "assets/components/pages/moganshan/page-10-07.jpg"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "comp_generated_moganshan_item_165afcda27",
+  "name": "德清东大方（田博园店）-本地连锁餐厅",
+  "destination_id": "dest_moganshan",
+  "destination_ids": [
+    "dest_moganshan"
+  ],
+  "category": "meal",
+  "category_label": "餐饮",
+  "description": "待人工补充产品说明。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/莫干山产品介绍.pdf",
+  "source_pages": [
+    9
+  ],
+  "status": "active",
+  "relation_label": "产品库",
+  "generation_method": "pdftotext-heading-heuristic",
+  "needs_review": false,
+  "review_confidence": "high",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": "生成草稿，发布前请人工确认名称、分类和描述。"
+  },
+  "image_candidates": [
+    "assets/components/pages/moganshan/page-10-01.jpg",
+    "assets/components/pages/moganshan/page-10-02.jpg",
+    "assets/components/pages/moganshan/page-10-03.jpg",
+    "assets/components/pages/moganshan/page-10-04.jpg",
+    "assets/components/pages/moganshan/page-10-05.jpg",
+    "assets/components/pages/moganshan/page-10-06.jpg"
+  ],
+  "image": "assets/components/pages/moganshan/page-10-01.jpg"
+}

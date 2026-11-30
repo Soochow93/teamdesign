@@ -1,0 +1,27 @@
+{
+  "id": "comp_project_activity_luhe_offroad",
+  "name": "麓禾村5公里越野车",
+  "destination_id": null,
+  "category": "activity",
+  "description": "项目中额外安排的5公里越野车，两人一台车。",
+  "source_scope": "project_only",
+  "source_pdf": null,
+  "source_pages": [],
+  "status": "active",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": ""
+  },
+  "observed_only": true,
+  "distance": "5km",
+  "group_size": "两人一台车",
+  "used_in_projects": [
+    "proj_anji_luhe_day50"
+  ],
+  "source_pdfs": [
+    "product/11.21 50人一日游（麓禾村）.pdf"
+  ],
+  "relation_label": "成品项目组件"
+}

@@ -12,27 +12,27 @@
     "莫干山风景区偏人文，适合配导游讲解"
   ],
   "component_ids": [
-    "comp_mg_scenic_moganshan",
-    "comp_mg_scenic_tianji",
-    "comp_mg_scenic_yaowu",
-    "comp_mg_scenic_nanxun",
-    "comp_mg_scenic_daxiong",
-    "comp_mg_scenic_biwu",
-    "comp_mg_scenic_yucun",
-    "comp_mg_camp_daxiong",
-    "comp_mg_camp_muye",
-    "comp_mg_lodging_longshan",
-    "comp_mg_lodging_kaiyuan_yiju",
-    "comp_mg_lodging_ya_duo",
-    "comp_mg_lodging_xingcheng",
-    "comp_mg_lodging_yunduo",
-    "comp_mg_lodging_poxin",
-    "comp_mg_lodging_senbo",
-    "comp_mg_meal_dongdafang",
-    "comp_mg_meal_lanting",
     "comp_project_lodging_moganshan_tianxi",
     "comp_project_meal_moganshan_local",
-    "comp_project_meal_moganshan_luhe_bbq"
+    "comp_project_meal_moganshan_luhe_bbq",
+    "comp_generated_moganshan_item_6431984912",
+    "comp_generated_moganshan_item_a6f1d0c384",
+    "comp_generated_moganshan_item_e60b84b245",
+    "comp_generated_moganshan_item_8a406744eb",
+    "comp_generated_moganshan_item_2ce5d52abe",
+    "comp_generated_moganshan_item_211c9b3329",
+    "comp_generated_moganshan_item_982740e749",
+    "comp_generated_moganshan_item_6f8228e413",
+    "comp_generated_moganshan_item_9ec9e9cdd6",
+    "comp_generated_moganshan_4_95ce6a927a",
+    "comp_generated_moganshan_5_ffc88b692a",
+    "comp_generated_moganshan_4_a04669d9b6",
+    "comp_generated_moganshan_3_522b89dc58",
+    "comp_generated_moganshan_3_d74d933325",
+    "comp_generated_moganshan_3_2dba9d3e88",
+    "comp_generated_moganshan_5_612e58e700",
+    "comp_generated_moganshan_item_165afcda27",
+    "comp_generated_moganshan_item_7e625b8e4e"
   ],
   "project_ids": [
     "proj_moganshan_tianxi_25"
@@ -73,7 +73,11 @@
     "assets/components/pages/moganshan/page-06-03.jpg",
     "assets/components/pages/moganshan/page-06-04.jpg",
     "assets/components/pages/moganshan/page-06-05.jpg",
+    "assets/components/pages/moganshan/page-07-01.jpg",
+    "assets/components/pages/moganshan/page-07-04.jpg",
     "assets/components/pages/moganshan/page-10-06.jpg"
   ],
-  "image": "assets/components/pages/moganshan/page-01-01.jpg"
+  "image": "assets/components/pages/moganshan/page-01-01.jpg",
+  "count": 26,
+  "projects": 1
 }

@@ -7,7 +7,8 @@
   "source_scope": "product_library",
   "source_pdf": "productlibrary/安吉产品介绍.pdf",
   "source_pages": [
-    12
+    12,
+    13
   ],
   "status": "active",
   "combination": {
@@ -24,12 +25,12 @@
     "proj_anji_yunxiangzhi_25"
   ],
   "image_candidates": [
-    "assets/components/pages/anji/page-12-01.jpg",
-    "assets/components/pages/anji/page-12-02.jpg",
-    "assets/components/pages/anji/page-12-03.jpg",
-    "assets/components/pages/anji/page-12-04.jpg",
-    "assets/components/pages/anji/page-12-05.jpg",
-    "assets/components/pages/anji/page-12-06.jpg"
+    "assets/components/pages/anji/page-13-01.jpg",
+    "assets/components/pages/anji/page-13-02.jpg",
+    "assets/components/pages/anji/page-13-03.jpg",
+    "assets/components/pages/anji/page-13-04.jpg",
+    "assets/components/pages/anji/page-13-05.jpg",
+    "assets/components/pages/anji/page-13-06.jpg"
   ],
-  "image": "assets/components/pages/anji/page-12-01.jpg"
+  "image": "assets/components/pages/anji/page-13-01.jpg"
 }

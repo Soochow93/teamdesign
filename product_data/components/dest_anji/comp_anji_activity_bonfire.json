@@ -22,6 +22,12 @@
     "互动游戏"
   ],
   "used_in_projects": [],
+  "destination_ids": [
+    "dest_anji"
+  ],
+  "category_label": "团建活动",
+  "relation_label": "产品库项目",
+  "image": "assets/components/pages/anji/page-14-01.jpg",
   "image_candidates": [
     "assets/components/pages/anji/page-14-01.jpg",
     "assets/components/pages/anji/page-14-02.jpg",
@@ -29,6 +35,5 @@
     "assets/components/pages/anji/page-14-04.jpg",
     "assets/components/pages/anji/page-14-05.jpg",
     "assets/components/pages/anji/page-14-06.jpg"
-  ],
-  "image": "assets/components/pages/anji/page-14-01.jpg"
+  ]
 }

@@ -1,0 +1,39 @@
+{
+  "id": "comp_generated_moganshan_item_982740e749",
+  "name": "庾村",
+  "destination_id": "dest_moganshan",
+  "destination_ids": [
+    "dest_moganshan"
+  ],
+  "category": "scenic_experience",
+  "category_label": "景区",
+  "description": "位于莫干山镇，地处莫干山脚下，是进入莫干山风景区的必经之路。特色民国风情小镇，庾村保留了 民国时期的建筑风格，街道上有梧桐树、莫干山老车站（庾村车站旧址）、钟楼等怀旧元素。这里聚集 了文创店铺、咖啡馆、民宿、手工艺品店等，是文艺青年的打卡地，庾村广场的钟楼上停留了很多白 鸽。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/莫干山产品介绍.pdf",
+  "source_pages": [
+    4
+  ],
+  "status": "active",
+  "relation_label": "产品库",
+  "generation_method": "pdftotext-heading-heuristic",
+  "needs_review": true,
+  "review_confidence": "low",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": "生成草稿，发布前请人工确认名称、分类和描述。"
+  },
+  "used_in_projects": [
+    "proj_moganshan_tianxi_25"
+  ],
+  "image_candidates": [
+    "assets/components/pages/moganshan/page-05-01.jpg",
+    "assets/components/pages/moganshan/page-05-02.jpg",
+    "assets/components/pages/moganshan/page-05-03.jpg",
+    "assets/components/pages/moganshan/page-05-04.jpg",
+    "assets/components/pages/moganshan/page-05-05.jpg",
+    "assets/components/pages/moganshan/page-05-06.jpg"
+  ],
+  "image": "assets/components/pages/moganshan/page-05-01.jpg"
+}

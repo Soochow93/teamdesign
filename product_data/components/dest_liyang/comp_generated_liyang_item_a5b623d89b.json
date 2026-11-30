@@ -1,0 +1,36 @@
+{
+  "id": "comp_generated_liyang_item_a5b623d89b",
+  "name": "天目湖户外露营基地",
+  "destination_id": "dest_liyang",
+  "destination_ids": [
+    "dest_liyang"
+  ],
+  "category": "camp",
+  "category_label": "营地",
+  "description": "一站式综合性营地，位于天目湖附近，包含自助烧烤、越野车、骑马体验、皮划艇、真人cs等项目",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/溧阳产品介绍.pdf",
+  "source_pages": [
+    3
+  ],
+  "status": "active",
+  "relation_label": "产品库",
+  "generation_method": "pdftotext-heading-heuristic",
+  "needs_review": true,
+  "review_confidence": "medium",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": "生成草稿，发布前请人工确认名称、分类和描述。"
+  },
+  "image_candidates": [
+    "assets/components/pages/liyang/page-03-01.jpg",
+    "assets/components/pages/liyang/page-03-02.jpg",
+    "assets/components/pages/liyang/page-03-03.jpg",
+    "assets/components/pages/liyang/page-03-04.jpg",
+    "assets/components/pages/liyang/page-03-05.jpg",
+    "assets/components/pages/liyang/page-03-06.jpg"
+  ],
+  "image": "assets/components/pages/liyang/page-03-01.jpg"
+}

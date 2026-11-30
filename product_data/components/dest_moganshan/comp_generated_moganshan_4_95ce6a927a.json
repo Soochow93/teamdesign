@@ -1,0 +1,36 @@
+{
+  "id": "comp_generated_moganshan_4_95ce6a927a",
+  "name": "龙山湖高尔夫度假酒店（4钻）",
+  "destination_id": "dest_moganshan",
+  "destination_ids": [
+    "dest_moganshan"
+  ],
+  "category": "lodging",
+  "category_label": "住宿",
+  "description": "2022年开业，4钻，66间客房（标间约50间），酒店环境好，每个房间赠送高尔夫练习球30个。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/莫干山产品介绍.pdf",
+  "source_pages": [
+    6
+  ],
+  "status": "active",
+  "relation_label": "产品库",
+  "generation_method": "pdftotext-heading-heuristic",
+  "needs_review": false,
+  "review_confidence": "high",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": "生成草稿，发布前请人工确认名称、分类和描述。"
+  },
+  "image_candidates": [
+    "assets/components/pages/moganshan/page-06-07.jpg",
+    "assets/components/pages/moganshan/page-06-08.jpg",
+    "assets/components/pages/moganshan/page-06-09.jpg",
+    "assets/components/pages/moganshan/page-06-10.jpg",
+    "assets/components/pages/moganshan/page-06-11.jpg",
+    "assets/components/pages/moganshan/page-06-12.jpg"
+  ],
+  "image": "assets/components/pages/moganshan/page-06-07.jpg"
+}

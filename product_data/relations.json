@@ -16,187 +16,19 @@
       "name": "桐庐"
     },
     {
-      "id": "dest_liyang",
-      "type": "destination",
-      "name": "溧阳"
-    },
-    {
       "id": "dest_moganshan",
       "type": "destination",
       "name": "莫干山"
     },
     {
+      "id": "dest_liyang",
+      "type": "destination",
+      "name": "溧阳"
+    },
+    {
       "id": "shared",
       "type": "destination",
       "name": "跨目的地通用组件"
-    },
-    {
-      "id": "comp_shared_transport_charter_bus",
-      "type": "component",
-      "name": "团队包车/集合出发",
-      "category": "transport"
-    },
-    {
-      "id": "comp_shared_team_lawn_collaboration",
-      "type": "component",
-      "name": "草坪协作类团建游戏",
-      "category": "team_building_activity"
-    },
-    {
-      "id": "comp_shared_guide_service",
-      "type": "component",
-      "name": "景区导游讲解服务",
-      "category": "guide"
-    },
-    {
-      "id": "comp_shared_travel_insurance",
-      "type": "component",
-      "name": "旅游意外保险",
-      "category": "insurance"
-    },
-    {
-      "id": "comp_shared_breakfast",
-      "type": "component",
-      "name": "酒店早餐",
-      "category": "meal"
-    },
-    {
-      "id": "comp_shared_local_meal",
-      "type": "component",
-      "name": "目的地本地特色餐",
-      "category": "meal"
-    },
-    {
-      "id": "comp_anji_scenic_yunshang_caoyuan",
-      "type": "component",
-      "name": "云上草原景区",
-      "category": "scenic_experience"
-    },
-    {
-      "id": "comp_anji_ticket_yunshang_caoyuan",
-      "type": "component",
-      "name": "云上草原门票及索道",
-      "category": "ticket"
-    },
-    {
-      "id": "comp_anji_scenic_daxiong",
-      "type": "component",
-      "name": "大熊户外运动公园",
-      "category": "scenic_experience"
-    },
-    {
-      "id": "comp_anji_activity_daxiong_offroad",
-      "type": "component",
-      "name": "大熊越野车中级涉水赛道",
-      "category": "activity"
-    },
-    {
-      "id": "comp_anji_lodging_xiaoshan_tangquan",
-      "type": "component",
-      "name": "小山汤泉",
-      "category": "wellness"
-    },
-    {
-      "id": "comp_anji_scenic_zhongnan_baicaoyuan",
-      "type": "component",
-      "name": "中南百草园",
-      "category": "scenic_experience"
-    },
-    {
-      "id": "comp_anji_scenic_zhebei_canyon",
-      "type": "component",
-      "name": "浙北大峡谷",
-      "category": "scenic_experience"
-    },
-    {
-      "id": "comp_anji_scenic_jiale_bi",
-      "type": "component",
-      "name": "奇幻嘉乐比",
-      "category": "scenic_experience"
-    },
-    {
-      "id": "comp_anji_scenic_dazhu_hai",
-      "type": "component",
-      "name": "中国大竹海景区",
-      "category": "scenic_experience"
-    },
-    {
-      "id": "comp_anji_scenic_zhubo_yuan",
-      "type": "component",
-      "name": "竹博园",
-      "category": "scenic_experience"
-    },
-    {
-      "id": "comp_anji_scenic_natural_museum",
-      "type": "component",
-      "name": "浙江自然博物馆安吉馆",
-      "category": "scenic_experience"
-    },
-    {
-      "id": "comp_anji_scenic_lingxi_mountain",
-      "type": "component",
-      "name": "灵溪山",
-      "category": "scenic_experience"
-    },
-    {
-      "id": "comp_anji_scenic_canglong_waterfalls",
-      "type": "component",
-      "name": "藏龙百瀑",
-      "category": "scenic_experience"
-    },
-    {
-      "id": "comp_anji_scenic_lingfeng_temple",
-      "type": "component",
-      "name": "灵峰寺",
-      "category": "scenic_experience"
-    },
-    {
-      "id": "comp_anji_scenic_xiaoyin_village",
-      "type": "component",
-      "name": "小瘾半日村",
-      "category": "scenic_experience"
-    },
-    {
-      "id": "comp_anji_scenic_yucun",
-      "type": "component",
-      "name": "余村",
-      "category": "scenic_experience"
-    },
-    {
-      "id": "comp_anji_scenic_baicha_platform",
-      "type": "component",
-      "name": "白茶观景平台",
-      "category": "scenic_experience"
-    },
-    {
-      "id": "comp_anji_scenic_shenlan_plan",
-      "type": "component",
-      "name": "深蓝计划咖啡",
-      "category": "scenic_experience"
-    },
-    {
-      "id": "comp_anji_activity_zhangli_hiking",
-      "type": "component",
-      "name": "章里古道徒步",
-      "category": "activity"
-    },
-    {
-      "id": "comp_anji_camp_tent_bbq",
-      "type": "component",
-      "name": "帐篷烧烤营地",
-      "category": "bbq_camp"
-    },
-    {
-      "id": "comp_anji_camp_ancient_city",
-      "type": "component",
-      "name": "安吉古城营地",
-      "category": "camp"
-    },
-    {
-      "id": "comp_anji_camp_daxiong_bbq",
-      "type": "component",
-      "name": "大熊户外营地烧烤",
-      "category": "bbq_camp"
     },
     {
       "id": "comp_anji_activity_bonfire",
@@ -205,69 +37,39 @@
       "category": "team_building_activity"
     },
     {
-      "id": "comp_anji_lodging_pulun",
+      "id": "comp_anji_activity_daxiong_offroad",
       "type": "component",
-      "name": "璞伦酒店",
-      "category": "lodging"
+      "name": "大熊越野车中级涉水赛道",
+      "category": "activity"
     },
     {
-      "id": "comp_anji_lodging_jiale_bi",
+      "id": "comp_anji_activity_zhangli_hiking",
       "type": "component",
-      "name": "开元嘉乐比度假酒店",
-      "category": "lodging"
+      "name": "章里古道徒步",
+      "category": "activity"
     },
     {
-      "id": "comp_anji_lodging_yunshang_yunxi",
+      "id": "comp_anji_camp_ancient_city",
       "type": "component",
-      "name": "云上云溪酒店",
-      "category": "lodging"
+      "name": "安吉古城营地",
+      "category": "bbq_camp"
     },
     {
-      "id": "comp_anji_lodging_zhuxianhu",
+      "id": "comp_anji_camp_daxiong_bbq",
       "type": "component",
-      "name": "竹仙湖君澜度假庄园",
-      "category": "lodging"
+      "name": "大熊户外营地烧烤",
+      "category": "bbq_camp"
     },
     {
-      "id": "comp_anji_lodging_daisy_wyndham",
+      "id": "comp_anji_camp_tent_bbq",
       "type": "component",
-      "name": "安吉戴斯温德姆酒店",
-      "category": "lodging"
+      "name": "帐篷烧烤营地",
+      "category": "bbq_camp"
     },
     {
       "id": "comp_anji_lodging_anqiejixi",
       "type": "component",
       "name": "安且吉兮城市品牌酒店",
-      "category": "lodging"
-    },
-    {
-      "id": "comp_anji_lodging_wanda_courtyard",
-      "type": "component",
-      "name": "安吉万怡酒店",
-      "category": "lodging"
-    },
-    {
-      "id": "comp_anji_lodging_shimao",
-      "type": "component",
-      "name": "安吉世贸大酒店",
-      "category": "lodging"
-    },
-    {
-      "id": "comp_anji_lodging_greenland",
-      "type": "component",
-      "name": "绿地铂骊酒店",
-      "category": "lodging"
-    },
-    {
-      "id": "comp_anji_lodging_meilin",
-      "type": "component",
-      "name": "安吉美林大酒店",
-      "category": "lodging"
-    },
-    {
-      "id": "comp_anji_lodging_hanting",
-      "type": "component",
-      "name": "安吉汉庭酒店",
       "category": "lodging"
     },
     {
@@ -277,15 +79,15 @@
       "category": "lodging"
     },
     {
-      "id": "comp_anji_lodging_yunshanjing",
+      "id": "comp_anji_lodging_daisy_wyndham",
       "type": "component",
-      "name": "云山境度假酒店",
+      "name": "安吉戴斯温德姆酒店",
       "category": "lodging"
     },
     {
-      "id": "comp_anji_lodging_lanting",
+      "id": "comp_anji_lodging_greenland",
       "type": "component",
-      "name": "兰亭溪畔民宿",
+      "name": "绿地铂骊酒店",
       "category": "lodging"
     },
     {
@@ -295,15 +97,99 @@
       "category": "lodging"
     },
     {
+      "id": "comp_anji_lodging_hanting",
+      "type": "component",
+      "name": "安吉汉庭酒店",
+      "category": "lodging"
+    },
+    {
+      "id": "comp_anji_lodging_jiale_bi",
+      "type": "component",
+      "name": "开元嘉乐比度假酒店",
+      "category": "lodging"
+    },
+    {
+      "id": "comp_anji_lodging_lanting",
+      "type": "component",
+      "name": "兰亭溪畔民宿",
+      "category": "lodging"
+    },
+    {
+      "id": "comp_anji_lodging_meilin",
+      "type": "component",
+      "name": "安吉美林大酒店",
+      "category": "lodging"
+    },
+    {
+      "id": "comp_anji_lodging_pulun",
+      "type": "component",
+      "name": "璞伦酒店",
+      "category": "lodging"
+    },
+    {
       "id": "comp_anji_lodging_qianmo",
       "type": "component",
       "name": "安吉阡陌民宿",
       "category": "lodging"
     },
     {
+      "id": "comp_anji_lodging_shimao",
+      "type": "component",
+      "name": "安吉世贸大酒店",
+      "category": "lodging"
+    },
+    {
+      "id": "comp_anji_lodging_wanda_courtyard",
+      "type": "component",
+      "name": "安吉万怡酒店",
+      "category": "lodging"
+    },
+    {
+      "id": "comp_anji_lodging_xiaoshan_tangquan",
+      "type": "component",
+      "name": "小山汤泉",
+      "category": "wellness"
+    },
+    {
+      "id": "comp_anji_lodging_yunshang_yunxi",
+      "type": "component",
+      "name": "云上云溪酒店",
+      "category": "lodging"
+    },
+    {
+      "id": "comp_anji_lodging_yunshanjing",
+      "type": "component",
+      "name": "云山境度假酒店",
+      "category": "lodging"
+    },
+    {
+      "id": "comp_anji_lodging_zhuxianhu",
+      "type": "component",
+      "name": "竹仙湖君澜度假庄园",
+      "category": "lodging"
+    },
+    {
       "id": "comp_anji_meal_alujia",
       "type": "component",
       "name": "舌尖上的安吉·阿露佳餐厅",
+      "category": "meal"
+    },
+    {
+      "id": "comp_anji_meal_baofu_yuanzi",
+      "type": "component",
+      "name": "报福院子餐厅",
+      "category": "meal"
+    },
+    {
+      "id": "comp_anji_meal_dashenjia",
+      "type": "component",
+      "name": "安吉·大婶家院子餐厅",
+      "category": "meal"
+    },
+    {
+      "id": "comp_anji_meal_hebian",
+      "type": "component",
+      "name": "河边人家农家乐",
       "category": "meal"
     },
     {
@@ -325,64 +211,322 @@
       "category": "meal"
     },
     {
-      "id": "comp_anji_meal_hebian",
-      "type": "component",
-      "name": "河边人家农家乐",
-      "category": "meal"
-    },
-    {
-      "id": "comp_anji_meal_dashenjia",
-      "type": "component",
-      "name": "安吉·大婶家院子餐厅",
-      "category": "meal"
-    },
-    {
       "id": "comp_anji_meal_yunshang_yuanzi",
       "type": "component",
       "name": "云上院子餐厅",
       "category": "meal"
     },
     {
-      "id": "comp_anji_meal_baofu_yuanzi",
+      "id": "comp_anji_scenic_baicha_platform",
       "type": "component",
-      "name": "报福院子餐厅",
+      "name": "白茶观景平台",
+      "category": "scenic_experience"
+    },
+    {
+      "id": "comp_anji_scenic_canglong_waterfalls",
+      "type": "component",
+      "name": "藏龙百瀑",
+      "category": "scenic_experience"
+    },
+    {
+      "id": "comp_anji_scenic_daxiong",
+      "type": "component",
+      "name": "大熊户外运动公园",
+      "category": "scenic_experience"
+    },
+    {
+      "id": "comp_anji_scenic_dazhu_hai",
+      "type": "component",
+      "name": "中国大竹海景区",
+      "category": "scenic_experience"
+    },
+    {
+      "id": "comp_anji_scenic_jiale_bi",
+      "type": "component",
+      "name": "奇幻嘉乐比",
+      "category": "scenic_experience"
+    },
+    {
+      "id": "comp_anji_scenic_lingfeng_temple",
+      "type": "component",
+      "name": "灵峰寺",
+      "category": "scenic_experience"
+    },
+    {
+      "id": "comp_anji_scenic_lingxi_mountain",
+      "type": "component",
+      "name": "灵溪山",
+      "category": "scenic_experience"
+    },
+    {
+      "id": "comp_anji_scenic_natural_museum",
+      "type": "component",
+      "name": "浙江自然博物馆安吉馆",
+      "category": "scenic_experience"
+    },
+    {
+      "id": "comp_anji_scenic_shenlan_plan",
+      "type": "component",
+      "name": "深蓝计划",
+      "category": "scenic_experience"
+    },
+    {
+      "id": "comp_anji_scenic_xiaoyin_village",
+      "type": "component",
+      "name": "小瘾半日村",
+      "category": "scenic_experience"
+    },
+    {
+      "id": "comp_anji_scenic_yucun",
+      "type": "component",
+      "name": "余村",
+      "category": "scenic_experience"
+    },
+    {
+      "id": "comp_anji_scenic_yunshang_caoyuan",
+      "type": "component",
+      "name": "云上草原景区",
+      "category": "scenic_experience"
+    },
+    {
+      "id": "comp_anji_scenic_zhebei_canyon",
+      "type": "component",
+      "name": "浙北大峡谷",
+      "category": "scenic_experience"
+    },
+    {
+      "id": "comp_anji_scenic_zhongnan_baicaoyuan",
+      "type": "component",
+      "name": "中南百草园",
+      "category": "scenic_experience"
+    },
+    {
+      "id": "comp_anji_scenic_zhubo_yuan",
+      "type": "component",
+      "name": "竹博园",
+      "category": "scenic_experience"
+    },
+    {
+      "id": "comp_anji_ticket_yunshang_caoyuan",
+      "type": "component",
+      "name": "云上草原门票及索道",
+      "category": "ticket"
+    },
+    {
+      "id": "comp_generated_liyang_2_4f43bf6cc6",
+      "type": "component",
+      "name": "溧阳松岭竹海漂流（建议游玩2小时）",
+      "category": "activity"
+    },
+    {
+      "id": "comp_generated_liyang_3_cfd9dd627e",
+      "type": "component",
+      "name": "溧阳腾讯智慧云酒店（3钻）",
+      "category": "lodging"
+    },
+    {
+      "id": "comp_generated_liyang_4_062dda61dd",
+      "type": "component",
+      "name": "溧阳华府智选假日酒店（4钻）",
+      "category": "lodging"
+    },
+    {
+      "id": "comp_generated_liyang_4_6a2ae9111a",
+      "type": "component",
+      "name": "溧阳澜悦国际酒店（4钻）",
+      "category": "lodging"
+    },
+    {
+      "id": "comp_generated_liyang_4_6b4d8f3609",
+      "type": "component",
+      "name": "溧阳涵谷民宿餐厅（最多摆4桌）",
       "category": "meal"
     },
     {
-      "id": "comp_qd_kayak",
+      "id": "comp_generated_liyang_4_b2d4bb9083",
       "type": "component",
-      "name": "趣味皮划艇",
-      "category": "activity"
+      "name": "溧阳菡谷民宿（4星民宿）",
+      "category": "lodging"
     },
     {
-      "id": "comp_qd_cycling",
+      "id": "comp_generated_liyang_4_dfa7625daf",
       "type": "component",
-      "name": "沿湖骑行",
-      "category": "activity"
+      "name": "溧阳遇竹隐居酒店（4钻）",
+      "category": "lodging"
     },
     {
-      "id": "comp_qd_center_luxury_cruise",
+      "id": "comp_generated_liyang_5_e3ae7cca8a",
       "type": "component",
-      "name": "千岛之星轻奢之旅",
+      "name": "溧阳涵田度假村（5钻）",
+      "category": "lodging"
+    },
+    {
+      "id": "comp_generated_liyang_item_1e3d71f1de",
+      "type": "component",
+      "name": "七星方程·洲际桂林营地",
+      "category": "meal"
+    },
+    {
+      "id": "comp_generated_liyang_item_49794a56ee",
+      "type": "component",
+      "name": "御水温泉",
+      "category": "wellness"
+    },
+    {
+      "id": "comp_generated_liyang_item_5db537243b",
+      "type": "component",
+      "name": "涵田半山温泉",
+      "category": "wellness"
+    },
+    {
+      "id": "comp_generated_liyang_item_6e9a19e137",
+      "type": "component",
+      "name": "南山竹海",
       "category": "scenic_experience"
     },
     {
-      "id": "comp_qd_center_cruise",
+      "id": "comp_generated_liyang_item_92619374a7",
       "type": "component",
-      "name": "千岛湖豪华休闲游",
+      "name": "南山竹海·快乐家园餐厅",
+      "category": "meal"
+    },
+    {
+      "id": "comp_generated_liyang_item_a5b623d89b",
+      "type": "component",
+      "name": "天目湖户外露营基地",
+      "category": "camp"
+    },
+    {
+      "id": "comp_generated_liyang_item_ab83e33dfa",
+      "type": "component",
+      "name": "天目湖山水园",
       "category": "scenic_experience"
     },
     {
-      "id": "comp_qd_southeast_cruise",
+      "id": "comp_generated_liyang_item_b0ddb174d8",
       "type": "component",
-      "name": "东南湖区游船",
+      "name": "方所文化村",
       "category": "scenic_experience"
     },
     {
-      "id": "comp_qd_lanyue",
+      "id": "comp_generated_liyang_item_f6c00beb23",
       "type": "component",
-      "name": "揽月秘境",
+      "name": "溧阳博物馆",
       "category": "scenic_experience"
+    },
+    {
+      "id": "comp_generated_moganshan_3_2dba9d3e88",
+      "type": "component",
+      "name": "莫干山泊心沐野温泉美宿（3星民宿）",
+      "category": "lodging"
+    },
+    {
+      "id": "comp_generated_moganshan_3_522b89dc58",
+      "type": "component",
+      "name": "德清星程酒店（3钻酒店）",
+      "category": "lodging"
+    },
+    {
+      "id": "comp_generated_moganshan_3_d74d933325",
+      "type": "component",
+      "name": "德清云朵酒店（3钻酒店）",
+      "category": "lodging"
+    },
+    {
+      "id": "comp_generated_moganshan_4_95ce6a927a",
+      "type": "component",
+      "name": "龙山湖高尔夫度假酒店（4钻）",
+      "category": "lodging"
+    },
+    {
+      "id": "comp_generated_moganshan_4_a04669d9b6",
+      "type": "component",
+      "name": "德清天安云谷亚朵酒店（4钻）",
+      "category": "lodging"
+    },
+    {
+      "id": "comp_generated_moganshan_5_612e58e700",
+      "type": "component",
+      "name": "莫干山开元森泊度假酒店（5钻）",
+      "category": "lodging"
+    },
+    {
+      "id": "comp_generated_moganshan_5_ffc88b692a",
+      "type": "component",
+      "name": "莫干山开元颐居度假酒店（5钻）",
+      "category": "lodging"
+    },
+    {
+      "id": "comp_generated_moganshan_item_165afcda27",
+      "type": "component",
+      "name": "德清东大方（田博园店）-本地连锁餐厅",
+      "category": "meal"
+    },
+    {
+      "id": "comp_generated_moganshan_item_211c9b3329",
+      "type": "component",
+      "name": "碧坞龙潭",
+      "category": "scenic_experience"
+    },
+    {
+      "id": "comp_generated_moganshan_item_2ce5d52abe",
+      "type": "component",
+      "name": "大熊户外乐园",
+      "category": "scenic_experience"
+    },
+    {
+      "id": "comp_generated_moganshan_item_6431984912",
+      "type": "component",
+      "name": "莫干山风景区",
+      "category": "scenic_experience"
+    },
+    {
+      "id": "comp_generated_moganshan_item_6f8228e413",
+      "type": "component",
+      "name": "大熊户外营地",
+      "category": "camp"
+    },
+    {
+      "id": "comp_generated_moganshan_item_7e625b8e4e",
+      "type": "component",
+      "name": "莫干兰庭餐厅（民国风餐厅）",
+      "category": "meal"
+    },
+    {
+      "id": "comp_generated_moganshan_item_8a406744eb",
+      "type": "component",
+      "name": "南浔古镇",
+      "category": "scenic_experience"
+    },
+    {
+      "id": "comp_generated_moganshan_item_982740e749",
+      "type": "component",
+      "name": "庾村",
+      "category": "scenic_experience"
+    },
+    {
+      "id": "comp_generated_moganshan_item_9ec9e9cdd6",
+      "type": "component",
+      "name": "幕野拾光营地",
+      "category": "camp"
+    },
+    {
+      "id": "comp_generated_moganshan_item_a6f1d0c384",
+      "type": "component",
+      "name": "天际森谷",
+      "category": "scenic_experience"
+    },
+    {
+      "id": "comp_generated_moganshan_item_e60b84b245",
+      "type": "component",
+      "name": "江南瑶坞",
+      "category": "scenic_experience"
+    },
+    {
+      "id": "comp_qd_activity_bonfire",
+      "type": "component",
+      "name": "篝火晚会",
+      "category": "team_building_activity"
     },
     {
       "id": "comp_qd_anlong",
@@ -391,33 +535,15 @@
       "category": "scenic_experience"
     },
     {
-      "id": "comp_qd_menggutang",
+      "id": "comp_qd_beer_museum",
       "type": "component",
-      "name": "梦姑塘文化公园",
+      "name": "千岛湖啤酒博物馆",
       "category": "scenic_experience"
-    },
-    {
-      "id": "comp_qd_huma",
-      "type": "component",
-      "name": "沪马探险乐园",
-      "category": "scenic_experience"
-    },
-    {
-      "id": "comp_qd_hot_air_balloon",
-      "type": "component",
-      "name": "理想花园热气球",
-      "category": "activity"
     },
     {
       "id": "comp_qd_beer_town",
       "type": "component",
       "name": "千岛湖啤酒小镇",
-      "category": "scenic_experience"
-    },
-    {
-      "id": "comp_qd_beer_museum",
-      "type": "component",
-      "name": "千岛湖啤酒博物馆",
       "category": "scenic_experience"
     },
     {
@@ -433,27 +559,21 @@
       "category": "camp"
     },
     {
-      "id": "comp_qd_activity_bonfire",
+      "id": "comp_qd_center_cruise",
       "type": "component",
-      "name": "篝火晚会",
-      "category": "team_building_activity"
-    },
-    {
-      "id": "comp_qd_water_park",
-      "type": "component",
-      "name": "希尔顿水上乐园",
+      "name": "千岛湖豪华休闲游",
       "category": "scenic_experience"
     },
     {
-      "id": "comp_qd_drift_yuyue",
+      "id": "comp_qd_center_luxury_cruise",
       "type": "component",
-      "name": "鱼跃龙门漂流",
-      "category": "activity"
+      "name": "千岛之星轻奢之旅",
+      "category": "scenic_experience"
     },
     {
-      "id": "comp_qd_drift_wangzigu",
+      "id": "comp_qd_cycling",
       "type": "component",
-      "name": "王子谷漂流",
+      "name": "沿湖骑行",
       "category": "activity"
     },
     {
@@ -463,27 +583,51 @@
       "category": "activity"
     },
     {
-      "id": "comp_qd_lodging_wanfeng",
+      "id": "comp_qd_drift_wangzigu",
       "type": "component",
-      "name": "千岛湖万枫酒店",
-      "category": "lodging"
+      "name": "王子谷漂流",
+      "category": "activity"
     },
     {
-      "id": "comp_qd_lodging_xian",
+      "id": "comp_qd_drift_yuyue",
       "type": "component",
-      "name": "千岛湖希岸酒店",
+      "name": "鱼跃龙门漂流",
+      "category": "activity"
+    },
+    {
+      "id": "comp_qd_hot_air_balloon",
+      "type": "component",
+      "name": "理想花园热气球",
+      "category": "activity"
+    },
+    {
+      "id": "comp_qd_huma",
+      "type": "component",
+      "name": "沪马探险乐园",
+      "category": "scenic_experience"
+    },
+    {
+      "id": "comp_qd_kayak",
+      "type": "component",
+      "name": "趣味皮划艇",
+      "category": "activity"
+    },
+    {
+      "id": "comp_qd_lanyue",
+      "type": "component",
+      "name": "揽月秘境",
+      "category": "scenic_experience"
+    },
+    {
+      "id": "comp_qd_lodging_dinghe",
+      "type": "component",
+      "name": "千岛湖鼎和湖景度假酒店",
       "category": "lodging"
     },
     {
       "id": "comp_qd_lodging_jinghu",
       "type": "component",
       "name": "千岛湖景湖悦居",
-      "category": "lodging"
-    },
-    {
-      "id": "comp_qd_lodging_dinghe",
-      "type": "component",
-      "name": "千岛湖鼎和湖景度假酒店",
       "category": "lodging"
     },
     {
@@ -499,87 +643,45 @@
       "category": "lodging"
     },
     {
-      "id": "comp_tl_scenic_omg",
+      "id": "comp_qd_lodging_wanfeng",
       "type": "component",
-      "name": "OMG心跳乐园",
+      "name": "千岛湖万枫酒店",
+      "category": "lodging"
+    },
+    {
+      "id": "comp_qd_lodging_xian",
+      "type": "component",
+      "name": "千岛湖希岸酒店",
+      "category": "lodging"
+    },
+    {
+      "id": "comp_qd_menggutang",
+      "type": "component",
+      "name": "梦姑塘文化公园",
       "category": "scenic_experience"
     },
     {
-      "id": "comp_tl_scenic_tianzidi",
+      "id": "comp_qd_southeast_cruise",
       "type": "component",
-      "name": "天子地山野乐园",
+      "name": "东南湖区游船",
       "category": "scenic_experience"
     },
     {
-      "id": "comp_tl_scenic_shengxianli",
+      "id": "comp_qd_water_park",
       "type": "component",
-      "name": "桐庐生仙里竹溪乐园",
+      "name": "希尔顿水上乐园",
       "category": "scenic_experience"
     },
     {
-      "id": "comp_tl_scenic_daqishan",
+      "id": "comp_tl_activity_bonfire",
       "type": "component",
-      "name": "大奇山森林公园",
-      "category": "scenic_experience"
-    },
-    {
-      "id": "comp_tl_scenic_yaolin",
-      "type": "component",
-      "name": "瑶琳仙境",
-      "category": "scenic_experience"
-    },
-    {
-      "id": "comp_tl_scenic_yanziling",
-      "type": "component",
-      "name": "严子陵钓台",
-      "category": "scenic_experience"
-    },
-    {
-      "id": "comp_tl_scenic_tongjun",
-      "type": "component",
-      "name": "桐君山春江杨帆游船",
-      "category": "scenic_experience"
+      "name": "桐庐篝火晚会",
+      "category": "team_building_activity"
     },
     {
       "id": "comp_tl_activity_maling",
       "type": "component",
       "name": "马岭古道及古村落",
-      "category": "activity"
-    },
-    {
-      "id": "comp_tl_scenic_bifen",
-      "type": "component",
-      "name": "桐庐分水妙笔智慧乐园",
-      "category": "scenic_experience"
-    },
-    {
-      "id": "comp_tl_drift_yalu",
-      "type": "component",
-      "name": "雅鲁漂流",
-      "category": "activity"
-    },
-    {
-      "id": "comp_tl_drift_shanwanwan",
-      "type": "component",
-      "name": "山湾湾漂流",
-      "category": "activity"
-    },
-    {
-      "id": "comp_tl_drift_huxiaoxia",
-      "type": "component",
-      "name": "虎啸峡漂流",
-      "category": "activity"
-    },
-    {
-      "id": "comp_tl_drift_xueshan",
-      "type": "component",
-      "name": "雪山回旋漂流",
-      "category": "activity"
-    },
-    {
-      "id": "comp_tl_ski_shengxianli",
-      "type": "component",
-      "name": "桐庐生仙里国际滑雪场",
       "category": "activity"
     },
     {
@@ -589,27 +691,33 @@
       "category": "camp"
     },
     {
-      "id": "comp_tl_activity_bonfire",
+      "id": "comp_tl_drift_huxiaoxia",
       "type": "component",
-      "name": "桐庐篝火晚会",
-      "category": "team_building_activity"
+      "name": "虎啸峡漂流",
+      "category": "activity"
     },
     {
-      "id": "comp_tl_lodging_yuefeng",
+      "id": "comp_tl_drift_shanwanwan",
       "type": "component",
-      "name": "桐庐悦丰佳境酒店",
-      "category": "lodging"
+      "name": "山湾湾漂流",
+      "category": "activity"
     },
     {
-      "id": "comp_tl_lodging_yunyin",
+      "id": "comp_tl_drift_xueshan",
       "type": "component",
-      "name": "桐庐云隐曦岸国际酒店",
-      "category": "lodging"
+      "name": "雪山回旋漂流",
+      "category": "activity"
     },
     {
-      "id": "comp_tl_lodging_vienna",
+      "id": "comp_tl_drift_yalu",
       "type": "component",
-      "name": "桐庐维也纳酒店",
+      "name": "雅鲁漂流",
+      "category": "activity"
+    },
+    {
+      "id": "comp_tl_lodging_congshan",
+      "type": "component",
+      "name": "桐庐从栅汤泉度假酒店",
       "category": "lodging"
     },
     {
@@ -625,9 +733,15 @@
       "category": "lodging"
     },
     {
-      "id": "comp_tl_lodging_congshan",
+      "id": "comp_tl_lodging_vienna",
       "type": "component",
-      "name": "桐庐从栅汤泉度假酒店",
+      "name": "桐庐维也纳酒店",
+      "category": "lodging"
+    },
+    {
+      "id": "comp_tl_lodging_yuefeng",
+      "type": "component",
+      "name": "桐庐悦丰佳境酒店",
       "category": "lodging"
     },
     {
@@ -637,10 +751,10 @@
       "category": "lodging"
     },
     {
-      "id": "comp_tl_meal_restaurants",
+      "id": "comp_tl_lodging_yunyin",
       "type": "component",
-      "name": "桐庐餐饮推荐集合",
-      "category": "meal"
+      "name": "桐庐云隐曦岸国际酒店",
+      "category": "lodging"
     },
     {
       "id": "comp_tl_meal_breakfast",
@@ -649,238 +763,88 @@
       "category": "meal"
     },
     {
-      "id": "comp_ly_scenic_nanshan",
+      "id": "comp_tl_meal_restaurants",
       "type": "component",
-      "name": "南山竹海",
+      "name": "桐庐餐饮推荐集合",
+      "category": "meal"
+    },
+    {
+      "id": "comp_tl_scenic_bifen",
+      "type": "component",
+      "name": "桐庐分水妙笔智慧乐园",
       "category": "scenic_experience"
     },
     {
-      "id": "comp_ly_scenic_tianmuhu",
+      "id": "comp_tl_scenic_daqishan",
       "type": "component",
-      "name": "天目湖山水园",
+      "name": "大奇山森林公园",
       "category": "scenic_experience"
     },
     {
-      "id": "comp_ly_wellness_hantian",
+      "id": "comp_tl_scenic_omg",
       "type": "component",
-      "name": "涵田半山温泉",
-      "category": "wellness"
-    },
-    {
-      "id": "comp_ly_scenic_yaohu",
-      "type": "component",
-      "name": "窑湖小镇",
+      "name": "OMG心跳乐园",
       "category": "scenic_experience"
     },
     {
-      "id": "comp_ly_wellness_yushui",
+      "id": "comp_tl_scenic_shengxianli",
       "type": "component",
-      "name": "御水温泉",
-      "category": "wellness"
-    },
-    {
-      "id": "comp_ly_camp_outdoor",
-      "type": "component",
-      "name": "天目湖户外露营基地",
-      "category": "camp"
-    },
-    {
-      "id": "comp_ly_museum",
-      "type": "component",
-      "name": "溧阳博物馆",
+      "name": "桐庐生仙里竹溪乐园",
       "category": "scenic_experience"
     },
     {
-      "id": "comp_ly_fangcun",
+      "id": "comp_tl_scenic_tianzidi",
       "type": "component",
-      "name": "方所文化村",
+      "name": "天子地山野乐园",
       "category": "scenic_experience"
     },
     {
-      "id": "comp_ly_drift_songling",
+      "id": "comp_tl_scenic_tongjun",
       "type": "component",
-      "name": "溧阳松岭竹海漂流",
+      "name": "桐君山春江杨帆游船",
+      "category": "scenic_experience"
+    },
+    {
+      "id": "comp_tl_scenic_yanziling",
+      "type": "component",
+      "name": "严子陵钓台",
+      "category": "scenic_experience"
+    },
+    {
+      "id": "comp_tl_scenic_yaolin",
+      "type": "component",
+      "name": "瑶琳仙境",
+      "category": "scenic_experience"
+    },
+    {
+      "id": "comp_tl_ski_shengxianli",
+      "type": "component",
+      "name": "桐庐生仙里国际滑雪场",
       "category": "activity"
     },
     {
-      "id": "comp_ly_meal_yuyan",
+      "id": "comp_project_activity_hotel_leisure",
       "type": "component",
-      "name": "溧阳渔宴楼",
-      "category": "meal"
+      "name": "酒店/民宿内自由娱乐",
+      "category": "activity"
     },
     {
-      "id": "comp_ly_meal_zhengxiaojie",
+      "id": "comp_project_activity_luhe_choice",
       "type": "component",
-      "name": "郑小姐的店·舌尖上的溧阳菜",
-      "category": "meal"
+      "name": "麓禾村营地娱乐三选一",
+      "category": "activity"
     },
     {
-      "id": "comp_ly_meal_nanshan",
+      "id": "comp_project_activity_luhe_offroad",
       "type": "component",
-      "name": "南山竹海快乐家园餐厅",
-      "category": "meal"
+      "name": "麓禾村5公里越野车",
+      "category": "activity"
     },
     {
-      "id": "comp_ly_meal_hangu",
+      "id": "comp_project_camp_luhe",
       "type": "component",
-      "name": "溧阳涵谷民宿餐厅",
-      "category": "meal"
-    },
-    {
-      "id": "comp_ly_camp_qixing",
-      "type": "component",
-      "name": "七星方程·洲际桂林营地",
-      "category": "bbq_camp"
-    },
-    {
-      "id": "comp_ly_lodging_hantian",
-      "type": "component",
-      "name": "溧阳涵田度假村",
-      "category": "lodging"
-    },
-    {
-      "id": "comp_ly_lodging_hangu",
-      "type": "component",
-      "name": "溧阳菡谷民宿",
-      "category": "lodging"
-    },
-    {
-      "id": "comp_ly_lodging_yuzhu",
-      "type": "component",
-      "name": "溧阳遇竹隐居酒店",
-      "category": "lodging"
-    },
-    {
-      "id": "comp_ly_lodging_huafu",
-      "type": "component",
-      "name": "溧阳华府智选假日酒店",
-      "category": "lodging"
-    },
-    {
-      "id": "comp_ly_lodging_tencent",
-      "type": "component",
-      "name": "溧阳腾讯智慧云酒店",
-      "category": "lodging"
-    },
-    {
-      "id": "comp_ly_lodging_lanyue",
-      "type": "component",
-      "name": "溧阳澜悦国际酒店",
-      "category": "lodging"
-    },
-    {
-      "id": "comp_mg_scenic_moganshan",
-      "type": "component",
-      "name": "莫干山风景区",
-      "category": "scenic_experience"
-    },
-    {
-      "id": "comp_mg_scenic_tianji",
-      "type": "component",
-      "name": "天际森谷",
-      "category": "scenic_experience"
-    },
-    {
-      "id": "comp_mg_scenic_yaowu",
-      "type": "component",
-      "name": "江南瑶坞",
-      "category": "scenic_experience"
-    },
-    {
-      "id": "comp_mg_scenic_nanxun",
-      "type": "component",
-      "name": "南浔古镇",
-      "category": "scenic_experience"
-    },
-    {
-      "id": "comp_mg_scenic_daxiong",
-      "type": "component",
-      "name": "大熊户外乐园",
-      "category": "scenic_experience"
-    },
-    {
-      "id": "comp_mg_scenic_biwu",
-      "type": "component",
-      "name": "碧坞龙潭",
-      "category": "scenic_experience"
-    },
-    {
-      "id": "comp_mg_scenic_yucun",
-      "type": "component",
-      "name": "庾村",
-      "category": "scenic_experience"
-    },
-    {
-      "id": "comp_mg_camp_daxiong",
-      "type": "component",
-      "name": "大熊户外营地",
-      "category": "bbq_camp"
-    },
-    {
-      "id": "comp_mg_camp_muye",
-      "type": "component",
-      "name": "幕野拾光营地",
-      "category": "bbq_camp"
-    },
-    {
-      "id": "comp_mg_lodging_longshan",
-      "type": "component",
-      "name": "龙山湖高尔夫度假酒店",
-      "category": "lodging"
-    },
-    {
-      "id": "comp_mg_lodging_kaiyuan_yiju",
-      "type": "component",
-      "name": "莫干山开元颐居度假酒店",
-      "category": "lodging"
-    },
-    {
-      "id": "comp_mg_lodging_ya_duo",
-      "type": "component",
-      "name": "德清天安云谷亚朵酒店",
-      "category": "lodging"
-    },
-    {
-      "id": "comp_mg_lodging_xingcheng",
-      "type": "component",
-      "name": "德清星程酒店",
-      "category": "lodging"
-    },
-    {
-      "id": "comp_mg_lodging_yunduo",
-      "type": "component",
-      "name": "德清云朵酒店",
-      "category": "lodging"
-    },
-    {
-      "id": "comp_mg_lodging_poxin",
-      "type": "component",
-      "name": "莫干山泊心沐野温泉美宿",
-      "category": "lodging"
-    },
-    {
-      "id": "comp_mg_lodging_senbo",
-      "type": "component",
-      "name": "莫干山开元森泊度假酒店",
-      "category": "lodging"
-    },
-    {
-      "id": "comp_mg_meal_dongdafang",
-      "type": "component",
-      "name": "德清东大方田博园店",
-      "category": "meal"
-    },
-    {
-      "id": "comp_mg_meal_lanting",
-      "type": "component",
-      "name": "莫干兰庭餐厅",
-      "category": "meal"
-    },
-    {
-      "id": "comp_project_lodging_qiandaohu_yuefu",
-      "type": "component",
-      "name": "千岛湖悦府度假村包栋",
-      "category": "lodging"
+      "name": "麓禾村营地",
+      "category": "camp"
     },
     {
       "id": "comp_project_hiking_qiandaohu_tuofeng",
@@ -895,45 +859,27 @@
       "category": "lodging"
     },
     {
-      "id": "comp_project_lodging_tonglu_qingqing",
-      "type": "component",
-      "name": "桐庐青清别院民宿",
-      "category": "lodging"
-    },
-    {
       "id": "comp_project_lodging_moganshan_tianxi",
       "type": "component",
       "name": "莫干山天溪星空度假美宿",
       "category": "lodging"
     },
     {
-      "id": "comp_project_camp_luhe",
+      "id": "comp_project_lodging_qiandaohu_yuefu",
       "type": "component",
-      "name": "麓禾村营地",
-      "category": "camp"
+      "name": "千岛湖悦府度假村包栋",
+      "category": "lodging"
     },
     {
-      "id": "comp_project_activity_luhe_offroad",
+      "id": "comp_project_lodging_tonglu_qingqing",
       "type": "component",
-      "name": "麓禾村5公里越野车",
-      "category": "activity"
+      "name": "桐庐青清别院民宿",
+      "category": "lodging"
     },
     {
-      "id": "comp_project_meal_jiale_bi_rainforest",
+      "id": "comp_project_meal_anji_jia_ying",
       "type": "component",
-      "name": "嘉乐比雨林餐厅",
-      "category": "meal"
-    },
-    {
-      "id": "comp_project_activity_hotel_leisure",
-      "type": "component",
-      "name": "酒店/民宿内自由娱乐",
-      "category": "activity"
-    },
-    {
-      "id": "comp_project_meal_qiandaohu_local",
-      "type": "component",
-      "name": "千岛湖本地特色菜",
+      "name": "佳盈饭店云上草原店",
       "category": "meal"
     },
     {
@@ -943,21 +889,21 @@
       "category": "meal"
     },
     {
-      "id": "comp_project_meal_tonglu_qixili",
+      "id": "comp_project_meal_anji_shanli",
       "type": "component",
-      "name": "桐庐栖溪里江景餐厅",
+      "name": "安吉山礼私房菜上墅旗舰店",
       "category": "meal"
     },
     {
-      "id": "comp_project_meal_tonglu_wujia",
+      "id": "comp_project_meal_jiale_bi_rainforest",
       "type": "component",
-      "name": "桐庐吴家山庭别苑餐厅",
+      "name": "嘉乐比雨林餐厅",
       "category": "meal"
     },
     {
-      "id": "comp_project_meal_tonglu_tongluren",
+      "id": "comp_project_meal_luhe_bbq_or_roast",
       "type": "component",
-      "name": "桐庐同路人餐厅阳光店",
+      "name": "麓禾村烧烤或烤肉二选一",
       "category": "meal"
     },
     {
@@ -973,33 +919,64 @@
       "category": "bbq_camp"
     },
     {
-      "id": "comp_project_meal_anji_jia_ying",
+      "id": "comp_project_meal_qiandaohu_local",
       "type": "component",
-      "name": "佳盈饭店云上草原店",
+      "name": "千岛湖本地特色菜",
       "category": "meal"
     },
     {
-      "id": "comp_project_meal_anji_shanli",
+      "id": "comp_project_meal_tonglu_qixili",
       "type": "component",
-      "name": "安吉山礼私房菜上墅旗舰店",
+      "name": "桐庐栖溪里江景餐厅",
       "category": "meal"
     },
     {
-      "id": "comp_project_meal_luhe_bbq_or_roast",
+      "id": "comp_project_meal_tonglu_tongluren",
       "type": "component",
-      "name": "麓禾村烧烤或烤肉二选一",
+      "name": "桐庐同路人餐厅阳光店",
       "category": "meal"
     },
     {
-      "id": "comp_project_activity_luhe_choice",
+      "id": "comp_project_meal_tonglu_wujia",
       "type": "component",
-      "name": "麓禾村营地娱乐三选一",
-      "category": "activity"
+      "name": "桐庐吴家山庭别苑餐厅",
+      "category": "meal"
     },
     {
-      "id": "proj_anji_yunshang_caoyuan_day50",
-      "type": "project",
-      "name": "50人一日游-云上草原"
+      "id": "comp_shared_local_meal",
+      "type": "component",
+      "name": "目的地本地特色餐",
+      "category": "meal"
+    },
+    {
+      "id": "comp_shared_breakfast",
+      "type": "component",
+      "name": "酒店早餐",
+      "category": "meal"
+    },
+    {
+      "id": "comp_shared_guide_service",
+      "type": "component",
+      "name": "景区导游讲解服务",
+      "category": "guide"
+    },
+    {
+      "id": "comp_shared_team_lawn_collaboration",
+      "type": "component",
+      "name": "草坪协作类团建游戏",
+      "category": "team_building_activity"
+    },
+    {
+      "id": "comp_shared_transport_charter_bus",
+      "type": "component",
+      "name": "团队包车/集合出发",
+      "category": "transport"
+    },
+    {
+      "id": "comp_shared_travel_insurance",
+      "type": "component",
+      "name": "旅游意外保险",
+      "category": "insurance"
     },
     {
       "id": "proj_anji_jiale_bi_day50",
@@ -1012,14 +989,14 @@
       "name": "50人一日游-麓禾村"
     },
     {
+      "id": "proj_anji_yunshang_caoyuan_day50",
+      "type": "project",
+      "name": "50人一日游-云上草原"
+    },
+    {
       "id": "proj_anji_yunshang_overnight40",
       "type": "project",
       "name": "40人团建-安吉宁波出发"
-    },
-    {
-      "id": "proj_qiandaohu_yuefu_25",
-      "type": "project",
-      "name": "25人团建-千岛湖"
     },
     {
       "id": "proj_anji_yunxiangzhi_25",
@@ -1027,879 +1004,945 @@
       "name": "25人团建-安吉"
     },
     {
-      "id": "proj_tonglu_qingqing_25",
-      "type": "project",
-      "name": "25人团建-桐庐"
-    },
-    {
       "id": "proj_moganshan_tianxi_25",
       "type": "project",
       "name": "25人团建-莫干山"
     },
     {
-      "id": "proj_qiandaohu_duplicate_25",
+      "id": "proj_qiandaohu_yuefu_25",
       "type": "project",
-      "name": "25人团建-千岛湖（重复文件）"
+      "name": "25人团建-千岛湖"
+    },
+    {
+      "id": "proj_tonglu_qingqing_25",
+      "type": "project",
+      "name": "25人团建-桐庐"
     }
   ],
   "edges": [
     {
-      "from": "shared",
-      "to": "comp_shared_transport_charter_bus",
-      "type": "contains_component"
-    },
-    {
-      "from": "shared",
-      "to": "comp_shared_team_lawn_collaboration",
-      "type": "contains_component"
-    },
-    {
-      "from": "shared",
-      "to": "comp_shared_guide_service",
-      "type": "contains_component"
-    },
-    {
-      "from": "shared",
-      "to": "comp_shared_travel_insurance",
-      "type": "contains_component"
-    },
-    {
-      "from": "shared",
-      "to": "comp_shared_breakfast",
-      "type": "contains_component"
-    },
-    {
-      "from": "shared",
-      "to": "comp_shared_local_meal",
-      "type": "contains_component"
-    },
-    {
       "from": "dest_anji",
       "to": "comp_anji_scenic_yunshang_caoyuan",
-      "type": "contains_component"
+      "type": "contains_component",
+      "category": "scenic_experience"
     },
     {
       "from": "dest_anji",
       "to": "comp_anji_ticket_yunshang_caoyuan",
-      "type": "contains_component"
+      "type": "contains_component",
+      "category": "ticket"
     },
     {
       "from": "dest_anji",
       "to": "comp_anji_scenic_daxiong",
-      "type": "contains_component"
+      "type": "contains_component",
+      "category": "scenic_experience"
     },
     {
       "from": "dest_anji",
       "to": "comp_anji_activity_daxiong_offroad",
-      "type": "contains_component"
+      "type": "contains_component",
+      "category": "activity"
     },
     {
       "from": "dest_anji",
       "to": "comp_anji_lodging_xiaoshan_tangquan",
-      "type": "contains_component"
+      "type": "contains_component",
+      "category": "wellness"
     },
     {
       "from": "dest_anji",
       "to": "comp_anji_scenic_zhongnan_baicaoyuan",
-      "type": "contains_component"
+      "type": "contains_component",
+      "category": "scenic_experience"
     },
     {
       "from": "dest_anji",
       "to": "comp_anji_scenic_zhebei_canyon",
-      "type": "contains_component"
+      "type": "contains_component",
+      "category": "scenic_experience"
     },
     {
       "from": "dest_anji",
       "to": "comp_anji_scenic_jiale_bi",
-      "type": "contains_component"
+      "type": "contains_component",
+      "category": "scenic_experience"
     },
     {
       "from": "dest_anji",
       "to": "comp_anji_scenic_dazhu_hai",
-      "type": "contains_component"
+      "type": "contains_component",
+      "category": "scenic_experience"
     },
     {
       "from": "dest_anji",
       "to": "comp_anji_scenic_zhubo_yuan",
-      "type": "contains_component"
+      "type": "contains_component",
+      "category": "scenic_experience"
     },
     {
       "from": "dest_anji",
       "to": "comp_anji_scenic_natural_museum",
-      "type": "contains_component"
+      "type": "contains_component",
+      "category": "scenic_experience"
     },
     {
       "from": "dest_anji",
       "to": "comp_anji_scenic_lingxi_mountain",
-      "type": "contains_component"
+      "type": "contains_component",
+      "category": "scenic_experience"
     },
     {
       "from": "dest_anji",
       "to": "comp_anji_scenic_canglong_waterfalls",
-      "type": "contains_component"
+      "type": "contains_component",
+      "category": "scenic_experience"
     },
     {
       "from": "dest_anji",
       "to": "comp_anji_scenic_lingfeng_temple",
-      "type": "contains_component"
+      "type": "contains_component",
+      "category": "scenic_experience"
     },
     {
       "from": "dest_anji",
       "to": "comp_anji_scenic_xiaoyin_village",
-      "type": "contains_component"
+      "type": "contains_component",
+      "category": "scenic_experience"
     },
     {
       "from": "dest_anji",
       "to": "comp_anji_scenic_yucun",
-      "type": "contains_component"
+      "type": "contains_component",
+      "category": "scenic_experience"
     },
     {
       "from": "dest_anji",
       "to": "comp_anji_scenic_baicha_platform",
-      "type": "contains_component"
+      "type": "contains_component",
+      "category": "scenic_experience"
     },
     {
       "from": "dest_anji",
       "to": "comp_anji_scenic_shenlan_plan",
-      "type": "contains_component"
+      "type": "contains_component",
+      "category": "scenic_experience"
     },
     {
       "from": "dest_anji",
       "to": "comp_anji_activity_zhangli_hiking",
-      "type": "contains_component"
+      "type": "contains_component",
+      "category": "activity"
     },
     {
       "from": "dest_anji",
       "to": "comp_anji_camp_tent_bbq",
-      "type": "contains_component"
+      "type": "contains_component",
+      "category": "bbq_camp"
     },
     {
       "from": "dest_anji",
       "to": "comp_anji_camp_ancient_city",
-      "type": "contains_component"
+      "type": "contains_component",
+      "category": "bbq_camp"
     },
     {
       "from": "dest_anji",
       "to": "comp_anji_camp_daxiong_bbq",
-      "type": "contains_component"
+      "type": "contains_component",
+      "category": "bbq_camp"
     },
     {
       "from": "dest_anji",
       "to": "comp_anji_activity_bonfire",
-      "type": "contains_component"
+      "type": "contains_component",
+      "category": "team_building_activity"
     },
     {
       "from": "dest_anji",
       "to": "comp_anji_lodging_pulun",
-      "type": "contains_component"
+      "type": "contains_component",
+      "category": "lodging"
     },
     {
       "from": "dest_anji",
       "to": "comp_anji_lodging_jiale_bi",
-      "type": "contains_component"
+      "type": "contains_component",
+      "category": "lodging"
     },
     {
       "from": "dest_anji",
       "to": "comp_anji_lodging_yunshang_yunxi",
-      "type": "contains_component"
+      "type": "contains_component",
+      "category": "lodging"
     },
     {
       "from": "dest_anji",
       "to": "comp_anji_lodging_zhuxianhu",
-      "type": "contains_component"
+      "type": "contains_component",
+      "category": "lodging"
     },
     {
       "from": "dest_anji",
       "to": "comp_anji_lodging_daisy_wyndham",
-      "type": "contains_component"
+      "type": "contains_component",
+      "category": "lodging"
     },
     {
       "from": "dest_anji",
       "to": "comp_anji_lodging_anqiejixi",
-      "type": "contains_component"
+      "type": "contains_component",
+      "category": "lodging"
     },
     {
       "from": "dest_anji",
       "to": "comp_anji_lodging_wanda_courtyard",
-      "type": "contains_component"
+      "type": "contains_component",
+      "category": "lodging"
     },
     {
       "from": "dest_anji",
       "to": "comp_anji_lodging_shimao",
-      "type": "contains_component"
+      "type": "contains_component",
+      "category": "lodging"
     },
     {
       "from": "dest_anji",
       "to": "comp_anji_lodging_greenland",
-      "type": "contains_component"
+      "type": "contains_component",
+      "category": "lodging"
     },
     {
       "from": "dest_anji",
       "to": "comp_anji_lodging_meilin",
-      "type": "contains_component"
+      "type": "contains_component",
+      "category": "lodging"
     },
     {
       "from": "dest_anji",
       "to": "comp_anji_lodging_hanting",
-      "type": "contains_component"
+      "type": "contains_component",
+      "category": "lodging"
     },
     {
       "from": "dest_anji",
       "to": "comp_anji_lodging_banshan_yinzhu",
-      "type": "contains_component"
+      "type": "contains_component",
+      "category": "lodging"
     },
     {
       "from": "dest_anji",
       "to": "comp_anji_lodging_yunshanjing",
-      "type": "contains_component"
+      "type": "contains_component",
+      "category": "lodging"
     },
     {
       "from": "dest_anji",
       "to": "comp_anji_lodging_lanting",
-      "type": "contains_component"
+      "type": "contains_component",
+      "category": "lodging"
     },
     {
       "from": "dest_anji",
       "to": "comp_anji_lodging_hantian",
-      "type": "contains_component"
+      "type": "contains_component",
+      "category": "lodging"
     },
     {
       "from": "dest_anji",
       "to": "comp_anji_lodging_qianmo",
-      "type": "contains_component"
+      "type": "contains_component",
+      "category": "lodging"
     },
     {
       "from": "dest_anji",
       "to": "comp_anji_meal_alujia",
-      "type": "contains_component"
+      "type": "contains_component",
+      "category": "meal"
     },
     {
       "from": "dest_anji",
       "to": "comp_anji_meal_jiaying",
-      "type": "contains_component"
+      "type": "contains_component",
+      "category": "meal"
     },
     {
       "from": "dest_anji",
       "to": "comp_anji_meal_shanli",
-      "type": "contains_component"
+      "type": "contains_component",
+      "category": "meal"
     },
     {
       "from": "dest_anji",
       "to": "comp_anji_meal_wangxiansheng",
-      "type": "contains_component"
+      "type": "contains_component",
+      "category": "meal"
     },
     {
       "from": "dest_anji",
       "to": "comp_anji_meal_hebian",
-      "type": "contains_component"
+      "type": "contains_component",
+      "category": "meal"
     },
     {
       "from": "dest_anji",
       "to": "comp_anji_meal_dashenjia",
-      "type": "contains_component"
+      "type": "contains_component",
+      "category": "meal"
     },
     {
       "from": "dest_anji",
       "to": "comp_anji_meal_yunshang_yuanzi",
-      "type": "contains_component"
+      "type": "contains_component",
+      "category": "meal"
     },
     {
       "from": "dest_anji",
       "to": "comp_anji_meal_baofu_yuanzi",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_qiandaohu",
-      "to": "comp_qd_kayak",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_qiandaohu",
-      "to": "comp_qd_cycling",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_qiandaohu",
-      "to": "comp_qd_center_luxury_cruise",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_qiandaohu",
-      "to": "comp_qd_center_cruise",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_qiandaohu",
-      "to": "comp_qd_southeast_cruise",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_qiandaohu",
-      "to": "comp_qd_lanyue",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_qiandaohu",
-      "to": "comp_qd_anlong",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_qiandaohu",
-      "to": "comp_qd_menggutang",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_qiandaohu",
-      "to": "comp_qd_huma",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_qiandaohu",
-      "to": "comp_qd_hot_air_balloon",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_qiandaohu",
-      "to": "comp_qd_beer_town",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_qiandaohu",
-      "to": "comp_qd_beer_museum",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_qiandaohu",
-      "to": "comp_qd_camp_lakeview",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_qiandaohu",
-      "to": "comp_qd_camp_lixiang",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_qiandaohu",
-      "to": "comp_qd_activity_bonfire",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_qiandaohu",
-      "to": "comp_qd_water_park",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_qiandaohu",
-      "to": "comp_qd_drift_yuyue",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_qiandaohu",
-      "to": "comp_qd_drift_wangzigu",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_qiandaohu",
-      "to": "comp_qd_drift_jiulongxi",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_qiandaohu",
-      "to": "comp_qd_lodging_wanfeng",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_qiandaohu",
-      "to": "comp_qd_lodging_xian",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_qiandaohu",
-      "to": "comp_qd_lodging_jinghu",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_qiandaohu",
-      "to": "comp_qd_lodging_dinghe",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_qiandaohu",
-      "to": "comp_qd_lodging_puwei",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_qiandaohu",
-      "to": "comp_qd_lodging_renli",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_tonglu",
-      "to": "comp_tl_scenic_omg",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_tonglu",
-      "to": "comp_tl_scenic_tianzidi",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_tonglu",
-      "to": "comp_tl_scenic_shengxianli",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_tonglu",
-      "to": "comp_tl_scenic_daqishan",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_tonglu",
-      "to": "comp_tl_scenic_yaolin",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_tonglu",
-      "to": "comp_tl_scenic_yanziling",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_tonglu",
-      "to": "comp_tl_scenic_tongjun",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_tonglu",
-      "to": "comp_tl_activity_maling",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_tonglu",
-      "to": "comp_tl_scenic_bifen",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_tonglu",
-      "to": "comp_tl_drift_yalu",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_tonglu",
-      "to": "comp_tl_drift_shanwanwan",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_tonglu",
-      "to": "comp_tl_drift_huxiaoxia",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_tonglu",
-      "to": "comp_tl_drift_xueshan",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_tonglu",
-      "to": "comp_tl_ski_shengxianli",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_tonglu",
-      "to": "comp_tl_camp_nongke",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_tonglu",
-      "to": "comp_tl_activity_bonfire",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_tonglu",
-      "to": "comp_tl_lodging_yuefeng",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_tonglu",
-      "to": "comp_tl_lodging_yunyin",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_tonglu",
-      "to": "comp_tl_lodging_vienna",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_tonglu",
-      "to": "comp_tl_lodging_knight",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_tonglu",
-      "to": "comp_tl_lodging_siji",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_tonglu",
-      "to": "comp_tl_lodging_congshan",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_tonglu",
-      "to": "comp_tl_lodging_yunfu",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_tonglu",
-      "to": "comp_tl_meal_restaurants",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_tonglu",
-      "to": "comp_tl_meal_breakfast",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_liyang",
-      "to": "comp_ly_scenic_nanshan",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_liyang",
-      "to": "comp_ly_scenic_tianmuhu",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_liyang",
-      "to": "comp_ly_wellness_hantian",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_liyang",
-      "to": "comp_ly_scenic_yaohu",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_liyang",
-      "to": "comp_ly_wellness_yushui",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_liyang",
-      "to": "comp_ly_camp_outdoor",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_liyang",
-      "to": "comp_ly_museum",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_liyang",
-      "to": "comp_ly_fangcun",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_liyang",
-      "to": "comp_ly_drift_songling",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_liyang",
-      "to": "comp_ly_meal_yuyan",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_liyang",
-      "to": "comp_ly_meal_zhengxiaojie",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_liyang",
-      "to": "comp_ly_meal_nanshan",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_liyang",
-      "to": "comp_ly_meal_hangu",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_liyang",
-      "to": "comp_ly_camp_qixing",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_liyang",
-      "to": "comp_ly_lodging_hantian",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_liyang",
-      "to": "comp_ly_lodging_hangu",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_liyang",
-      "to": "comp_ly_lodging_yuzhu",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_liyang",
-      "to": "comp_ly_lodging_huafu",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_liyang",
-      "to": "comp_ly_lodging_tencent",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_liyang",
-      "to": "comp_ly_lodging_lanyue",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_moganshan",
-      "to": "comp_mg_scenic_moganshan",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_moganshan",
-      "to": "comp_mg_scenic_tianji",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_moganshan",
-      "to": "comp_mg_scenic_yaowu",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_moganshan",
-      "to": "comp_mg_scenic_nanxun",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_moganshan",
-      "to": "comp_mg_scenic_daxiong",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_moganshan",
-      "to": "comp_mg_scenic_biwu",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_moganshan",
-      "to": "comp_mg_scenic_yucun",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_moganshan",
-      "to": "comp_mg_camp_daxiong",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_moganshan",
-      "to": "comp_mg_camp_muye",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_moganshan",
-      "to": "comp_mg_lodging_longshan",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_moganshan",
-      "to": "comp_mg_lodging_kaiyuan_yiju",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_moganshan",
-      "to": "comp_mg_lodging_ya_duo",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_moganshan",
-      "to": "comp_mg_lodging_xingcheng",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_moganshan",
-      "to": "comp_mg_lodging_yunduo",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_moganshan",
-      "to": "comp_mg_lodging_poxin",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_moganshan",
-      "to": "comp_mg_lodging_senbo",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_moganshan",
-      "to": "comp_mg_meal_dongdafang",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_moganshan",
-      "to": "comp_mg_meal_lanting",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_qiandaohu",
-      "to": "comp_project_lodging_qiandaohu_yuefu",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_qiandaohu",
-      "to": "comp_project_hiking_qiandaohu_tuofeng",
-      "type": "contains_component"
+      "type": "contains_component",
+      "category": "meal"
     },
     {
       "from": "dest_anji",
       "to": "comp_project_lodging_anji_yunxiangzhi",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_tonglu",
-      "to": "comp_project_lodging_tonglu_qingqing",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_moganshan",
-      "to": "comp_project_lodging_moganshan_tianxi",
-      "type": "contains_component"
-    },
-    {
-      "from": "shared",
-      "to": "comp_project_camp_luhe",
-      "type": "contains_component"
-    },
-    {
-      "from": "shared",
-      "to": "comp_project_activity_luhe_offroad",
-      "type": "contains_component"
+      "type": "contains_component",
+      "category": "lodging"
     },
     {
       "from": "dest_anji",
       "to": "comp_project_meal_jiale_bi_rainforest",
-      "type": "contains_component"
-    },
-    {
-      "from": "shared",
-      "to": "comp_project_activity_hotel_leisure",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_qiandaohu",
-      "to": "comp_project_meal_qiandaohu_local",
-      "type": "contains_component"
+      "type": "contains_component",
+      "category": "meal"
     },
     {
       "from": "dest_anji",
       "to": "comp_project_meal_anji_local",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_tonglu",
-      "to": "comp_project_meal_tonglu_qixili",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_tonglu",
-      "to": "comp_project_meal_tonglu_wujia",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_tonglu",
-      "to": "comp_project_meal_tonglu_tongluren",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_moganshan",
-      "to": "comp_project_meal_moganshan_local",
-      "type": "contains_component"
-    },
-    {
-      "from": "dest_moganshan",
-      "to": "comp_project_meal_moganshan_luhe_bbq",
-      "type": "contains_component"
+      "type": "contains_component",
+      "category": "meal"
     },
     {
       "from": "dest_anji",
       "to": "comp_project_meal_anji_jia_ying",
-      "type": "contains_component"
+      "type": "contains_component",
+      "category": "meal"
     },
     {
       "from": "dest_anji",
       "to": "comp_project_meal_anji_shanli",
-      "type": "contains_component"
+      "type": "contains_component",
+      "category": "meal"
     },
     {
       "from": "dest_anji",
       "to": "comp_project_meal_luhe_bbq_or_roast",
-      "type": "contains_component"
+      "type": "contains_component",
+      "category": "meal"
     },
     {
       "from": "dest_anji",
       "to": "comp_project_activity_luhe_choice",
-      "type": "contains_component"
+      "type": "contains_component",
+      "category": "activity"
     },
     {
-      "from": "dest_anji",
-      "to": "proj_anji_yunshang_caoyuan_day50",
-      "type": "destination_project"
+      "from": "dest_qiandaohu",
+      "to": "comp_qd_kayak",
+      "type": "contains_component",
+      "category": "activity"
     },
     {
-      "from": "comp_shared_transport_charter_bus",
-      "to": "proj_anji_yunshang_caoyuan_day50",
-      "type": "used_by_project",
-      "category": "transport"
+      "from": "dest_qiandaohu",
+      "to": "comp_qd_cycling",
+      "type": "contains_component",
+      "category": "activity"
     },
     {
-      "from": "proj_anji_yunshang_caoyuan_day50",
+      "from": "dest_qiandaohu",
+      "to": "comp_qd_center_luxury_cruise",
+      "type": "contains_component",
+      "category": "scenic_experience"
+    },
+    {
+      "from": "dest_qiandaohu",
+      "to": "comp_qd_center_cruise",
+      "type": "contains_component",
+      "category": "scenic_experience"
+    },
+    {
+      "from": "dest_qiandaohu",
+      "to": "comp_qd_southeast_cruise",
+      "type": "contains_component",
+      "category": "scenic_experience"
+    },
+    {
+      "from": "dest_qiandaohu",
+      "to": "comp_qd_lanyue",
+      "type": "contains_component",
+      "category": "scenic_experience"
+    },
+    {
+      "from": "dest_qiandaohu",
+      "to": "comp_qd_anlong",
+      "type": "contains_component",
+      "category": "scenic_experience"
+    },
+    {
+      "from": "dest_qiandaohu",
+      "to": "comp_qd_menggutang",
+      "type": "contains_component",
+      "category": "scenic_experience"
+    },
+    {
+      "from": "dest_qiandaohu",
+      "to": "comp_qd_huma",
+      "type": "contains_component",
+      "category": "scenic_experience"
+    },
+    {
+      "from": "dest_qiandaohu",
+      "to": "comp_qd_hot_air_balloon",
+      "type": "contains_component",
+      "category": "activity"
+    },
+    {
+      "from": "dest_qiandaohu",
+      "to": "comp_qd_beer_town",
+      "type": "contains_component",
+      "category": "scenic_experience"
+    },
+    {
+      "from": "dest_qiandaohu",
+      "to": "comp_qd_beer_museum",
+      "type": "contains_component",
+      "category": "scenic_experience"
+    },
+    {
+      "from": "dest_qiandaohu",
+      "to": "comp_qd_camp_lakeview",
+      "type": "contains_component",
+      "category": "bbq_camp"
+    },
+    {
+      "from": "dest_qiandaohu",
+      "to": "comp_qd_camp_lixiang",
+      "type": "contains_component",
+      "category": "camp"
+    },
+    {
+      "from": "dest_qiandaohu",
+      "to": "comp_qd_activity_bonfire",
+      "type": "contains_component",
+      "category": "team_building_activity"
+    },
+    {
+      "from": "dest_qiandaohu",
+      "to": "comp_qd_water_park",
+      "type": "contains_component",
+      "category": "scenic_experience"
+    },
+    {
+      "from": "dest_qiandaohu",
+      "to": "comp_qd_drift_yuyue",
+      "type": "contains_component",
+      "category": "activity"
+    },
+    {
+      "from": "dest_qiandaohu",
+      "to": "comp_qd_drift_wangzigu",
+      "type": "contains_component",
+      "category": "activity"
+    },
+    {
+      "from": "dest_qiandaohu",
+      "to": "comp_qd_drift_jiulongxi",
+      "type": "contains_component",
+      "category": "activity"
+    },
+    {
+      "from": "dest_qiandaohu",
+      "to": "comp_qd_lodging_wanfeng",
+      "type": "contains_component",
+      "category": "lodging"
+    },
+    {
+      "from": "dest_qiandaohu",
+      "to": "comp_qd_lodging_xian",
+      "type": "contains_component",
+      "category": "lodging"
+    },
+    {
+      "from": "dest_qiandaohu",
+      "to": "comp_qd_lodging_jinghu",
+      "type": "contains_component",
+      "category": "lodging"
+    },
+    {
+      "from": "dest_qiandaohu",
+      "to": "comp_qd_lodging_dinghe",
+      "type": "contains_component",
+      "category": "lodging"
+    },
+    {
+      "from": "dest_qiandaohu",
+      "to": "comp_qd_lodging_puwei",
+      "type": "contains_component",
+      "category": "lodging"
+    },
+    {
+      "from": "dest_qiandaohu",
+      "to": "comp_qd_lodging_renli",
+      "type": "contains_component",
+      "category": "lodging"
+    },
+    {
+      "from": "dest_qiandaohu",
+      "to": "comp_project_lodging_qiandaohu_yuefu",
+      "type": "contains_component",
+      "category": "lodging"
+    },
+    {
+      "from": "dest_qiandaohu",
+      "to": "comp_project_hiking_qiandaohu_tuofeng",
+      "type": "contains_component",
+      "category": "activity"
+    },
+    {
+      "from": "dest_qiandaohu",
+      "to": "comp_project_meal_qiandaohu_local",
+      "type": "contains_component",
+      "category": "meal"
+    },
+    {
+      "from": "dest_tonglu",
+      "to": "comp_tl_scenic_omg",
+      "type": "contains_component",
+      "category": "scenic_experience"
+    },
+    {
+      "from": "dest_tonglu",
+      "to": "comp_tl_scenic_tianzidi",
+      "type": "contains_component",
+      "category": "scenic_experience"
+    },
+    {
+      "from": "dest_tonglu",
+      "to": "comp_tl_scenic_shengxianli",
+      "type": "contains_component",
+      "category": "scenic_experience"
+    },
+    {
+      "from": "dest_tonglu",
+      "to": "comp_tl_scenic_daqishan",
+      "type": "contains_component",
+      "category": "scenic_experience"
+    },
+    {
+      "from": "dest_tonglu",
+      "to": "comp_tl_scenic_yaolin",
+      "type": "contains_component",
+      "category": "scenic_experience"
+    },
+    {
+      "from": "dest_tonglu",
+      "to": "comp_tl_scenic_yanziling",
+      "type": "contains_component",
+      "category": "scenic_experience"
+    },
+    {
+      "from": "dest_tonglu",
+      "to": "comp_tl_scenic_tongjun",
+      "type": "contains_component",
+      "category": "scenic_experience"
+    },
+    {
+      "from": "dest_tonglu",
+      "to": "comp_tl_activity_maling",
+      "type": "contains_component",
+      "category": "activity"
+    },
+    {
+      "from": "dest_tonglu",
+      "to": "comp_tl_scenic_bifen",
+      "type": "contains_component",
+      "category": "scenic_experience"
+    },
+    {
+      "from": "dest_tonglu",
+      "to": "comp_tl_drift_yalu",
+      "type": "contains_component",
+      "category": "activity"
+    },
+    {
+      "from": "dest_tonglu",
+      "to": "comp_tl_drift_shanwanwan",
+      "type": "contains_component",
+      "category": "activity"
+    },
+    {
+      "from": "dest_tonglu",
+      "to": "comp_tl_drift_huxiaoxia",
+      "type": "contains_component",
+      "category": "activity"
+    },
+    {
+      "from": "dest_tonglu",
+      "to": "comp_tl_drift_xueshan",
+      "type": "contains_component",
+      "category": "activity"
+    },
+    {
+      "from": "dest_tonglu",
+      "to": "comp_tl_ski_shengxianli",
+      "type": "contains_component",
+      "category": "activity"
+    },
+    {
+      "from": "dest_tonglu",
+      "to": "comp_tl_camp_nongke",
+      "type": "contains_component",
+      "category": "camp"
+    },
+    {
+      "from": "dest_tonglu",
+      "to": "comp_tl_activity_bonfire",
+      "type": "contains_component",
+      "category": "team_building_activity"
+    },
+    {
+      "from": "dest_tonglu",
+      "to": "comp_tl_lodging_yuefeng",
+      "type": "contains_component",
+      "category": "lodging"
+    },
+    {
+      "from": "dest_tonglu",
+      "to": "comp_tl_lodging_yunyin",
+      "type": "contains_component",
+      "category": "lodging"
+    },
+    {
+      "from": "dest_tonglu",
+      "to": "comp_tl_lodging_vienna",
+      "type": "contains_component",
+      "category": "lodging"
+    },
+    {
+      "from": "dest_tonglu",
+      "to": "comp_tl_lodging_knight",
+      "type": "contains_component",
+      "category": "lodging"
+    },
+    {
+      "from": "dest_tonglu",
+      "to": "comp_tl_lodging_siji",
+      "type": "contains_component",
+      "category": "lodging"
+    },
+    {
+      "from": "dest_tonglu",
+      "to": "comp_tl_lodging_congshan",
+      "type": "contains_component",
+      "category": "lodging"
+    },
+    {
+      "from": "dest_tonglu",
+      "to": "comp_tl_lodging_yunfu",
+      "type": "contains_component",
+      "category": "lodging"
+    },
+    {
+      "from": "dest_tonglu",
+      "to": "comp_tl_meal_restaurants",
+      "type": "contains_component",
+      "category": "meal"
+    },
+    {
+      "from": "dest_tonglu",
+      "to": "comp_tl_meal_breakfast",
+      "type": "contains_component",
+      "category": "meal"
+    },
+    {
+      "from": "dest_tonglu",
+      "to": "comp_project_lodging_tonglu_qingqing",
+      "type": "contains_component",
+      "category": "lodging"
+    },
+    {
+      "from": "dest_tonglu",
+      "to": "comp_project_meal_tonglu_qixili",
+      "type": "contains_component",
+      "category": "meal"
+    },
+    {
+      "from": "dest_tonglu",
+      "to": "comp_project_meal_tonglu_wujia",
+      "type": "contains_component",
+      "category": "meal"
+    },
+    {
+      "from": "dest_tonglu",
+      "to": "comp_project_meal_tonglu_tongluren",
+      "type": "contains_component",
+      "category": "meal"
+    },
+    {
+      "from": "dest_moganshan",
+      "to": "comp_project_lodging_moganshan_tianxi",
+      "type": "contains_component",
+      "category": "lodging"
+    },
+    {
+      "from": "dest_moganshan",
+      "to": "comp_project_meal_moganshan_local",
+      "type": "contains_component",
+      "category": "meal"
+    },
+    {
+      "from": "dest_moganshan",
+      "to": "comp_project_meal_moganshan_luhe_bbq",
+      "type": "contains_component",
+      "category": "bbq_camp"
+    },
+    {
+      "from": "dest_moganshan",
+      "to": "comp_generated_moganshan_item_6431984912",
+      "type": "contains_component",
+      "category": "scenic_experience"
+    },
+    {
+      "from": "dest_moganshan",
+      "to": "comp_generated_moganshan_item_a6f1d0c384",
+      "type": "contains_component",
+      "category": "scenic_experience"
+    },
+    {
+      "from": "dest_moganshan",
+      "to": "comp_generated_moganshan_item_e60b84b245",
+      "type": "contains_component",
+      "category": "scenic_experience"
+    },
+    {
+      "from": "dest_moganshan",
+      "to": "comp_generated_moganshan_item_8a406744eb",
+      "type": "contains_component",
+      "category": "scenic_experience"
+    },
+    {
+      "from": "dest_moganshan",
+      "to": "comp_generated_moganshan_item_2ce5d52abe",
+      "type": "contains_component",
+      "category": "scenic_experience"
+    },
+    {
+      "from": "dest_moganshan",
+      "to": "comp_generated_moganshan_item_211c9b3329",
+      "type": "contains_component",
+      "category": "scenic_experience"
+    },
+    {
+      "from": "dest_moganshan",
+      "to": "comp_generated_moganshan_item_982740e749",
+      "type": "contains_component",
+      "category": "scenic_experience"
+    },
+    {
+      "from": "dest_moganshan",
+      "to": "comp_generated_moganshan_item_6f8228e413",
+      "type": "contains_component",
+      "category": "camp"
+    },
+    {
+      "from": "dest_moganshan",
+      "to": "comp_generated_moganshan_item_9ec9e9cdd6",
+      "type": "contains_component",
+      "category": "camp"
+    },
+    {
+      "from": "dest_moganshan",
+      "to": "comp_generated_moganshan_4_95ce6a927a",
+      "type": "contains_component",
+      "category": "lodging"
+    },
+    {
+      "from": "dest_moganshan",
+      "to": "comp_generated_moganshan_5_ffc88b692a",
+      "type": "contains_component",
+      "category": "lodging"
+    },
+    {
+      "from": "dest_moganshan",
+      "to": "comp_generated_moganshan_4_a04669d9b6",
+      "type": "contains_component",
+      "category": "lodging"
+    },
+    {
+      "from": "dest_moganshan",
+      "to": "comp_generated_moganshan_3_522b89dc58",
+      "type": "contains_component",
+      "category": "lodging"
+    },
+    {
+      "from": "dest_moganshan",
+      "to": "comp_generated_moganshan_3_d74d933325",
+      "type": "contains_component",
+      "category": "lodging"
+    },
+    {
+      "from": "dest_moganshan",
+      "to": "comp_generated_moganshan_3_2dba9d3e88",
+      "type": "contains_component",
+      "category": "lodging"
+    },
+    {
+      "from": "dest_moganshan",
+      "to": "comp_generated_moganshan_5_612e58e700",
+      "type": "contains_component",
+      "category": "lodging"
+    },
+    {
+      "from": "dest_moganshan",
+      "to": "comp_generated_moganshan_item_165afcda27",
+      "type": "contains_component",
+      "category": "meal"
+    },
+    {
+      "from": "dest_moganshan",
+      "to": "comp_generated_moganshan_item_7e625b8e4e",
+      "type": "contains_component",
+      "category": "meal"
+    },
+    {
+      "from": "dest_liyang",
+      "to": "comp_generated_liyang_item_6e9a19e137",
+      "type": "contains_component",
+      "category": "scenic_experience"
+    },
+    {
+      "from": "dest_liyang",
+      "to": "comp_generated_liyang_item_ab83e33dfa",
+      "type": "contains_component",
+      "category": "scenic_experience"
+    },
+    {
+      "from": "dest_liyang",
+      "to": "comp_generated_liyang_item_5db537243b",
+      "type": "contains_component",
+      "category": "wellness"
+    },
+    {
+      "from": "dest_liyang",
+      "to": "comp_generated_liyang_item_49794a56ee",
+      "type": "contains_component",
+      "category": "wellness"
+    },
+    {
+      "from": "dest_liyang",
+      "to": "comp_generated_liyang_item_a5b623d89b",
+      "type": "contains_component",
+      "category": "camp"
+    },
+    {
+      "from": "dest_liyang",
+      "to": "comp_generated_liyang_item_f6c00beb23",
+      "type": "contains_component",
+      "category": "scenic_experience"
+    },
+    {
+      "from": "dest_liyang",
+      "to": "comp_generated_liyang_item_b0ddb174d8",
+      "type": "contains_component",
+      "category": "scenic_experience"
+    },
+    {
+      "from": "dest_liyang",
+      "to": "comp_generated_liyang_2_4f43bf6cc6",
+      "type": "contains_component",
+      "category": "activity"
+    },
+    {
+      "from": "dest_liyang",
+      "to": "comp_generated_liyang_item_92619374a7",
+      "type": "contains_component",
+      "category": "meal"
+    },
+    {
+      "from": "dest_liyang",
+      "to": "comp_generated_liyang_4_6b4d8f3609",
+      "type": "contains_component",
+      "category": "meal"
+    },
+    {
+      "from": "dest_liyang",
+      "to": "comp_generated_liyang_item_1e3d71f1de",
+      "type": "contains_component",
+      "category": "meal"
+    },
+    {
+      "from": "dest_liyang",
+      "to": "comp_generated_liyang_5_e3ae7cca8a",
+      "type": "contains_component",
+      "category": "lodging"
+    },
+    {
+      "from": "dest_liyang",
+      "to": "comp_generated_liyang_4_b2d4bb9083",
+      "type": "contains_component",
+      "category": "lodging"
+    },
+    {
+      "from": "dest_liyang",
+      "to": "comp_generated_liyang_4_dfa7625daf",
+      "type": "contains_component",
+      "category": "lodging"
+    },
+    {
+      "from": "dest_liyang",
+      "to": "comp_generated_liyang_4_062dda61dd",
+      "type": "contains_component",
+      "category": "lodging"
+    },
+    {
+      "from": "dest_liyang",
+      "to": "comp_generated_liyang_3_cfd9dd627e",
+      "type": "contains_component",
+      "category": "lodging"
+    },
+    {
+      "from": "dest_liyang",
+      "to": "comp_generated_liyang_4_6a2ae9111a",
+      "type": "contains_component",
+      "category": "lodging"
+    },
+    {
+      "from": "shared",
       "to": "comp_shared_transport_charter_bus",
       "type": "contains_component",
       "category": "transport"
     },
     {
-      "from": "comp_shared_team_lawn_collaboration",
-      "to": "proj_anji_yunshang_caoyuan_day50",
-      "type": "used_by_project",
-      "category": "team_building_activity"
+      "from": "shared",
+      "to": "comp_shared_guide_service",
+      "type": "contains_component",
+      "category": "guide"
     },
     {
-      "from": "proj_anji_yunshang_caoyuan_day50",
+      "from": "shared",
+      "to": "comp_shared_travel_insurance",
+      "type": "contains_component",
+      "category": "insurance"
+    },
+    {
+      "from": "shared",
+      "to": "comp_shared_breakfast",
+      "type": "contains_component",
+      "category": "meal"
+    },
+    {
+      "from": "shared",
       "to": "comp_shared_team_lawn_collaboration",
       "type": "contains_component",
       "category": "team_building_activity"
-    },
-    {
-      "from": "comp_anji_meal_jiaying",
-      "to": "proj_anji_yunshang_caoyuan_day50",
-      "type": "used_by_project",
-      "category": "meal"
-    },
-    {
-      "from": "proj_anji_yunshang_caoyuan_day50",
-      "to": "comp_anji_meal_jiaying",
-      "type": "contains_component",
-      "category": "meal"
-    },
-    {
-      "from": "comp_anji_scenic_yunshang_caoyuan",
-      "to": "proj_anji_yunshang_caoyuan_day50",
-      "type": "used_by_project",
-      "category": "scenic_experience"
-    },
-    {
-      "from": "proj_anji_yunshang_caoyuan_day50",
-      "to": "comp_anji_scenic_yunshang_caoyuan",
-      "type": "contains_component",
-      "category": "scenic_experience"
     },
     {
       "from": "dest_anji",
@@ -2033,6 +2076,59 @@
     },
     {
       "from": "dest_anji",
+      "to": "proj_anji_yunshang_caoyuan_day50",
+      "type": "destination_project"
+    },
+    {
+      "from": "comp_shared_transport_charter_bus",
+      "to": "proj_anji_yunshang_caoyuan_day50",
+      "type": "used_by_project",
+      "category": "transport"
+    },
+    {
+      "from": "proj_anji_yunshang_caoyuan_day50",
+      "to": "comp_shared_transport_charter_bus",
+      "type": "contains_component",
+      "category": "transport"
+    },
+    {
+      "from": "comp_shared_team_lawn_collaboration",
+      "to": "proj_anji_yunshang_caoyuan_day50",
+      "type": "used_by_project",
+      "category": "team_building_activity"
+    },
+    {
+      "from": "proj_anji_yunshang_caoyuan_day50",
+      "to": "comp_shared_team_lawn_collaboration",
+      "type": "contains_component",
+      "category": "team_building_activity"
+    },
+    {
+      "from": "comp_anji_meal_jiaying",
+      "to": "proj_anji_yunshang_caoyuan_day50",
+      "type": "used_by_project",
+      "category": "meal"
+    },
+    {
+      "from": "proj_anji_yunshang_caoyuan_day50",
+      "to": "comp_anji_meal_jiaying",
+      "type": "contains_component",
+      "category": "meal"
+    },
+    {
+      "from": "comp_anji_scenic_yunshang_caoyuan",
+      "to": "proj_anji_yunshang_caoyuan_day50",
+      "type": "used_by_project",
+      "category": "scenic_experience"
+    },
+    {
+      "from": "proj_anji_yunshang_caoyuan_day50",
+      "to": "comp_anji_scenic_yunshang_caoyuan",
+      "type": "contains_component",
+      "category": "scenic_experience"
+    },
+    {
+      "from": "dest_anji",
       "to": "proj_anji_yunshang_overnight40",
       "type": "destination_project"
     },
@@ -2119,107 +2215,6 @@
       "to": "comp_anji_scenic_yunshang_caoyuan",
       "type": "contains_component",
       "category": "scenic_experience"
-    },
-    {
-      "from": "dest_qiandaohu",
-      "to": "proj_qiandaohu_yuefu_25",
-      "type": "destination_project"
-    },
-    {
-      "from": "comp_shared_transport_charter_bus",
-      "to": "proj_qiandaohu_yuefu_25",
-      "type": "used_by_project",
-      "category": "transport"
-    },
-    {
-      "from": "proj_qiandaohu_yuefu_25",
-      "to": "comp_shared_transport_charter_bus",
-      "type": "contains_component",
-      "category": "transport"
-    },
-    {
-      "from": "comp_project_meal_qiandaohu_local",
-      "to": "proj_qiandaohu_yuefu_25",
-      "type": "used_by_project",
-      "category": "meal"
-    },
-    {
-      "from": "proj_qiandaohu_yuefu_25",
-      "to": "comp_project_meal_qiandaohu_local",
-      "type": "contains_component",
-      "category": "meal"
-    },
-    {
-      "from": "comp_project_lodging_qiandaohu_yuefu",
-      "to": "proj_qiandaohu_yuefu_25",
-      "type": "used_by_project",
-      "category": "lodging"
-    },
-    {
-      "from": "proj_qiandaohu_yuefu_25",
-      "to": "comp_project_lodging_qiandaohu_yuefu",
-      "type": "contains_component",
-      "category": "lodging"
-    },
-    {
-      "from": "comp_project_activity_hotel_leisure",
-      "to": "proj_qiandaohu_yuefu_25",
-      "type": "used_by_project",
-      "category": "activity"
-    },
-    {
-      "from": "proj_qiandaohu_yuefu_25",
-      "to": "comp_project_activity_hotel_leisure",
-      "type": "contains_component",
-      "category": "activity"
-    },
-    {
-      "from": "comp_qd_cycling",
-      "to": "proj_qiandaohu_yuefu_25",
-      "type": "used_by_project",
-      "category": "activity"
-    },
-    {
-      "from": "proj_qiandaohu_yuefu_25",
-      "to": "comp_qd_cycling",
-      "type": "contains_component",
-      "category": "activity"
-    },
-    {
-      "from": "comp_qd_camp_lakeview",
-      "to": "proj_qiandaohu_yuefu_25",
-      "type": "used_by_project",
-      "category": "bbq_camp"
-    },
-    {
-      "from": "proj_qiandaohu_yuefu_25",
-      "to": "comp_qd_camp_lakeview",
-      "type": "contains_component",
-      "category": "bbq_camp"
-    },
-    {
-      "from": "comp_project_hiking_qiandaohu_tuofeng",
-      "to": "proj_qiandaohu_yuefu_25",
-      "type": "used_by_project",
-      "category": "activity"
-    },
-    {
-      "from": "proj_qiandaohu_yuefu_25",
-      "to": "comp_project_hiking_qiandaohu_tuofeng",
-      "type": "contains_component",
-      "category": "activity"
-    },
-    {
-      "from": "comp_project_meal_qiandaohu_local",
-      "to": "proj_qiandaohu_yuefu_25",
-      "type": "used_by_project",
-      "category": "meal"
-    },
-    {
-      "from": "proj_qiandaohu_yuefu_25",
-      "to": "comp_project_meal_qiandaohu_local",
-      "type": "contains_component",
-      "category": "meal"
     },
     {
       "from": "dest_anji",
@@ -2335,6 +2330,184 @@
       "category": "scenic_experience"
     },
     {
+      "from": "dest_moganshan",
+      "to": "proj_moganshan_tianxi_25",
+      "type": "destination_project"
+    },
+    {
+      "from": "comp_shared_transport_charter_bus",
+      "to": "proj_moganshan_tianxi_25",
+      "type": "used_by_project",
+      "category": "transport"
+    },
+    {
+      "from": "proj_moganshan_tianxi_25",
+      "to": "comp_shared_transport_charter_bus",
+      "type": "contains_component",
+      "category": "transport"
+    },
+    {
+      "from": "comp_project_meal_moganshan_local",
+      "to": "proj_moganshan_tianxi_25",
+      "type": "used_by_project",
+      "category": "meal"
+    },
+    {
+      "from": "proj_moganshan_tianxi_25",
+      "to": "comp_project_meal_moganshan_local",
+      "type": "contains_component",
+      "category": "meal"
+    },
+    {
+      "from": "comp_project_camp_luhe",
+      "to": "proj_moganshan_tianxi_25",
+      "type": "used_by_project",
+      "category": "camp"
+    },
+    {
+      "from": "proj_moganshan_tianxi_25",
+      "to": "comp_project_camp_luhe",
+      "type": "contains_component",
+      "category": "camp"
+    },
+    {
+      "from": "comp_project_meal_moganshan_luhe_bbq",
+      "to": "proj_moganshan_tianxi_25",
+      "type": "used_by_project",
+      "category": "bbq_camp"
+    },
+    {
+      "from": "proj_moganshan_tianxi_25",
+      "to": "comp_project_meal_moganshan_luhe_bbq",
+      "type": "contains_component",
+      "category": "bbq_camp"
+    },
+    {
+      "from": "comp_project_lodging_moganshan_tianxi",
+      "to": "proj_moganshan_tianxi_25",
+      "type": "used_by_project",
+      "category": "lodging"
+    },
+    {
+      "from": "proj_moganshan_tianxi_25",
+      "to": "comp_project_lodging_moganshan_tianxi",
+      "type": "contains_component",
+      "category": "lodging"
+    },
+    {
+      "from": "comp_project_activity_hotel_leisure",
+      "to": "proj_moganshan_tianxi_25",
+      "type": "used_by_project",
+      "category": "activity"
+    },
+    {
+      "from": "proj_moganshan_tianxi_25",
+      "to": "comp_project_activity_hotel_leisure",
+      "type": "contains_component",
+      "category": "activity"
+    },
+    {
+      "from": "comp_generated_moganshan_item_982740e749",
+      "to": "proj_moganshan_tianxi_25",
+      "type": "used_by_project",
+      "category": "scenic_experience"
+    },
+    {
+      "from": "proj_moganshan_tianxi_25",
+      "to": "comp_generated_moganshan_item_982740e749",
+      "type": "contains_component",
+      "category": "scenic_experience"
+    },
+    {
+      "from": "dest_qiandaohu",
+      "to": "proj_qiandaohu_yuefu_25",
+      "type": "destination_project"
+    },
+    {
+      "from": "comp_shared_transport_charter_bus",
+      "to": "proj_qiandaohu_yuefu_25",
+      "type": "used_by_project",
+      "category": "transport"
+    },
+    {
+      "from": "proj_qiandaohu_yuefu_25",
+      "to": "comp_shared_transport_charter_bus",
+      "type": "contains_component",
+      "category": "transport"
+    },
+    {
+      "from": "comp_project_meal_qiandaohu_local",
+      "to": "proj_qiandaohu_yuefu_25",
+      "type": "used_by_project",
+      "category": "meal"
+    },
+    {
+      "from": "proj_qiandaohu_yuefu_25",
+      "to": "comp_project_meal_qiandaohu_local",
+      "type": "contains_component",
+      "category": "meal"
+    },
+    {
+      "from": "comp_project_lodging_qiandaohu_yuefu",
+      "to": "proj_qiandaohu_yuefu_25",
+      "type": "used_by_project",
+      "category": "lodging"
+    },
+    {
+      "from": "proj_qiandaohu_yuefu_25",
+      "to": "comp_project_lodging_qiandaohu_yuefu",
+      "type": "contains_component",
+      "category": "lodging"
+    },
+    {
+      "from": "comp_project_activity_hotel_leisure",
+      "to": "proj_qiandaohu_yuefu_25",
+      "type": "used_by_project",
+      "category": "activity"
+    },
+    {
+      "from": "proj_qiandaohu_yuefu_25",
+      "to": "comp_project_activity_hotel_leisure",
+      "type": "contains_component",
+      "category": "activity"
+    },
+    {
+      "from": "comp_qd_cycling",
+      "to": "proj_qiandaohu_yuefu_25",
+      "type": "used_by_project",
+      "category": "activity"
+    },
+    {
+      "from": "proj_qiandaohu_yuefu_25",
+      "to": "comp_qd_cycling",
+      "type": "contains_component",
+      "category": "activity"
+    },
+    {
+      "from": "comp_qd_camp_lakeview",
+      "to": "proj_qiandaohu_yuefu_25",
+      "type": "used_by_project",
+      "category": "bbq_camp"
+    },
+    {
+      "from": "proj_qiandaohu_yuefu_25",
+      "to": "comp_qd_camp_lakeview",
+      "type": "contains_component",
+      "category": "bbq_camp"
+    },
+    {
+      "from": "comp_project_hiking_qiandaohu_tuofeng",
+      "to": "proj_qiandaohu_yuefu_25",
+      "type": "used_by_project",
+      "category": "activity"
+    },
+    {
+      "from": "proj_qiandaohu_yuefu_25",
+      "to": "comp_project_hiking_qiandaohu_tuofeng",
+      "type": "contains_component",
+      "category": "activity"
+    },
+    {
       "from": "dest_tonglu",
       "to": "proj_tonglu_qingqing_25",
       "type": "destination_project"
@@ -2434,112 +2607,6 @@
       "to": "comp_project_meal_tonglu_tongluren",
       "type": "contains_component",
       "category": "meal"
-    },
-    {
-      "from": "dest_moganshan",
-      "to": "proj_moganshan_tianxi_25",
-      "type": "destination_project"
-    },
-    {
-      "from": "comp_shared_transport_charter_bus",
-      "to": "proj_moganshan_tianxi_25",
-      "type": "used_by_project",
-      "category": "transport"
-    },
-    {
-      "from": "proj_moganshan_tianxi_25",
-      "to": "comp_shared_transport_charter_bus",
-      "type": "contains_component",
-      "category": "transport"
-    },
-    {
-      "from": "comp_project_meal_moganshan_local",
-      "to": "proj_moganshan_tianxi_25",
-      "type": "used_by_project",
-      "category": "meal"
-    },
-    {
-      "from": "proj_moganshan_tianxi_25",
-      "to": "comp_project_meal_moganshan_local",
-      "type": "contains_component",
-      "category": "meal"
-    },
-    {
-      "from": "comp_project_camp_luhe",
-      "to": "proj_moganshan_tianxi_25",
-      "type": "used_by_project",
-      "category": "camp"
-    },
-    {
-      "from": "proj_moganshan_tianxi_25",
-      "to": "comp_project_camp_luhe",
-      "type": "contains_component",
-      "category": "camp"
-    },
-    {
-      "from": "comp_project_meal_moganshan_luhe_bbq",
-      "to": "proj_moganshan_tianxi_25",
-      "type": "used_by_project",
-      "category": "bbq_camp"
-    },
-    {
-      "from": "proj_moganshan_tianxi_25",
-      "to": "comp_project_meal_moganshan_luhe_bbq",
-      "type": "contains_component",
-      "category": "bbq_camp"
-    },
-    {
-      "from": "comp_project_lodging_moganshan_tianxi",
-      "to": "proj_moganshan_tianxi_25",
-      "type": "used_by_project",
-      "category": "lodging"
-    },
-    {
-      "from": "proj_moganshan_tianxi_25",
-      "to": "comp_project_lodging_moganshan_tianxi",
-      "type": "contains_component",
-      "category": "lodging"
-    },
-    {
-      "from": "comp_project_activity_hotel_leisure",
-      "to": "proj_moganshan_tianxi_25",
-      "type": "used_by_project",
-      "category": "activity"
-    },
-    {
-      "from": "proj_moganshan_tianxi_25",
-      "to": "comp_project_activity_hotel_leisure",
-      "type": "contains_component",
-      "category": "activity"
-    },
-    {
-      "from": "comp_project_meal_moganshan_local",
-      "to": "proj_moganshan_tianxi_25",
-      "type": "used_by_project",
-      "category": "meal"
-    },
-    {
-      "from": "proj_moganshan_tianxi_25",
-      "to": "comp_project_meal_moganshan_local",
-      "type": "contains_component",
-      "category": "meal"
-    },
-    {
-      "from": "comp_mg_scenic_yucun",
-      "to": "proj_moganshan_tianxi_25",
-      "type": "used_by_project",
-      "category": "scenic_experience"
-    },
-    {
-      "from": "proj_moganshan_tianxi_25",
-      "to": "comp_mg_scenic_yucun",
-      "type": "contains_component",
-      "category": "scenic_experience"
-    },
-    {
-      "from": "dest_qiandaohu",
-      "to": "proj_qiandaohu_duplicate_25",
-      "type": "destination_project"
     }
   ]
 }

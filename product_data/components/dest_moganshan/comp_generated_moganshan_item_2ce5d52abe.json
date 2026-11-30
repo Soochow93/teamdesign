@@ -1,0 +1,36 @@
+{
+  "id": "comp_generated_moganshan_item_2ce5d52abe",
+  "name": "大熊户外乐园",
+  "destination_id": "dest_moganshan",
+  "destination_ids": [
+    "dest_moganshan"
+  ],
+  "category": "scenic_experience",
+  "category_label": "景区",
+  "description": "适合成人，莫干山脚下值得一玩的户外俱乐部，大熊套票一票全含：越野车（高级线路，40分钟左 右，含涉水，荒野穿越）、真人cs、射箭、小火车；赠送：草地飞盘、桌上足球、游戏机、台球、篮 球、儿童乐园、大草地、各种桌游、各种棋牌。除此以外还有桨板/皮划艇、天幕烧烤、路亚钓鱼可以 体验",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/莫干山产品介绍.pdf",
+  "source_pages": [
+    3
+  ],
+  "status": "active",
+  "relation_label": "产品库",
+  "generation_method": "pdftotext-heading-heuristic",
+  "needs_review": true,
+  "review_confidence": "medium",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": "生成草稿，发布前请人工确认名称、分类和描述。"
+  },
+  "image_candidates": [
+    "assets/components/pages/moganshan/page-04-01.jpg",
+    "assets/components/pages/moganshan/page-04-02.jpg",
+    "assets/components/pages/moganshan/page-04-03.jpg",
+    "assets/components/pages/moganshan/page-04-04.jpg",
+    "assets/components/pages/moganshan/page-04-05.jpg",
+    "assets/components/pages/moganshan/page-04-06.jpg"
+  ],
+  "image": "assets/components/pages/moganshan/page-04-01.jpg"
+}

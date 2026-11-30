@@ -3,7 +3,7 @@
   "name": "旅游意外保险",
   "destination_id": "shared",
   "category": "insurance",
-  "description": "现有 PDF 未明确记载保险配置。保留为项目生成时可选的标准组件。",
+  "description": "有保险更随心",
   "source_scope": "project_only",
   "source_pdf": null,
   "source_pages": [],

@@ -18,8 +18,19 @@
   "participants": "适用于团队人数，具体按场地确认",
   "observed_only": true,
   "used_in_projects": [
-    "proj_anji_yunshang_caoyuan_day50",
     "proj_anji_jiale_bi_day50",
-    "proj_anji_luhe_day50"
+    "proj_anji_luhe_day50",
+    "proj_anji_yunshang_caoyuan_day50"
+  ],
+  "relation_label": "跨目的地通用",
+  "destination_ids": [
+    "shared"
+  ],
+  "category_label": "团建活动",
+  "image": "assets/pdf/moganshan/page-01.jpg",
+  "source_pdfs": [
+    "product/11.21 50人一日游（奇幻嘉乐比）.pdf",
+    "product/11.21 50人一日游（麓禾村）.pdf",
+    "product/11.21 50人一日游（云上草原）.pdf"
   ]
 }

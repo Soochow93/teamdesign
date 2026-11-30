@@ -1,0 +1,631 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-11-30",
+  "product": {
+    "key": "liyang",
+    "name": "溧阳",
+    "destination_id": "dest_liyang"
+  },
+  "source_pdf": "productlibrary/溧阳产品介绍.pdf",
+  "source_page_count": 10,
+  "generation_method": "pdftotext-heading-heuristic",
+  "needs_review": true,
+  "review_notes": [
+    "生成结果是候选组件草稿，需要人工确认组件边界、分类和描述。",
+    "项目来源内容不会自动并入产品库组件。"
+  ],
+  "components": [
+    {
+      "id": "comp_generated_liyang_item_6e9a19e137",
+      "name": "南山竹海",
+      "destination_id": "dest_liyang",
+      "destination_ids": [
+        "dest_liyang"
+      ],
+      "category": "scenic_experience",
+      "category_label": "景区",
+      "description": "万亩翠竹、清澈湖水、清新空气，被誉为“华东第一竹海”。乘小火车入园，地面缆车往返游览熊猫 馆、在鸡鸣村看舞狮表演；也可以坐架空索道吴越第一峰，苏浙皖3省交界，海拔508米，观吴越风 光。",
+      "source_scope": "product_library",
+      "source_pdf": "productlibrary/溧阳产品介绍.pdf",
+      "source_pages": [
+        1
+      ],
+      "status": "draft",
+      "relation_label": "产品库",
+      "generation_method": "pdftotext-heading-heuristic",
+      "needs_review": true,
+      "review_confidence": "low",
+      "combination": {
+        "randomizable": true,
+        "requires_confirmation": [],
+        "incompatible_with": [],
+        "notes": "生成草稿，发布前请人工确认名称、分类和描述。"
+      },
+      "image_candidates": [
+        "assets/components/pages/liyang/page-01-01.jpg",
+        "assets/components/pages/liyang/page-01-02.jpg",
+        "assets/components/pages/liyang/page-01-03.jpg",
+        "assets/components/pages/liyang/page-01-04.jpg",
+        "assets/components/pages/liyang/page-01-05.jpg",
+        "assets/components/pages/liyang/page-01-06.jpg"
+      ],
+      "image": "assets/components/pages/liyang/page-01-01.jpg"
+    },
+    {
+      "id": "comp_generated_liyang_item_ab83e33dfa",
+      "name": "天目湖山水园",
+      "destination_id": "dest_liyang",
+      "destination_ids": [
+        "dest_liyang"
+      ],
+      "category": "scenic_experience",
+      "category_label": "景区",
+      "description": "含湖里山、龙兴岛、中国茶岛等，可体验游船、登山、茶文化（溧阳白茶为当地名产）。湖里山码头处 有一个海洋馆，游览时间约10-15分钟，龙兴岛有登山扶梯，途径彩蝶谷，登顶揽胜观景平台。",
+      "source_scope": "product_library",
+      "source_pdf": "productlibrary/溧阳产品介绍.pdf",
+      "source_pages": [
+        1
+      ],
+      "status": "draft",
+      "relation_label": "产品库",
+      "generation_method": "pdftotext-heading-heuristic",
+      "needs_review": true,
+      "review_confidence": "low",
+      "combination": {
+        "randomizable": true,
+        "requires_confirmation": [],
+        "incompatible_with": [],
+        "notes": "生成草稿，发布前请人工确认名称、分类和描述。"
+      },
+      "image_candidates": [
+        "assets/components/pages/liyang/page-01-01.jpg",
+        "assets/components/pages/liyang/page-01-02.jpg",
+        "assets/components/pages/liyang/page-01-03.jpg",
+        "assets/components/pages/liyang/page-01-04.jpg",
+        "assets/components/pages/liyang/page-01-05.jpg",
+        "assets/components/pages/liyang/page-01-06.jpg"
+      ],
+      "image": "assets/components/pages/liyang/page-01-01.jpg"
+    },
+    {
+      "id": "comp_generated_liyang_item_5db537243b",
+      "name": "涵田半山温泉",
+      "destination_id": "dest_liyang",
+      "destination_ids": [
+        "dest_liyang"
+      ],
+      "category": "wellness",
+      "category_label": "温泉 / 康养",
+      "description": "涵田半山温泉位于天目湖畔的涵田度假区，是华东地区知名的高端温泉度假胜地。一共有四十多个室外 泡池，部分泡池直接俯瞰天目湖，配套天目湖涵田度假村、SPA、健身房、棋牌室、KTV等，温泉区内 有休息厅，提供茶饮、小食。 窑湖小镇 窑湖小镇是由乌镇创始人陈向宏团队打造的主题乐园式度假小镇，主打\"山里的小镇，小镇里的乐园\"的 概念。核心亮点 1.乘云上小火车游览小镇，6.2公里环线穿越竹林、茶田与湖泊（约50分钟） 2.陶文化沉浸体验，宜兴是\"陶都\"，小镇把紫砂文化拆解成可触摸的体验 3.白天有各种表演，如果夜游还有水秀、烟花秀 Tips：窑湖小镇位于宜兴，但是距离溧阳非常近，天目湖-南山竹海约26分钟车程，天目湖-窑湖小镇约 34分钟车程。所以溧阳行程中也可以安排窑湖小镇哦～",
+      "source_scope": "product_library",
+      "source_pdf": "productlibrary/溧阳产品介绍.pdf",
+      "source_pages": [
+        2
+      ],
+      "status": "draft",
+      "relation_label": "产品库",
+      "generation_method": "pdftotext-heading-heuristic",
+      "needs_review": true,
+      "review_confidence": "medium",
+      "combination": {
+        "randomizable": true,
+        "requires_confirmation": [],
+        "incompatible_with": [],
+        "notes": "生成草稿，发布前请人工确认名称、分类和描述。"
+      },
+      "image_candidates": [
+        "assets/components/pages/liyang/page-02-01.jpg",
+        "assets/components/pages/liyang/page-02-02.jpg",
+        "assets/components/pages/liyang/page-02-03.jpg",
+        "assets/components/pages/liyang/page-02-04.jpg",
+        "assets/components/pages/liyang/page-02-05.jpg",
+        "assets/components/pages/liyang/page-02-06.jpg"
+      ],
+      "image": "assets/components/pages/liyang/page-02-01.jpg"
+    },
+    {
+      "id": "comp_generated_liyang_item_49794a56ee",
+      "name": "御水温泉",
+      "destination_id": "dest_liyang",
+      "destination_ids": [
+        "dest_liyang"
+      ],
+      "category": "wellness",
+      "category_label": "温泉 / 康养",
+      "description": "御水温泉位于南山竹海景区，是华东地区唯一的竹海森林温泉。温泉区被3.5万亩翠竹环绕，拥有天然 矿泉水质，属于碳酸氢钙型温泉，富含多种矿物质，具有美容养颜、舒缓疲劳的功效。温泉共有六十 多个室外泡池，配套SPA与理疗，温泉内设休息厅（免费提供水果、茶水）。",
+      "source_scope": "product_library",
+      "source_pdf": "productlibrary/溧阳产品介绍.pdf",
+      "source_pages": [
+        3
+      ],
+      "status": "draft",
+      "relation_label": "产品库",
+      "generation_method": "pdftotext-heading-heuristic",
+      "needs_review": true,
+      "review_confidence": "medium",
+      "combination": {
+        "randomizable": true,
+        "requires_confirmation": [],
+        "incompatible_with": [],
+        "notes": "生成草稿，发布前请人工确认名称、分类和描述。"
+      },
+      "image_candidates": [
+        "assets/components/pages/liyang/page-03-01.jpg",
+        "assets/components/pages/liyang/page-03-02.jpg",
+        "assets/components/pages/liyang/page-03-03.jpg",
+        "assets/components/pages/liyang/page-03-04.jpg",
+        "assets/components/pages/liyang/page-03-05.jpg",
+        "assets/components/pages/liyang/page-03-06.jpg"
+      ],
+      "image": "assets/components/pages/liyang/page-03-01.jpg"
+    },
+    {
+      "id": "comp_generated_liyang_item_a5b623d89b",
+      "name": "天目湖户外露营基地",
+      "destination_id": "dest_liyang",
+      "destination_ids": [
+        "dest_liyang"
+      ],
+      "category": "camp",
+      "category_label": "营地",
+      "description": "一站式综合性营地，位于天目湖附近，包含自助烧烤、越野车、骑马体验、皮划艇、真人cs等项目",
+      "source_scope": "product_library",
+      "source_pdf": "productlibrary/溧阳产品介绍.pdf",
+      "source_pages": [
+        3
+      ],
+      "status": "draft",
+      "relation_label": "产品库",
+      "generation_method": "pdftotext-heading-heuristic",
+      "needs_review": true,
+      "review_confidence": "medium",
+      "combination": {
+        "randomizable": true,
+        "requires_confirmation": [],
+        "incompatible_with": [],
+        "notes": "生成草稿，发布前请人工确认名称、分类和描述。"
+      },
+      "image_candidates": [
+        "assets/components/pages/liyang/page-03-01.jpg",
+        "assets/components/pages/liyang/page-03-02.jpg",
+        "assets/components/pages/liyang/page-03-03.jpg",
+        "assets/components/pages/liyang/page-03-04.jpg",
+        "assets/components/pages/liyang/page-03-05.jpg",
+        "assets/components/pages/liyang/page-03-06.jpg"
+      ],
+      "image": "assets/components/pages/liyang/page-03-01.jpg"
+    },
+    {
+      "id": "comp_generated_liyang_item_f6c00beb23",
+      "name": "溧阳博物馆",
+      "destination_id": "dest_liyang",
+      "destination_ids": [
+        "dest_liyang"
+      ],
+      "category": "scenic_experience",
+      "category_label": "景区",
+      "description": "溧阳博物馆位于溧阳市中心，是一座集历史、文化、艺术于一体的综合性博物馆。分为史前文明厅、 古代历史厅、民俗文化厅、近现代发展厅，镇馆之宝春秋青铜器、宋代影青瓷、明清书画。网红打卡 点：馆内中庭的“时空隧道”楼梯，光影交错，非常适合拍照。",
+      "source_scope": "product_library",
+      "source_pdf": "productlibrary/溧阳产品介绍.pdf",
+      "source_pages": [
+        4
+      ],
+      "status": "draft",
+      "relation_label": "产品库",
+      "generation_method": "pdftotext-heading-heuristic",
+      "needs_review": true,
+      "review_confidence": "medium",
+      "combination": {
+        "randomizable": true,
+        "requires_confirmation": [],
+        "incompatible_with": [],
+        "notes": "生成草稿，发布前请人工确认名称、分类和描述。"
+      },
+      "image_candidates": [
+        "assets/components/pages/liyang/page-04-01.jpg",
+        "assets/components/pages/liyang/page-04-02.jpg",
+        "assets/components/pages/liyang/page-04-03.jpg",
+        "assets/components/pages/liyang/page-04-04.jpg",
+        "assets/components/pages/liyang/page-04-05.jpg",
+        "assets/components/pages/liyang/page-04-06.jpg"
+      ],
+      "image": "assets/components/pages/liyang/page-04-01.jpg"
+    },
+    {
+      "id": "comp_generated_liyang_item_b0ddb174d8",
+      "name": "方所文化村",
+      "destination_id": "dest_liyang",
+      "destination_ids": [
+        "dest_liyang"
+      ],
+      "category": "scenic_experience",
+      "category_label": "景区",
+      "description": "地标建筑天目书塔值得打卡，可以买一杯咖啡放空自己。 方村由一片烂尾楼改造而成，在24000多平方米的范围内，以景观水系、6座现代廊桥串起8个组团老建 筑，保留山墙、屋顶、青瓦，进行墙体修缮与作旧，辅以现代木构空间，构成整体方所方村聚落，呈现 现代江南水乡面貌。",
+      "source_scope": "product_library",
+      "source_pdf": "productlibrary/溧阳产品介绍.pdf",
+      "source_pages": [
+        4
+      ],
+      "status": "draft",
+      "relation_label": "产品库",
+      "generation_method": "pdftotext-heading-heuristic",
+      "needs_review": true,
+      "review_confidence": "low",
+      "combination": {
+        "randomizable": true,
+        "requires_confirmation": [],
+        "incompatible_with": [],
+        "notes": "生成草稿，发布前请人工确认名称、分类和描述。"
+      },
+      "image_candidates": [
+        "assets/components/pages/liyang/page-04-01.jpg",
+        "assets/components/pages/liyang/page-04-02.jpg",
+        "assets/components/pages/liyang/page-04-03.jpg",
+        "assets/components/pages/liyang/page-04-04.jpg",
+        "assets/components/pages/liyang/page-04-05.jpg",
+        "assets/components/pages/liyang/page-04-06.jpg"
+      ],
+      "image": "assets/components/pages/liyang/page-04-01.jpg"
+    },
+    {
+      "id": "comp_generated_liyang_2_4f43bf6cc6",
+      "name": "溧阳松岭竹海漂流（建议游玩2小时）",
+      "destination_id": "dest_liyang",
+      "destination_ids": [
+        "dest_liyang"
+      ],
+      "category": "activity",
+      "category_label": "活动",
+      "description": "全长约4km，急流区15个，落差约20米，弯道20个，体验夏日玩水的快乐。 （休闲不刺激）",
+      "source_scope": "product_library",
+      "source_pdf": "productlibrary/溧阳产品介绍.pdf",
+      "source_pages": [
+        5
+      ],
+      "status": "draft",
+      "relation_label": "产品库",
+      "generation_method": "pdftotext-heading-heuristic",
+      "needs_review": true,
+      "review_confidence": "medium",
+      "combination": {
+        "randomizable": true,
+        "requires_confirmation": [],
+        "incompatible_with": [],
+        "notes": "生成草稿，发布前请人工确认名称、分类和描述。"
+      },
+      "image_candidates": [
+        "assets/components/pages/liyang/songling_rafting/page-1.jpg",
+        "assets/components/pages/liyang/songling_rafting/page-2.jpg",
+        "assets/components/pages/liyang/songling_rafting/page-3.jpg",
+        "assets/components/pages/liyang/songling_rafting/page-4.jpg",
+        "assets/components/pages/liyang/songling_rafting/page-5.jpg",
+        "assets/components/pages/liyang/songling_rafting/page-6.jpg"
+      ],
+      "image": "assets/components/pages/liyang/songling_rafting/page-1.jpg"
+    },
+    {
+      "id": "comp_generated_liyang_item_92619374a7",
+      "name": "南山竹海·快乐家园餐厅",
+      "destination_id": "dest_liyang",
+      "destination_ids": [
+        "dest_liyang"
+      ],
+      "category": "meal",
+      "category_label": "餐饮",
+      "description": "位于南山竹海景区门口，环境好，就餐方便",
+      "source_scope": "product_library",
+      "source_pdf": "productlibrary/溧阳产品介绍.pdf",
+      "source_pages": [
+        6
+      ],
+      "status": "draft",
+      "relation_label": "产品库",
+      "generation_method": "pdftotext-heading-heuristic",
+      "needs_review": false,
+      "review_confidence": "high",
+      "combination": {
+        "randomizable": true,
+        "requires_confirmation": [],
+        "incompatible_with": [],
+        "notes": "生成草稿，发布前请人工确认名称、分类和描述。"
+      },
+      "image_candidates": [
+        "assets/components/pages/liyang/page-06-01.jpg",
+        "assets/components/pages/liyang/page-06-02.jpg",
+        "assets/components/pages/liyang/page-06-03.jpg",
+        "assets/components/pages/liyang/page-06-04.jpg",
+        "assets/components/pages/liyang/page-06-05.jpg",
+        "assets/components/pages/liyang/page-06-06.jpg"
+      ],
+      "image": "assets/components/pages/liyang/page-06-01.jpg"
+    },
+    {
+      "id": "comp_generated_liyang_4_6b4d8f3609",
+      "name": "溧阳涵谷民宿餐厅（最多摆4桌）",
+      "destination_id": "dest_liyang",
+      "destination_ids": [
+        "dest_liyang"
+      ],
+      "category": "meal",
+      "category_label": "餐饮",
+      "description": "位于天目湖度假区内，距离天目湖度假村酒店10min，民宿自己烧的饭菜，好吃。 住宿在度假村酒店的客户，可以称作接驳车到4号站台，步行到民宿用餐。",
+      "source_scope": "product_library",
+      "source_pdf": "productlibrary/溧阳产品介绍.pdf",
+      "source_pages": [
+        6
+      ],
+      "status": "draft",
+      "relation_label": "产品库",
+      "generation_method": "pdftotext-heading-heuristic",
+      "needs_review": false,
+      "review_confidence": "high",
+      "combination": {
+        "randomizable": true,
+        "requires_confirmation": [],
+        "incompatible_with": [],
+        "notes": "生成草稿，发布前请人工确认名称、分类和描述。"
+      },
+      "image_candidates": [
+        "assets/components/pages/liyang/page-06-01.jpg",
+        "assets/components/pages/liyang/page-06-02.jpg",
+        "assets/components/pages/liyang/page-06-03.jpg",
+        "assets/components/pages/liyang/page-06-04.jpg",
+        "assets/components/pages/liyang/page-06-05.jpg",
+        "assets/components/pages/liyang/page-06-06.jpg"
+      ],
+      "image": "assets/components/pages/liyang/page-06-01.jpg"
+    },
+    {
+      "id": "comp_generated_liyang_item_1e3d71f1de",
+      "name": "七星方程·洲际桂林营地",
+      "destination_id": "dest_liyang",
+      "destination_ids": [
+        "dest_liyang"
+      ],
+      "category": "meal",
+      "category_label": "餐饮",
+      "description": "位于溧阳桂林村内，位置方便，环境好～ 可安排自助烧烤、团建活动、篝火晚会",
+      "source_scope": "product_library",
+      "source_pdf": "productlibrary/溧阳产品介绍.pdf",
+      "source_pages": [
+        7
+      ],
+      "status": "draft",
+      "relation_label": "产品库",
+      "generation_method": "pdftotext-heading-heuristic",
+      "needs_review": false,
+      "review_confidence": "high",
+      "combination": {
+        "randomizable": true,
+        "requires_confirmation": [],
+        "incompatible_with": [],
+        "notes": "生成草稿，发布前请人工确认名称、分类和描述。"
+      },
+      "image_candidates": [
+        "assets/components/pages/liyang/page-07-01.jpg",
+        "assets/components/pages/liyang/page-07-02.jpg",
+        "assets/components/pages/liyang/page-07-03.jpg",
+        "assets/components/pages/liyang/page-07-04.jpg",
+        "assets/components/pages/liyang/page-07-05.jpg",
+        "assets/components/pages/liyang/page-07-06.jpg"
+      ],
+      "image": "assets/components/pages/liyang/page-07-01.jpg"
+    },
+    {
+      "id": "comp_generated_liyang_5_e3ae7cca8a",
+      "name": "溧阳涵田度假村（5钻）",
+      "destination_id": "dest_liyang",
+      "destination_ids": [
+        "dest_liyang"
+      ],
+      "category": "lodging",
+      "category_label": "住宿",
+      "description": "位于天目湖畔涵田度假区内，2021年装修，517间客房，配套会议室、ktv、棋牌室、涵田半山温泉。",
+      "source_scope": "product_library",
+      "source_pdf": "productlibrary/溧阳产品介绍.pdf",
+      "source_pages": [
+        7
+      ],
+      "status": "draft",
+      "relation_label": "产品库",
+      "generation_method": "pdftotext-heading-heuristic",
+      "needs_review": false,
+      "review_confidence": "high",
+      "combination": {
+        "randomizable": true,
+        "requires_confirmation": [],
+        "incompatible_with": [],
+        "notes": "生成草稿，发布前请人工确认名称、分类和描述。"
+      },
+      "image_candidates": [
+        "assets/components/pages/liyang/page-07-01.jpg",
+        "assets/components/pages/liyang/page-07-02.jpg",
+        "assets/components/pages/liyang/page-07-03.jpg",
+        "assets/components/pages/liyang/page-07-04.jpg",
+        "assets/components/pages/liyang/page-07-05.jpg",
+        "assets/components/pages/liyang/page-07-06.jpg"
+      ],
+      "image": "assets/components/pages/liyang/page-07-01.jpg"
+    },
+    {
+      "id": "comp_generated_liyang_4_b2d4bb9083",
+      "name": "溧阳菡谷民宿（4星民宿）",
+      "destination_id": "dest_liyang",
+      "destination_ids": [
+        "dest_liyang"
+      ],
+      "category": "lodging",
+      "category_label": "住宿",
+      "description": "位于天目湖涵田度假区内，2020年开业，23间客房（18标5大），配套会议室、棋牌室、台球桌、桌面",
+      "source_scope": "product_library",
+      "source_pdf": "productlibrary/溧阳产品介绍.pdf",
+      "source_pages": [
+        7
+      ],
+      "status": "draft",
+      "relation_label": "产品库",
+      "generation_method": "pdftotext-heading-heuristic",
+      "needs_review": false,
+      "review_confidence": "high",
+      "combination": {
+        "randomizable": true,
+        "requires_confirmation": [],
+        "incompatible_with": [],
+        "notes": "生成草稿，发布前请人工确认名称、分类和描述。"
+      },
+      "image_candidates": [
+        "assets/components/pages/liyang/page-07-01.jpg",
+        "assets/components/pages/liyang/page-07-02.jpg",
+        "assets/components/pages/liyang/page-07-03.jpg",
+        "assets/components/pages/liyang/page-07-04.jpg",
+        "assets/components/pages/liyang/page-07-05.jpg",
+        "assets/components/pages/liyang/page-07-06.jpg"
+      ],
+      "image": "assets/components/pages/liyang/page-07-01.jpg"
+    },
+    {
+      "id": "comp_generated_liyang_4_dfa7625daf",
+      "name": "溧阳遇竹隐居酒店（4钻）",
+      "destination_id": "dest_liyang",
+      "destination_ids": [
+        "dest_liyang"
+      ],
+      "category": "lodging",
+      "category_label": "住宿",
+      "description": "位于南山竹海，2018年装修，167间客房，配套会议室、御水温泉。",
+      "source_scope": "product_library",
+      "source_pdf": "productlibrary/溧阳产品介绍.pdf",
+      "source_pages": [
+        8
+      ],
+      "status": "draft",
+      "relation_label": "产品库",
+      "generation_method": "pdftotext-heading-heuristic",
+      "needs_review": false,
+      "review_confidence": "high",
+      "combination": {
+        "randomizable": true,
+        "requires_confirmation": [],
+        "incompatible_with": [],
+        "notes": "生成草稿，发布前请人工确认名称、分类和描述。"
+      },
+      "image_candidates": [
+        "assets/components/pages/liyang/page-08-01.jpg",
+        "assets/components/pages/liyang/page-08-02.jpg",
+        "assets/components/pages/liyang/page-08-03.jpg",
+        "assets/components/pages/liyang/page-08-04.jpg",
+        "assets/components/pages/liyang/page-08-05.jpg",
+        "assets/components/pages/liyang/page-08-06.jpg"
+      ],
+      "image": "assets/components/pages/liyang/page-08-01.jpg"
+    },
+    {
+      "id": "comp_generated_liyang_4_062dda61dd",
+      "name": "溧阳华府智选假日酒店（4钻）",
+      "destination_id": "dest_liyang",
+      "destination_ids": [
+        "dest_liyang"
+      ],
+      "category": "lodging",
+      "category_label": "住宿",
+      "description": "位于溧阳市区，2019年开业，242间客房（142个标间），配套健身房、会议室、棋牌室、儿童乐园、洗 衣房。",
+      "source_scope": "product_library",
+      "source_pdf": "productlibrary/溧阳产品介绍.pdf",
+      "source_pages": [
+        8
+      ],
+      "status": "draft",
+      "relation_label": "产品库",
+      "generation_method": "pdftotext-heading-heuristic",
+      "needs_review": false,
+      "review_confidence": "high",
+      "combination": {
+        "randomizable": true,
+        "requires_confirmation": [],
+        "incompatible_with": [],
+        "notes": "生成草稿，发布前请人工确认名称、分类和描述。"
+      },
+      "image_candidates": [
+        "assets/components/pages/liyang/page-08-01.jpg",
+        "assets/components/pages/liyang/page-08-02.jpg",
+        "assets/components/pages/liyang/page-08-03.jpg",
+        "assets/components/pages/liyang/page-08-04.jpg",
+        "assets/components/pages/liyang/page-08-05.jpg",
+        "assets/components/pages/liyang/page-08-06.jpg"
+      ],
+      "image": "assets/components/pages/liyang/page-08-01.jpg"
+    },
+    {
+      "id": "comp_generated_liyang_3_cfd9dd627e",
+      "name": "溧阳腾讯智慧云酒店（3钻）",
+      "destination_id": "dest_liyang",
+      "destination_ids": [
+        "dest_liyang"
+      ],
+      "category": "lodging",
+      "category_label": "住宿",
+      "description": "位于溧阳市区，2019年开业，74间客房（67个标间），配套会议室，性价比之选。",
+      "source_scope": "product_library",
+      "source_pdf": "productlibrary/溧阳产品介绍.pdf",
+      "source_pages": [
+        9
+      ],
+      "status": "draft",
+      "relation_label": "产品库",
+      "generation_method": "pdftotext-heading-heuristic",
+      "needs_review": false,
+      "review_confidence": "high",
+      "combination": {
+        "randomizable": true,
+        "requires_confirmation": [],
+        "incompatible_with": [],
+        "notes": "生成草稿，发布前请人工确认名称、分类和描述。"
+      },
+      "image_candidates": [
+        "assets/components/pages/liyang/page-09-01.jpg",
+        "assets/components/pages/liyang/page-09-02.jpg",
+        "assets/components/pages/liyang/page-09-03.jpg",
+        "assets/components/pages/liyang/page-09-04.jpg",
+        "assets/components/pages/liyang/page-09-05.jpg",
+        "assets/components/pages/liyang/page-09-06.jpg"
+      ],
+      "image": "assets/components/pages/liyang/page-09-01.jpg"
+    },
+    {
+      "id": "comp_generated_liyang_4_6a2ae9111a",
+      "name": "溧阳澜悦国际酒店（4钻）",
+      "destination_id": "dest_liyang",
+      "destination_ids": [
+        "dest_liyang"
+      ],
+      "category": "lodging",
+      "category_label": "住宿",
+      "description": "位于溧阳市区，2024年开业，490间客房，配套会议室、健身房、儿童乐园。",
+      "source_scope": "product_library",
+      "source_pdf": "productlibrary/溧阳产品介绍.pdf",
+      "source_pages": [
+        9
+      ],
+      "status": "draft",
+      "relation_label": "产品库",
+      "generation_method": "pdftotext-heading-heuristic",
+      "needs_review": false,
+      "review_confidence": "high",
+      "combination": {
+        "randomizable": true,
+        "requires_confirmation": [],
+        "incompatible_with": [],
+        "notes": "生成草稿，发布前请人工确认名称、分类和描述。"
+      },
+      "image_candidates": [
+        "assets/components/pages/liyang/page-09-01.jpg",
+        "assets/components/pages/liyang/page-09-02.jpg",
+        "assets/components/pages/liyang/page-09-03.jpg",
+        "assets/components/pages/liyang/page-09-04.jpg",
+        "assets/components/pages/liyang/page-09-05.jpg",
+        "assets/components/pages/liyang/page-09-06.jpg"
+      ],
+      "image": "assets/components/pages/liyang/page-09-01.jpg"
+    }
+  ]
+}

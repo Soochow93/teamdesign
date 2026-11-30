@@ -1,0 +1,36 @@
+{
+  "id": "comp_generated_liyang_4_dfa7625daf",
+  "name": "溧阳遇竹隐居酒店（4钻）",
+  "destination_id": "dest_liyang",
+  "destination_ids": [
+    "dest_liyang"
+  ],
+  "category": "lodging",
+  "category_label": "住宿",
+  "description": "位于南山竹海，2018年装修，167间客房，配套会议室、御水温泉。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/溧阳产品介绍.pdf",
+  "source_pages": [
+    8
+  ],
+  "status": "active",
+  "relation_label": "产品库",
+  "generation_method": "pdftotext-heading-heuristic",
+  "needs_review": false,
+  "review_confidence": "high",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": "生成草稿，发布前请人工确认名称、分类和描述。"
+  },
+  "image_candidates": [
+    "assets/components/pages/liyang/page-08-01.jpg",
+    "assets/components/pages/liyang/page-08-02.jpg",
+    "assets/components/pages/liyang/page-08-03.jpg",
+    "assets/components/pages/liyang/page-08-04.jpg",
+    "assets/components/pages/liyang/page-08-05.jpg",
+    "assets/components/pages/liyang/page-08-06.jpg"
+  ],
+  "image": "assets/components/pages/liyang/page-08-01.jpg"
+}

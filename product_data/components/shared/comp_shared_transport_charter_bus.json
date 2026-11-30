@@ -3,7 +3,7 @@
   "name": "团队包车/集合出发",
   "destination_id": "shared",
   "category": "transport",
-  "description": "项目中出现集合出发或乘坐包车，但车型、座位数、出发地和价格需按项目补充。",
+  "description": "车型、座位数、出发地和价格面议",
   "source_scope": "project_only",
   "source_pdf": null,
   "source_pages": [],
@@ -17,13 +17,23 @@
   "capacity": null,
   "observed_only": true,
   "used_in_projects": [
-    "proj_anji_yunshang_caoyuan_day50",
     "proj_anji_jiale_bi_day50",
     "proj_anji_luhe_day50",
+    "proj_anji_yunshang_caoyuan_day50",
     "proj_anji_yunshang_overnight40",
-    "proj_qiandaohu_yuefu_25",
     "proj_anji_yunxiangzhi_25",
-    "proj_tonglu_qingqing_25",
-    "proj_moganshan_tianxi_25"
+    "proj_moganshan_tianxi_25",
+    "proj_qiandaohu_yuefu_25",
+    "proj_tonglu_qingqing_25"
+  ],
+  "source_pdfs": [
+    "product/11.21 50人一日游（奇幻嘉乐比）.pdf",
+    "product/11.21 50人一日游（麓禾村）.pdf",
+    "product/11.21 50人一日游（云上草原）.pdf",
+    "product/11.21:22 40人团建 宁波出发.pdf",
+    "product/11.21:22 永康25人团建（安吉）.pdf",
+    "product/11.21:22 永康25人团建（莫干山）.pdf",
+    "product/11.21:22 永康25人团建（千岛湖）.pdf",
+    "product/11.21:22 永康25人团建（桐庐）.pdf"
   ]
 }

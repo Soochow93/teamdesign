@@ -1,0 +1,33 @@
+{
+  "id": "comp_project_camp_luhe",
+  "name": "麓禾村营地",
+  "destination_id": null,
+  "category": "camp",
+  "description": "项目中使用的营地，包含脚踏小火车、皮划艇、射箭、卡丁车、手工体验或钓鱼三选一、西式咖啡和仓储式烧烤。",
+  "source_scope": "project_only",
+  "source_pdf": null,
+  "source_pages": [],
+  "status": "active",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": ""
+  },
+  "observed_only": true,
+  "tags": [
+    "营地",
+    "烧烤",
+    "皮划艇",
+    "卡丁车"
+  ],
+  "used_in_projects": [
+    "proj_anji_luhe_day50",
+    "proj_moganshan_tianxi_25"
+  ],
+  "source_pdfs": [
+    "product/11.21 50人一日游（麓禾村）.pdf",
+    "product/11.21:22 永康25人团建（莫干山）.pdf"
+  ],
+  "relation_label": "成品项目组件"
+}

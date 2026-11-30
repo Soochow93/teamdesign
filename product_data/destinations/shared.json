@@ -5,18 +5,14 @@
   "source_pdf": null,
   "seasonality": {},
   "notes": [
-    "用于交通、导游、保险及项目中通用的团建活动"
+    "用于交通、导游、保险和酒店早餐等跨目的地可复用组件"
   ],
   "component_ids": [
     "comp_shared_transport_charter_bus",
-    "comp_shared_team_lawn_collaboration",
     "comp_shared_guide_service",
     "comp_shared_travel_insurance",
     "comp_shared_breakfast",
-    "comp_shared_local_meal",
-    "comp_project_camp_luhe",
-    "comp_project_activity_luhe_offroad",
-    "comp_project_activity_hotel_leisure"
+    "comp_shared_team_lawn_collaboration"
   ],
   "project_ids": []
 }

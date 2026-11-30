@@ -1,0 +1,36 @@
+{
+  "id": "comp_generated_moganshan_item_6431984912",
+  "name": "莫干山风景区",
+  "destination_id": "dest_moganshan",
+  "destination_ids": [
+    "dest_moganshan"
+  ],
+  "category": "scenic_experience",
+  "category_label": "景区",
+  "description": "知名度非常高，以至于莫干山都成了目的地的代名词。建议游览顺序：毛主席下塌处➡️剑池➡️荫山街 (大教堂)➡️旭光台➡️武陵村➡️白云山馆(芦花荡公园)➡️大坑景区 莫干山风景区有非常多名人名事，是一个人文景点，导游全程讲解更能领略莫干山底蕴～",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/莫干山产品介绍.pdf",
+  "source_pages": [
+    1
+  ],
+  "status": "active",
+  "relation_label": "产品库",
+  "generation_method": "pdftotext-heading-heuristic",
+  "needs_review": true,
+  "review_confidence": "medium",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": "生成草稿，发布前请人工确认名称、分类和描述。"
+  },
+  "image_candidates": [
+    "assets/components/pages/moganshan/page-01-01.jpg",
+    "assets/components/pages/moganshan/page-01-02.jpg",
+    "assets/components/pages/moganshan/page-01-03.jpg",
+    "assets/components/pages/moganshan/page-01-04.jpg",
+    "assets/components/pages/moganshan/page-01-05.jpg",
+    "assets/components/pages/moganshan/page-01-06.jpg"
+  ],
+  "image": "assets/components/pages/moganshan/page-01-01.jpg"
+}

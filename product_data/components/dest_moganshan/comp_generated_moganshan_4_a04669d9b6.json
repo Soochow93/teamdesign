@@ -1,0 +1,36 @@
+{
+  "id": "comp_generated_moganshan_4_a04669d9b6",
+  "name": "德清天安云谷亚朵酒店（4钻）",
+  "destination_id": "dest_moganshan",
+  "destination_ids": [
+    "dest_moganshan"
+  ],
+  "category": "lodging",
+  "category_label": "住宿",
+  "description": "2023年开业，131个房间。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/莫干山产品介绍.pdf",
+  "source_pages": [
+    7
+  ],
+  "status": "active",
+  "relation_label": "产品库",
+  "generation_method": "pdftotext-heading-heuristic",
+  "needs_review": false,
+  "review_confidence": "high",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": "生成草稿，发布前请人工确认名称、分类和描述。"
+  },
+  "image_candidates": [
+    "assets/components/pages/moganshan/page-07-07.jpg",
+    "assets/components/pages/moganshan/page-07-08.jpg",
+    "assets/components/pages/moganshan/page-07-09.jpg",
+    "assets/components/pages/moganshan/page-07-10.jpg",
+    "assets/components/pages/moganshan/page-07-11.jpg",
+    "assets/components/pages/moganshan/page-07-12.jpg"
+  ],
+  "image": "assets/components/pages/moganshan/page-07-07.jpg"
+}

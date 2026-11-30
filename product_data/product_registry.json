@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0",
+  "products": [
+    {
+      "key": "anji",
+      "name": "安吉",
+      "destination_id": "dest_anji",
+      "pdf": "安吉产品介绍.pdf",
+      "image": "assets/components/pages/anji/page-01-01.jpg",
+      "description": "竹海、草原、峡谷与户外乐园。",
+      "region": "浙江省湖州市"
+    },
+    {
+      "key": "qiandaohu",
+      "name": "千岛湖",
+      "destination_id": "dest_qiandaohu",
+      "pdf": "千岛湖产品介绍.pdf",
+      "image": "assets/components/pages/qiandaohu/page-01-01.jpg",
+      "description": "湖区游船、漂流、营地与水上体验。",
+      "region": "浙江省杭州市"
+    },
+    {
+      "key": "tonglu",
+      "name": "桐庐",
+      "destination_id": "dest_tonglu",
+      "pdf": "桐庐产品介绍.pdf",
+      "image": "assets/components/pages/tonglu/page-01-01.jpg",
+      "description": "山野乐园、漂流、古道与度假住宿。",
+      "region": "浙江省杭州市"
+    },
+    {
+      "key": "moganshan",
+      "name": "莫干山",
+      "destination_id": "dest_moganshan",
+      "pdf": "莫干山产品介绍.pdf",
+      "image": "assets/components/pages/moganshan/page-01-01.jpg",
+      "description": "风景区、户外乐园、古镇与溪谷。",
+      "region": "浙江省湖州市"
+    },
+    {
+      "key": "liyang",
+      "name": "溧阳",
+      "destination_id": "dest_liyang",
+      "pdf": "溧阳产品介绍.pdf",
+      "image": "assets/components/pages/liyang/page-01-01.jpg",
+      "description": "风景区",
+      "region": "目的地产品"
+    }
+  ]
+}

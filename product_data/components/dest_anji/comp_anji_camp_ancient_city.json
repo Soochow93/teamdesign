@@ -2,7 +2,7 @@
   "id": "comp_anji_camp_ancient_city",
   "name": "安吉古城营地",
   "destination_id": "dest_anji",
-  "category": "camp",
+  "category": "bbq_camp",
   "description": "位于县城北部，春季有花，环境较好。",
   "source_scope": "product_library",
   "source_pdf": "productlibrary/安吉产品介绍.pdf",

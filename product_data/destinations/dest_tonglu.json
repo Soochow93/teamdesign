@@ -81,7 +81,12 @@
     "assets/components/pages/tonglu/page-11-05.jpg",
     "assets/components/pages/tonglu/page-12-01.jpg",
     "assets/components/pages/tonglu/page-12-03.jpg",
-    "assets/components/pages/tonglu/page-12-06.jpg"
+    "assets/components/pages/tonglu/page-12-06.jpg",
+    "assets/components/pages/tonglu/page-05-07.jpg",
+    "assets/components/pages/tonglu/page-05-09.jpg",
+    "assets/components/pages/tonglu/page-05-11.jpg"
   ],
-  "image": "assets/components/pages/tonglu/page-01-01.jpg"
+  "image": "assets/components/pages/tonglu/page-01-01.jpg",
+  "count": 34,
+  "projects": 1
 }

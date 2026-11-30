@@ -1,0 +1,36 @@
+{
+  "id": "comp_generated_liyang_item_ab83e33dfa",
+  "name": "天目湖山水园",
+  "destination_id": "dest_liyang",
+  "destination_ids": [
+    "dest_liyang"
+  ],
+  "category": "scenic_experience",
+  "category_label": "景区",
+  "description": "含湖里山、龙兴岛、中国茶岛等，可体验游船、登山、茶文化（溧阳白茶为当地名产）。湖里山码头处 有一个海洋馆，游览时间约10-15分钟，龙兴岛有登山扶梯，途径彩蝶谷，登顶揽胜观景平台。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/溧阳产品介绍.pdf",
+  "source_pages": [
+    1
+  ],
+  "status": "active",
+  "relation_label": "产品库",
+  "generation_method": "pdftotext-heading-heuristic",
+  "needs_review": true,
+  "review_confidence": "low",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": "生成草稿，发布前请人工确认名称、分类和描述。"
+  },
+  "image_candidates": [
+    "assets/components/pages/liyang/page-01-01.jpg",
+    "assets/components/pages/liyang/page-01-02.jpg",
+    "assets/components/pages/liyang/page-01-03.jpg",
+    "assets/components/pages/liyang/page-01-04.jpg",
+    "assets/components/pages/liyang/page-01-05.jpg",
+    "assets/components/pages/liyang/page-01-06.jpg"
+  ],
+  "image": "assets/components/pages/liyang/page-01-01.jpg"
+}
