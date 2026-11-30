@@ -15,7 +15,7 @@ import tempfile
 from dataclasses import dataclass
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
-from urllib.parse import parse_qs, unquote, urlsplit
+from urllib.parse import parse_qs, quote, unquote, urlsplit
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
 PRODUCT_DATA_DIR = PROJECT_ROOT / "product_data"
@@ -86,6 +86,10 @@ class MaintenanceRequestHandler(SimpleHTTPRequestHandler):
             return
         if path == "/api/components":
             self._send_json({"ok": True, "components": self._public_components()})
+            return
+        pdf_prefix = "/api/product-pdf/"
+        if path.startswith(pdf_prefix):
+            self._handle_product_pdf(unquote(path[len(pdf_prefix) :]))
             return
         super().do_GET()
 
@@ -611,6 +615,34 @@ class MaintenanceRequestHandler(SimpleHTTPRequestHandler):
             item["pdf_url"] = product.get("pdf")
             result.append(item)
         return result
+
+    def _handle_product_pdf(self, pdf_name: str) -> None:
+        if not pdf_name or Path(pdf_name).name != pdf_name:
+            self.send_error(404, "PDF 不存在")
+            return
+        if not any(product.get("pdf") == pdf_name for product in load_products()):
+            self.send_error(404, "PDF 不存在")
+            return
+        pdf_path = (PRODUCT_LIBRARY_DIR / pdf_name).resolve()
+        try:
+            pdf_path.relative_to(PRODUCT_LIBRARY_DIR.resolve())
+        except ValueError:
+            self.send_error(404, "PDF 不存在")
+            return
+        if not pdf_path.is_file():
+            self.send_error(404, "PDF 不存在")
+            return
+        content = pdf_path.read_bytes()
+        self.send_response(200)
+        self.send_header("Content-Type", "application/pdf")
+        self.send_header("Content-Length", str(len(content)))
+        self.send_header(
+            "Content-Disposition",
+            f"inline; filename*=UTF-8''{quote(pdf_name)}",
+        )
+        self.send_header("Cache-Control", "no-store")
+        self.end_headers()
+        self.wfile.write(content)
 
     def _send_json(self, payload: dict, *, status: int = 200) -> None:
         body = json.dumps(payload, ensure_ascii=False).encode("utf-8")
