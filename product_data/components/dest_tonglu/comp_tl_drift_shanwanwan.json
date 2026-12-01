@@ -24,10 +24,6 @@
   ],
   "used_in_projects": [],
   "image_candidates": [
-    "assets/components/pages/tonglu/page-06-01.jpg",
-    "assets/components/pages/tonglu/page-06-02.jpg",
-    "assets/components/pages/tonglu/page-06-03.jpg",
-    "assets/components/pages/tonglu/page-06-04.jpg",
     "assets/components/pages/tonglu/page-06-07.jpg",
     "assets/components/pages/tonglu/page-06-08.jpg",
     "assets/components/pages/tonglu/page-06-09.jpg",
@@ -35,5 +31,5 @@
     "assets/components/pages/tonglu/page-06-11.jpg",
     "assets/components/pages/tonglu/page-06-12.jpg"
   ],
-  "image": "assets/components/pages/tonglu/page-06-01.jpg"
+  "image": "assets/components/pages/tonglu/page-06-07.jpg"
 }

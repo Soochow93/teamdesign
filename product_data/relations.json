@@ -21,20 +21,9 @@
       "name": "莫干山"
     },
     {
-      "id": "dest_liyang",
-      "type": "destination",
-      "name": "溧阳"
-    },
-    {
       "id": "shared",
       "type": "destination",
       "name": "跨目的地通用组件"
-    },
-    {
-      "id": "comp_anji_activity_bonfire",
-      "type": "component",
-      "name": "篝火音乐晚会",
-      "category": "team_building_activity"
     },
     {
       "id": "comp_anji_activity_daxiong_offroad",
@@ -311,108 +300,6 @@
       "type": "component",
       "name": "云上草原门票及索道",
       "category": "ticket"
-    },
-    {
-      "id": "comp_generated_liyang_2_4f43bf6cc6",
-      "type": "component",
-      "name": "溧阳松岭竹海漂流（建议游玩2小时）",
-      "category": "activity"
-    },
-    {
-      "id": "comp_generated_liyang_3_cfd9dd627e",
-      "type": "component",
-      "name": "溧阳腾讯智慧云酒店（3钻）",
-      "category": "lodging"
-    },
-    {
-      "id": "comp_generated_liyang_4_062dda61dd",
-      "type": "component",
-      "name": "溧阳华府智选假日酒店（4钻）",
-      "category": "lodging"
-    },
-    {
-      "id": "comp_generated_liyang_4_6a2ae9111a",
-      "type": "component",
-      "name": "溧阳澜悦国际酒店（4钻）",
-      "category": "lodging"
-    },
-    {
-      "id": "comp_generated_liyang_4_6b4d8f3609",
-      "type": "component",
-      "name": "溧阳涵谷民宿餐厅（最多摆4桌）",
-      "category": "meal"
-    },
-    {
-      "id": "comp_generated_liyang_4_b2d4bb9083",
-      "type": "component",
-      "name": "溧阳菡谷民宿（4星民宿）",
-      "category": "lodging"
-    },
-    {
-      "id": "comp_generated_liyang_4_dfa7625daf",
-      "type": "component",
-      "name": "溧阳遇竹隐居酒店（4钻）",
-      "category": "lodging"
-    },
-    {
-      "id": "comp_generated_liyang_5_e3ae7cca8a",
-      "type": "component",
-      "name": "溧阳涵田度假村（5钻）",
-      "category": "lodging"
-    },
-    {
-      "id": "comp_generated_liyang_item_1e3d71f1de",
-      "type": "component",
-      "name": "七星方程·洲际桂林营地",
-      "category": "meal"
-    },
-    {
-      "id": "comp_generated_liyang_item_49794a56ee",
-      "type": "component",
-      "name": "御水温泉",
-      "category": "wellness"
-    },
-    {
-      "id": "comp_generated_liyang_item_5db537243b",
-      "type": "component",
-      "name": "涵田半山温泉",
-      "category": "wellness"
-    },
-    {
-      "id": "comp_generated_liyang_item_6e9a19e137",
-      "type": "component",
-      "name": "南山竹海",
-      "category": "scenic_experience"
-    },
-    {
-      "id": "comp_generated_liyang_item_92619374a7",
-      "type": "component",
-      "name": "南山竹海·快乐家园餐厅",
-      "category": "meal"
-    },
-    {
-      "id": "comp_generated_liyang_item_a5b623d89b",
-      "type": "component",
-      "name": "天目湖户外露营基地",
-      "category": "camp"
-    },
-    {
-      "id": "comp_generated_liyang_item_ab83e33dfa",
-      "type": "component",
-      "name": "天目湖山水园",
-      "category": "scenic_experience"
-    },
-    {
-      "id": "comp_generated_liyang_item_b0ddb174d8",
-      "type": "component",
-      "name": "方所文化村",
-      "category": "scenic_experience"
-    },
-    {
-      "id": "comp_generated_liyang_item_f6c00beb23",
-      "type": "component",
-      "name": "溧阳博物馆",
-      "category": "scenic_experience"
     },
     {
       "id": "comp_generated_moganshan_3_2dba9d3e88",
@@ -1154,12 +1041,6 @@
     },
     {
       "from": "dest_anji",
-      "to": "comp_anji_activity_bonfire",
-      "type": "contains_component",
-      "category": "team_building_activity"
-    },
-    {
-      "from": "dest_anji",
       "to": "comp_anji_lodging_pulun",
       "type": "contains_component",
       "category": "lodging"
@@ -1811,108 +1692,6 @@
       "to": "comp_generated_moganshan_item_7e625b8e4e",
       "type": "contains_component",
       "category": "meal"
-    },
-    {
-      "from": "dest_liyang",
-      "to": "comp_generated_liyang_item_6e9a19e137",
-      "type": "contains_component",
-      "category": "scenic_experience"
-    },
-    {
-      "from": "dest_liyang",
-      "to": "comp_generated_liyang_item_ab83e33dfa",
-      "type": "contains_component",
-      "category": "scenic_experience"
-    },
-    {
-      "from": "dest_liyang",
-      "to": "comp_generated_liyang_item_5db537243b",
-      "type": "contains_component",
-      "category": "wellness"
-    },
-    {
-      "from": "dest_liyang",
-      "to": "comp_generated_liyang_item_49794a56ee",
-      "type": "contains_component",
-      "category": "wellness"
-    },
-    {
-      "from": "dest_liyang",
-      "to": "comp_generated_liyang_item_a5b623d89b",
-      "type": "contains_component",
-      "category": "camp"
-    },
-    {
-      "from": "dest_liyang",
-      "to": "comp_generated_liyang_item_f6c00beb23",
-      "type": "contains_component",
-      "category": "scenic_experience"
-    },
-    {
-      "from": "dest_liyang",
-      "to": "comp_generated_liyang_item_b0ddb174d8",
-      "type": "contains_component",
-      "category": "scenic_experience"
-    },
-    {
-      "from": "dest_liyang",
-      "to": "comp_generated_liyang_2_4f43bf6cc6",
-      "type": "contains_component",
-      "category": "activity"
-    },
-    {
-      "from": "dest_liyang",
-      "to": "comp_generated_liyang_item_92619374a7",
-      "type": "contains_component",
-      "category": "meal"
-    },
-    {
-      "from": "dest_liyang",
-      "to": "comp_generated_liyang_4_6b4d8f3609",
-      "type": "contains_component",
-      "category": "meal"
-    },
-    {
-      "from": "dest_liyang",
-      "to": "comp_generated_liyang_item_1e3d71f1de",
-      "type": "contains_component",
-      "category": "meal"
-    },
-    {
-      "from": "dest_liyang",
-      "to": "comp_generated_liyang_5_e3ae7cca8a",
-      "type": "contains_component",
-      "category": "lodging"
-    },
-    {
-      "from": "dest_liyang",
-      "to": "comp_generated_liyang_4_b2d4bb9083",
-      "type": "contains_component",
-      "category": "lodging"
-    },
-    {
-      "from": "dest_liyang",
-      "to": "comp_generated_liyang_4_dfa7625daf",
-      "type": "contains_component",
-      "category": "lodging"
-    },
-    {
-      "from": "dest_liyang",
-      "to": "comp_generated_liyang_4_062dda61dd",
-      "type": "contains_component",
-      "category": "lodging"
-    },
-    {
-      "from": "dest_liyang",
-      "to": "comp_generated_liyang_3_cfd9dd627e",
-      "type": "contains_component",
-      "category": "lodging"
-    },
-    {
-      "from": "dest_liyang",
-      "to": "comp_generated_liyang_4_6a2ae9111a",
-      "type": "contains_component",
-      "category": "lodging"
     },
     {
       "from": "shared",

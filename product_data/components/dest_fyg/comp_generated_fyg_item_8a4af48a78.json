@@ -1,0 +1,31 @@
+{
+  "id": "comp_generated_fyg_item_8a4af48a78",
+  "name": "海的尽头",
+  "destination_id": "dest_fyg",
+  "destination_ids": [
+    "dest_fyg"
+  ],
+  "category": "scenic_experience",
+  "category_label": "景区",
+  "description": "园区内的开阔草坪景观，可用于休闲游览和活动布置。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/浮云谷景区简介4.13.pdf",
+  "source_pages": [
+    11
+  ],
+  "status": "active",
+  "relation_label": "产品库",
+  "generation_method": "reviewed-image-pdf",
+  "needs_review": false,
+  "review_confidence": "high",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": "生成草稿，发布前请人工确认名称、分类和描述。"
+  },
+  "image_candidates": [
+    "assets/components/pages/fyg/page-11-01.jpg"
+  ],
+  "image": "assets/components/pages/fyg/page-11-01.jpg"
+}

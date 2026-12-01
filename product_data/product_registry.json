@@ -38,13 +38,22 @@
       "region": "浙江省湖州市"
     },
     {
-      "key": "liyang",
+      "key": "ly",
       "name": "溧阳",
-      "destination_id": "dest_liyang",
+      "destination_id": "dest_ly",
       "pdf": "溧阳产品介绍.pdf",
-      "image": "assets/components/pages/liyang/page-01-01.jpg",
-      "description": "风景区",
-      "region": "目的地产品"
+      "image": "assets/hero-camping.jpg",
+      "description": "溧阳",
+      "region": "溧阳"
+    },
+    {
+      "key": "fyg",
+      "name": "浮云谷",
+      "destination_id": "dest_fyg",
+      "pdf": "浮云谷景区简介4.13.pdf",
+      "image": "assets/hero-camping.jpg",
+      "description": "覆盖",
+      "region": "湖州"
     }
   ]
 }

@@ -1,0 +1,36 @@
+{
+  "id": "comp_generated_ly_4_70b01c2c66",
+  "name": "溧阳涵谷民宿餐厅（最多摆4桌）",
+  "destination_id": "dest_ly",
+  "destination_ids": [
+    "dest_ly"
+  ],
+  "category": "meal",
+  "category_label": "餐饮",
+  "description": "位于天目湖度假区内，距离天目湖度假村酒店10min，民宿自己烧的饭菜，好吃。 住宿在度假村酒店的客户，可以称作接驳车到4号站台，步行到民宿用餐。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/溧阳产品介绍.pdf",
+  "source_pages": [
+    6
+  ],
+  "status": "active",
+  "relation_label": "产品库",
+  "generation_method": "pdftotext-heading-heuristic",
+  "needs_review": false,
+  "review_confidence": "high",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": "生成草稿，发布前请人工确认名称、分类和描述。"
+  },
+  "image_candidates": [
+    "assets/components/pages/ly/page-06-01.jpg",
+    "assets/components/pages/ly/page-06-02.jpg",
+    "assets/components/pages/ly/page-06-03.jpg",
+    "assets/components/pages/ly/page-06-04.jpg",
+    "assets/components/pages/ly/page-06-05.jpg",
+    "assets/components/pages/ly/page-06-06.jpg"
+  ],
+  "image": "assets/components/pages/ly/page-06-01.jpg"
+}

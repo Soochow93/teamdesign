@@ -1,0 +1,36 @@
+{
+  "id": "comp_generated_ly_item_1492b347b5",
+  "name": "南山竹海·快乐家园餐厅",
+  "destination_id": "dest_ly",
+  "destination_ids": [
+    "dest_ly"
+  ],
+  "category": "meal",
+  "category_label": "餐饮",
+  "description": "位于南山竹海景区门口，环境好，就餐方便",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/溧阳产品介绍.pdf",
+  "source_pages": [
+    6
+  ],
+  "status": "active",
+  "relation_label": "产品库",
+  "generation_method": "pdftotext-heading-heuristic",
+  "needs_review": false,
+  "review_confidence": "high",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": "生成草稿，发布前请人工确认名称、分类和描述。"
+  },
+  "image_candidates": [
+    "assets/components/pages/ly/page-06-01.jpg",
+    "assets/components/pages/ly/page-06-02.jpg",
+    "assets/components/pages/ly/page-06-03.jpg",
+    "assets/components/pages/ly/page-06-04.jpg",
+    "assets/components/pages/ly/page-06-05.jpg",
+    "assets/components/pages/ly/page-06-06.jpg"
+  ],
+  "image": "assets/components/pages/ly/page-06-01.jpg"
+}

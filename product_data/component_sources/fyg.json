@@ -1,0 +1,89 @@
+{
+  "sha256": "0547dffc56254159380497fa8b50ab6ef670bc6ebe817c96216c8dba9725ebc5",
+  "components": [
+    {
+      "page": 2,
+      "name": "浮云谷休闲乐园",
+      "category": "scenic_experience",
+      "description": "位于安吉天子湖镇安澜湖旅游度假区，结合亲水游乐、户外休闲与景观体验。"
+    },
+    {
+      "page": 6,
+      "name": "世纪漂流",
+      "category": "activity",
+      "description": "浮云谷的山地漂流线路。产品介绍标注全程约 2300 米，沿途设有不同主题的漂流场景。"
+    },
+    {
+      "page": 7,
+      "name": "坞里海湾",
+      "category": "scenic_experience",
+      "description": "亲水游乐区，设有造浪池、儿童漂流区、飞瀑漂流和螺旋滑梯。"
+    },
+    {
+      "page": 9,
+      "name": "拾光河谷",
+      "category": "scenic_experience",
+      "description": "汇集多种游乐设施和互动体验，可按开放情况选择游玩项目。"
+    },
+    {
+      "page": 10,
+      "name": "主题餐厅",
+      "category": "meal",
+      "description": "园区内的景观餐厅，从用餐区可以欣赏园区景色。"
+    },
+    {
+      "page": 11,
+      "name": "海的尽头",
+      "category": "scenic_experience",
+      "description": "园区内的开阔草坪景观，可用于休闲游览和活动布置。"
+    },
+    {
+      "page": 13,
+      "name": "安澜印象",
+      "category": "scenic_experience",
+      "description": "园区内的商业与休闲空间，产品介绍展示了餐饮及休闲业态。"
+    },
+    {
+      "page": 14,
+      "name": "营地公园",
+      "category": "bbq_camp",
+      "description": "以露营为主题的户外营地，设有露营地、林间休闲草坪和轻食服务空间。"
+    },
+    {
+      "page": 15,
+      "name": "水上运动俱乐部",
+      "category": "activity",
+      "description": "园区水上体验场地，产品介绍展示了水上板类等运动体验。"
+    },
+    {
+      "page": 17,
+      "name": "爱的礼堂",
+      "category": "scenic_experience",
+      "description": "临水礼堂，产品介绍将其定位为仪式与纪念活动空间。"
+    },
+    {
+      "page": 18,
+      "name": "星空艺术馆",
+      "category": "scenic_experience",
+      "description": "位于山间的艺术空间，可作为景观游览和艺术体验点。"
+    },
+    {
+      "page": 19,
+      "name": "安鲵之家",
+      "category": "meal",
+      "description": "产品介绍将这处白色山房定位为溶洞主题餐厅。"
+    },
+    {
+      "page": 20,
+      "name": "隐湖上",
+      "category": "scenic_experience",
+      "description": "依湖而建的休闲空间，可欣赏湖景与周边建筑景观。"
+    },
+    {
+      "page": 21,
+      "name": "雲尚山房",
+      "category": "scenic_experience",
+      "description": "湖畔山房建筑，产品介绍以建筑、山水与四季景观为特色。"
+    }
+  ]
+}

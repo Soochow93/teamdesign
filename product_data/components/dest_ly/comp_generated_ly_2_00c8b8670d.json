@@ -1,0 +1,36 @@
+{
+  "id": "comp_generated_ly_2_00c8b8670d",
+  "name": "溧阳松岭竹海漂流（建议游玩2小时）",
+  "destination_id": "dest_ly",
+  "destination_ids": [
+    "dest_ly"
+  ],
+  "category": "activity",
+  "category_label": "活动",
+  "description": "全长约4km，急流区15个，落差约20米，弯道20个，体验夏日玩水的快乐。 （休闲不刺激）",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/溧阳产品介绍.pdf",
+  "source_pages": [
+    5
+  ],
+  "status": "active",
+  "relation_label": "产品库",
+  "generation_method": "pdftotext-heading-heuristic",
+  "needs_review": true,
+  "review_confidence": "medium",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": "生成草稿，发布前请人工确认名称、分类和描述。"
+  },
+  "image_candidates": [
+    "assets/components/pages/ly/page-05-01.jpg",
+    "assets/components/pages/ly/page-05-02.jpg",
+    "assets/components/pages/ly/page-05-03.jpg",
+    "assets/components/pages/ly/page-05-04.jpg",
+    "assets/components/pages/ly/page-05-05.jpg",
+    "assets/components/pages/ly/page-05-06.jpg"
+  ],
+  "image": "assets/components/pages/ly/page-05-01.jpg"
+}

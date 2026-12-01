@@ -7,7 +7,7 @@
   "source_scope": "product_library",
   "source_pdf": "productlibrary/安吉产品介绍.pdf",
   "source_pages": [
-    19
+    20
   ],
   "status": "active",
   "combination": {
@@ -21,12 +21,12 @@
   "opening_year": 2022,
   "used_in_projects": [],
   "image_candidates": [
-    "assets/components/pages/anji/page-19-01.jpg",
-    "assets/components/pages/anji/page-19-02.jpg",
-    "assets/components/pages/anji/page-19-03.jpg",
-    "assets/components/pages/anji/page-19-04.jpg",
-    "assets/components/pages/anji/page-19-05.jpg",
-    "assets/components/pages/anji/page-19-06.jpg"
+    "assets/components/pages/anji/page-20-01.jpg",
+    "assets/components/pages/anji/page-20-02.jpg",
+    "assets/components/pages/anji/page-20-03.jpg",
+    "assets/components/pages/anji/page-20-04.jpg",
+    "assets/components/pages/anji/page-20-05.jpg",
+    "assets/components/pages/anji/page-20-06.jpg"
   ],
-  "image": "assets/components/pages/anji/page-19-01.jpg"
+  "image": "assets/components/pages/anji/page-20-01.jpg"
 }

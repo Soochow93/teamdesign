@@ -15,6 +15,7 @@ import tempfile
 from dataclasses import dataclass
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
+from threading import Lock
 from urllib.parse import parse_qs, quote, unquote, urlsplit
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
@@ -28,6 +29,8 @@ GENERATOR = PRODUCT_DATA_DIR / "generate_components.py"
 MAX_JSON_BYTES = 32 * 1024
 MAX_UPLOAD_BYTES = 100 * 1024 * 1024
 MAX_COVER_BYTES = 20 * 1024 * 1024
+MAX_COMPONENT_IMAGES = 6
+COMPONENT_EDIT_LOCK = Lock()
 SUPPORTED_COVER_SUFFIXES = {".jpg", ".jpeg", ".png", ".webp"}
 SUPPORTED_DOCUMENT_SUFFIXES = {".pdf", ".doc", ".docx"}
 COMPONENT_CATEGORY_LABELS = {
@@ -70,11 +73,17 @@ from product_registry import (  # noqa: E402
 class UploadedFile:
     filename: str
     content: bytes
+    field_name: str
 
 
 class MaintenanceRequestHandler(SimpleHTTPRequestHandler):
     def __init__(self, *args, **kwargs):
         super().__init__(*args, directory=str(DEMO_DIR), **kwargs)
+
+    def end_headers(self) -> None:
+        if self.command in {"GET", "HEAD"} and urlsplit(self.path).path in {"/", "/index.html"}:
+            self.send_header("Cache-Control", "no-store")
+        super().end_headers()
 
     def do_GET(self) -> None:
         path = urlsplit(self.path).path
@@ -103,6 +112,9 @@ class MaintenanceRequestHandler(SimpleHTTPRequestHandler):
             return
         if path == "/api/projects":
             self._handle_create_project()
+            return
+        if path == "/api/project-export":
+            self._handle_project_export()
             return
         if path == "/api/components":
             self._handle_create_component()
@@ -207,7 +219,7 @@ class MaintenanceRequestHandler(SimpleHTTPRequestHandler):
 
     def _handle_create_component(self) -> None:
         try:
-            fields, upload = self._read_request()
+            fields, uploads = self._read_request_parts()
             name = fields.get("name", "").strip()
             if not name:
                 raise ValueError("项目名称不能为空。")
@@ -247,9 +259,8 @@ class MaintenanceRequestHandler(SimpleHTTPRequestHandler):
                 },
                 "used_in_projects": [],
             }
-            if upload:
-                component["image"] = self._persist_component_cover(component_id, None, upload)
-            create_component_metadata(component)
+            with COMPONENT_EDIT_LOCK:
+                self._save_component(component, uploads, creating=True)
             self._send_json({"ok": True, "component": self._public_component(component)}, status=201)
         except (ValueError, RuntimeError) as error:
             self._send_json({"ok": False, "error": str(error)}, status=400)
@@ -258,7 +269,9 @@ class MaintenanceRequestHandler(SimpleHTTPRequestHandler):
 
     def _handle_delete_component(self, component_id: str) -> None:
         try:
-            component = remove_component_metadata(component_id)
+            with COMPONENT_EDIT_LOCK:
+                component = remove_component_metadata(component_id)
+                self._remove_component_uploads(component)
             self._send_json({"ok": True, "component": self._public_component(component)})
         except (ValueError, RuntimeError) as error:
             self._send_json({"ok": False, "error": str(error)}, status=400)
@@ -267,30 +280,64 @@ class MaintenanceRequestHandler(SimpleHTTPRequestHandler):
 
     def _handle_update_component(self, component_id: str) -> None:
         try:
-            fields, upload = self._read_request()
-            _text, data, _match = load_embedded_page_data()
-            current = next((item for item in data.get("components", []) if item.get("id") == component_id), None)
-            if current is None:
-                raise ValueError("项目不存在。")
+            fields, uploads = self._read_request_parts()
             name = fields.get("name", "").strip()
             if not name:
                 raise ValueError("项目名称不能为空。")
             if len(name) > 120:
                 raise ValueError("项目名称不能超过 120 个字符。")
-            description = fields.get("description", current.get("description", "")).strip()
-            if len(description) > 1000:
-                raise ValueError("项目描述不能超过 1000 个字符。")
-            updated = dict(current)
-            updated["name"] = name
-            updated["description"] = description
-            if upload:
-                updated["image"] = self._persist_component_cover(component_id, current.get("image"), upload)
-            sync_component_metadata(updated)
+            with COMPONENT_EDIT_LOCK:
+                _text, data, _match = load_embedded_page_data()
+                current = next((item for item in data.get("components", []) if item.get("id") == component_id), None)
+                if current is None:
+                    raise ValueError("项目不存在。")
+                description = fields.get("description", current.get("description", "")).strip()
+                if len(description) > 1000:
+                    raise ValueError("项目描述不能超过 1000 个字符。")
+                updated = {**current, "name": name, "description": description}
+                self._save_component(updated, uploads)
+                if uploads:
+                    self._remove_component_uploads(current, retain=updated.get("image_candidates", ()))
             self._send_json({"ok": True, "component": self._public_component(updated)})
         except (ValueError, RuntimeError) as error:
             self._send_json({"ok": False, "error": str(error)}, status=400)
         except OSError as error:
             self._send_json({"ok": False, "error": f"保存项目失败：{error}"}, status=500)
+
+    def _handle_project_export(self) -> None:
+        try:
+            from project_export import ExportError, export_project
+        except ImportError:
+            self._send_json({"ok": False, "error": "导出组件缺少依赖，请安装 requirements-export.txt 中的包。"}, status=503)
+            return
+
+        try:
+            fields, _ = self._read_request()
+            project_id = fields.get("project_id", "")
+            _, page_data, _ = load_embedded_page_data()
+            project = next((item for item in page_data.get("projects", []) if item.get("id") == project_id), None)
+            if project is None and project_id.startswith("proj_generated_"):
+                snapshot = json.loads(fields.get("project_snapshot") or "null")
+                if isinstance(snapshot, dict) and snapshot.get("id") == project_id:
+                    project = snapshot
+            if project is None:
+                self._send_json({"ok": False, "error": "找不到要导出的成品。"}, status=404)
+                return
+            filename, content_type, content = export_project(project, page_data, DEMO_DIR, fields.get("format", ""))
+        except (ValueError, ExportError) as error:
+            self._send_json({"ok": False, "error": str(error)}, status=400)
+            return
+        except OSError:
+            self._send_json({"ok": False, "error": "暂时无法生成导出文件，请重试。"}, status=500)
+            return
+
+        self.send_response(200)
+        self.send_header("Content-Type", content_type)
+        self.send_header("Content-Length", str(len(content)))
+        self.send_header("Content-Disposition", f"attachment; filename*=UTF-8''{quote(filename, safe='')}")
+        self.send_header("Cache-Control", "no-store")
+        self.end_headers()
+        self.wfile.write(content)
 
     def _handle_create_project(self) -> None:
         try:
@@ -441,13 +488,7 @@ class MaintenanceRequestHandler(SimpleHTTPRequestHandler):
             raise ValueError("项目封面必须是 JPG、PNG 或 WebP 图片。")
         if len(upload.content) > MAX_COVER_BYTES:
             raise ValueError("项目封面不能超过 20 MB。")
-        signatures = {
-            ".jpg": upload.content.startswith(b"\xff\xd8\xff"),
-            ".jpeg": upload.content.startswith(b"\xff\xd8\xff"),
-            ".png": upload.content.startswith(b"\x89PNG\r\n\x1a\n"),
-            ".webp": upload.content.startswith(b"RIFF") and upload.content[8:12] == b"WEBP",
-        }
-        if not signatures[suffix]:
+        if not self._has_image_signature(suffix, upload.content):
             raise ValueError("上传的项目封面图片格式无效。")
 
         relative_path = f"assets/project-covers/{project_id}{suffix}"
@@ -457,11 +498,23 @@ class MaintenanceRequestHandler(SimpleHTTPRequestHandler):
             (DEMO_DIR / current_image).unlink(missing_ok=True)
         return relative_path
 
+    @staticmethod
+    def _has_image_signature(suffix: str, content: bytes) -> bool:
+        if suffix in {".jpg", ".jpeg"}:
+            return content.startswith(b"\xff\xd8\xff")
+        if suffix == ".png":
+            return content.startswith(b"\x89PNG\r\n\x1a\n")
+        return suffix == ".webp" and content.startswith(b"RIFF") and content[8:12] == b"WEBP"
+
     def _read_request(self) -> tuple[dict[str, str], UploadedFile | None]:
+        fields, uploads = self._read_request_parts()
+        return fields, uploads[-1] if uploads else None
+
+    def _read_request_parts(self) -> tuple[dict[str, str], list[UploadedFile]]:
         content_type = self.headers.get("Content-Type", "")
         content_length = int(self.headers.get("Content-Length", "0"))
         limit = MAX_UPLOAD_BYTES if content_type.startswith("multipart/form-data") else MAX_JSON_BYTES
-        if content_length > limit:
+        if not 0 <= content_length <= limit:
             raise ValueError("请求内容过大。")
 
         body = self.rfile.read(content_length)
@@ -470,7 +523,7 @@ class MaintenanceRequestHandler(SimpleHTTPRequestHandler):
                 b"Content-Type: " + content_type.encode("utf-8") + b"\r\nMIME-Version: 1.0\r\n\r\n" + body
             )
             fields: dict[str, str] = {}
-            upload = None
+            uploads = []
             for part in message.iter_parts():
                 name = part.get_param("name", header="content-disposition")
                 if not name:
@@ -478,16 +531,18 @@ class MaintenanceRequestHandler(SimpleHTTPRequestHandler):
                 filename = part.get_filename()
                 content = part.get_payload(decode=True) or b""
                 if filename:
-                    upload = UploadedFile(Path(filename).name, content)
+                    uploads.append(UploadedFile(Path(filename).name, content, name))
                 else:
                     fields[name] = content.decode(part.get_content_charset() or "utf-8")
-            return fields, upload
+            return fields, uploads
 
         if content_type.startswith("application/json"):
             payload = json.loads(body.decode("utf-8")) if body else {}
-            return {key: str(value) for key, value in payload.items()}, None
+            if not isinstance(payload, dict):
+                raise ValueError("请求内容必须是对象。")
+            return {key: str(value) for key, value in payload.items()}, []
         values = parse_qs(body.decode("utf-8"), keep_blank_values=True)
-        return {key: value[-1] for key, value in values.items()}, None
+        return {key: value[-1] for key, value in values.items()}, []
 
     def _persist_uploaded_pdf(self, product: dict, upload: UploadedFile | None) -> None:
         if upload is None:
@@ -543,8 +598,11 @@ class MaintenanceRequestHandler(SimpleHTTPRequestHandler):
     def _write_bytes(path: Path, content: bytes) -> None:
         path.parent.mkdir(parents=True, exist_ok=True)
         temporary = path.with_name(f".{path.name}.upload")
-        temporary.write_bytes(content)
-        temporary.replace(path)
+        try:
+            temporary.write_bytes(content)
+            temporary.replace(path)
+        finally:
+            temporary.unlink(missing_ok=True)
 
     def _remove_product_files(self, product: dict, remaining_products: list[dict]) -> None:
         preview_dir = PDF_PREVIEW_DIR / product["key"]
@@ -566,19 +624,63 @@ class MaintenanceRequestHandler(SimpleHTTPRequestHandler):
             if destination_id in destination_ids:
                 component_file.unlink()
 
-    def _persist_component_cover(self, component_id: str, current_image: str | None, upload: UploadedFile) -> str:
-        suffix = Path(upload.filename).suffix.lower()
-        if suffix not in SUPPORTED_COVER_SUFFIXES:
-            raise ValueError("项目封面必须是 JPG、JPEG、PNG 或 WebP 文件。")
+    def _save_component(self, component: dict, uploads: list[UploadedFile], *, creating: bool = False) -> None:
+        previous_gallery = component.get("image_candidates") or []
+        if uploads:
+            self._set_component_images(component, uploads)
+            new_images = dict(component)
+            if len(uploads) == 1 and uploads[0].field_name == "cover" and previous_gallery:
+                component["image_candidates"] = previous_gallery
+        try:
+            save = create_component_metadata if creating else sync_component_metadata
+            save(component)
+        except (OSError, RuntimeError, ValueError):
+            if uploads:
+                self._remove_component_uploads(new_images)
+            raise
+
+    def _set_component_images(self, component: dict, uploads: list[UploadedFile]) -> None:
+        if len(uploads) > MAX_COMPONENT_IMAGES:
+            raise ValueError(f"项目组件最多上传 {MAX_COMPONENT_IMAGES} 张图片。")
+
+        suffixes = []
+        for upload in uploads:
+            suffix = Path(upload.filename).suffix.lower()
+            if suffix not in SUPPORTED_COVER_SUFFIXES:
+                raise ValueError("项目图片必须是 JPG、JPEG、PNG 或 WebP 文件。")
+            if not self._has_image_signature(suffix, upload.content):
+                raise ValueError(f"图片格式无效：{upload.filename}")
+            suffixes.append(suffix)
+
         cover_dir = DEMO_DIR / "assets" / "components" / "covers"
-        cover_dir.mkdir(parents=True, exist_ok=True)
-        cover_path = cover_dir / f"{component_id}{suffix}"
-        self._write_bytes(cover_path, upload.content)
-        if current_image and current_image.startswith("assets/components/covers/"):
-            old_path = DEMO_DIR / current_image
-            if old_path != cover_path and old_path.exists():
-                old_path.unlink()
-        return cover_path.relative_to(DEMO_DIR).as_posix()
+        version = secrets.token_hex(8)
+        paths = [cover_dir / f"{component['id']}-{version}-{number}{suffix}"
+                 for number, suffix in enumerate(suffixes, 1)]
+        try:
+            for path, upload in zip(paths, uploads, strict=True):
+                self._write_bytes(path, upload.content)
+        except OSError:
+            self._remove_component_uploads({"id": component["id"], "image_candidates": [
+                path.relative_to(DEMO_DIR).as_posix() for path in paths
+            ]})
+            raise
+
+        image_paths = [path.relative_to(DEMO_DIR).as_posix() for path in paths]
+        component.update(image=image_paths[0], image_candidates=image_paths)
+
+    def _remove_component_uploads(self, component: dict, *, retain=()) -> None:
+        relative_dir = Path("assets/components/covers")
+        paths = {component.get("image"), *(component.get("image_candidates") or [])}
+        for name in paths.difference(retain):
+            if not isinstance(name, str):
+                continue
+            path = Path(name)
+            if path.parent != relative_dir or not path.name.startswith(f"{component['id']}-"):
+                continue
+            try:
+                (DEMO_DIR / path).unlink(missing_ok=True)
+            except OSError as error:
+                self.log_error("无法移除旧组件图片 %s：%s", name, error)
 
     @staticmethod
     def _public_component(component: dict) -> dict:

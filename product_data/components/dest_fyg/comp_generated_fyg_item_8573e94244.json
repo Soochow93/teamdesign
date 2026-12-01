@@ -1,0 +1,31 @@
+{
+  "id": "comp_generated_fyg_item_8573e94244",
+  "name": "安鲵之家",
+  "destination_id": "dest_fyg",
+  "destination_ids": [
+    "dest_fyg"
+  ],
+  "category": "meal",
+  "category_label": "餐饮",
+  "description": "产品介绍将这处白色山房定位为溶洞主题餐厅。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/浮云谷景区简介4.13.pdf",
+  "source_pages": [
+    19
+  ],
+  "status": "active",
+  "relation_label": "产品库",
+  "generation_method": "reviewed-image-pdf",
+  "needs_review": false,
+  "review_confidence": "high",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": "生成草稿，发布前请人工确认名称、分类和描述。"
+  },
+  "image_candidates": [
+    "assets/components/pages/fyg/page-19-01.jpg"
+  ],
+  "image": "assets/components/pages/fyg/page-19-01.jpg"
+}

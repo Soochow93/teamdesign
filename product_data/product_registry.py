@@ -330,6 +330,21 @@ def _component_file(component_id: str) -> Path | None:
     return None
 
 
+def _write_component_and_page(path: Path, component: dict, text: str, data: dict, match: re.Match[str]) -> None:
+    previous = path.read_bytes() if path.exists() else None
+    _write_json(path, component)
+    try:
+        write_embedded_page_data(text, data, match)
+    except OSError:
+        if previous is None:
+            path.unlink(missing_ok=True)
+        else:
+            temporary = path.with_suffix(".restore.tmp")
+            temporary.write_bytes(previous)
+            temporary.replace(path)
+        raise
+
+
 def create_component_metadata(component: dict) -> None:
     component_id = str(component.get("id", "")).strip()
     if not component_id:
@@ -341,8 +356,8 @@ def create_component_metadata(component: dict) -> None:
         raise ValueError("项目组件 ID 已存在。")
     components.append(dict(component))
     refresh_destination_counts(data)
-    write_embedded_page_data(text, data, match)
-    _write_json(COMPONENTS_DIR / "project_only" / f"{component_id}.json", component)
+    path = COMPONENTS_DIR / "project_only" / f"{component_id}.json"
+    _write_component_and_page(path, component, text, data, match)
 
 
 def sync_component_metadata(component: dict) -> None:
@@ -358,9 +373,8 @@ def sync_component_metadata(component: dict) -> None:
 
     existing.clear()
     existing.update(component)
-    write_embedded_page_data(text, data, match)
-    path = _component_file(component_id)
-    _write_json(path or (COMPONENTS_DIR / "project_only" / f"{component_id}.json"), component)
+    path = _component_file(component_id) or (COMPONENTS_DIR / "project_only" / f"{component_id}.json")
+    _write_component_and_page(path, component, text, data, match)
 
 
 def remove_component_metadata(component_id: str) -> dict:
@@ -399,11 +413,6 @@ def remove_component_metadata(component_id: str) -> dict:
     path = _component_file(component_id)
     if path and path.exists():
         path.unlink()
-    image = current.get("image", "")
-    if image.startswith("assets/components/covers/"):
-        cover_path = DEMO_DIR / image
-        if cover_path.exists():
-            cover_path.unlink()
     for destination in data.get("destinations", []):
         destination_file = DESTINATIONS_DIR / f"{destination.get('id')}.json"
         if destination_file.exists():

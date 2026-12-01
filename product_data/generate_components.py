@@ -23,6 +23,7 @@ from datetime import date
 from pathlib import Path
 from typing import Iterable
 
+from pdf_ocr import OcrError, recognize_pages, render_pages
 from product_registry import (
     DEFAULT_IMAGE,
     destination_record,
@@ -36,6 +37,7 @@ DESTINATIONS_DIR = ROOT / "product_data" / "destinations"
 COMPONENTS_DIR = ROOT / "product_data" / "components"
 DRAFTS_DIR = ROOT / "product_data" / "component_drafts"
 IMAGE_OVERRIDES_PATH = ROOT / "product_data" / "component_image_overrides.json"
+COMPONENT_SOURCES_DIR = ROOT / "product_data" / "component_sources"
 DEMO_DIR = ROOT / "product_data" / "all_destinations_h5_demo"
 DEMO_HTML = DEMO_DIR / "index.html"
 COMPONENT_IMAGE_DIR = DEMO_DIR / "assets" / "components" / "pages"
@@ -80,6 +82,10 @@ WELLNESS_KEYWORDS = ("温泉", "汤泉", "SPA")
 SHARED_COMPONENT_CATEGORIES = frozenset({"transport", "guide", "insurance"})
 
 
+class GenerationError(Exception):
+    """A generation failure that can be explained directly in the maintenance UI."""
+
+
 @dataclass
 class Candidate:
     name: str
@@ -122,6 +128,22 @@ def extract_pages(source_pdf: Path) -> list[str]:
     if pages and not pages[-1].strip():
         pages.pop()
     return pages
+
+
+def load_reviewed_candidates(product_key: str, source_pdf: Path, page_count: int) -> list[Candidate]:
+    """Use hand-checked page mappings only for the exact PDF they describe."""
+    path = COMPONENT_SOURCES_DIR / f"{product_key}.json"
+    if not path.is_file():
+        return []
+    source = json.loads(path.read_text(encoding="utf-8"))
+    with source_pdf.open("rb") as pdf:
+        if hashlib.file_digest(pdf, "sha256").hexdigest() != source["sha256"]:
+            return []
+
+    candidates = [Candidate(**item, confidence="high") for item in source["components"]]
+    if any(not 1 <= item.page <= page_count for item in candidates):
+        raise GenerationError("产品组件的来源页配置超出了 PDF 页数，请核对后重试。")
+    return candidates
 
 
 def clean_line(value: str) -> str:
@@ -254,6 +276,61 @@ def extract_candidates(pages: list[str]) -> list[Candidate]:
     return deduplicate_candidates(candidates)
 
 
+def extract_ocr_candidates(scan_pages: dict[int, list[dict]]) -> list[Candidate]:
+    """Pair a prominent short heading with nearby body text in the same column."""
+    candidates = []
+    introductory_headings = {"乐园简介", "景区简介"}
+    index_headings = {"交通网络", "乐园五大分区", "五大精神建筑", "目录", "联系方式"}
+    activity_words = ACTIVITY_KEYWORDS + ("运动", "晚会", "徒步", "攀岩", "射箭")
+    for page, observations in sorted(scan_pages.items()):
+        lines = sorted(observations, key=lambda line: (round(line["y"], 2), line["x"]))
+        if any(line["text"].strip() in index_headings and line["y"] < 0.25 for line in lines):
+            continue
+        for line in lines:
+            title = clean_line(line["text"])
+            compact = re.sub(r"\s+", "", title)
+            if not (2 <= len(compact) <= 26 and re.search(r"[\u3400-\u9fff]{2}", compact)):
+                continue
+            if compact in introductory_headings or any(mark in compact for mark in "。；，、！？："):
+                continue
+            suggested = bool(re.search(r"[【\[]建议[^】\]]*[】\]]", title))
+            named_activity = looks_like_short_title(title)
+            if line["y"] > 0.87 or (line["height"] > 0.16 and not named_activity and not suggested):
+                continue
+            body = []
+            for row in lines:
+                han_count = len(re.findall(r"[\u3400-\u9fff]", row["text"]))
+                if row is line or han_count < 5:
+                    continue
+                below = line["y"] + max(line["height"] * 0.8, 0.018) <= row["y"] <= line["y"] + 0.67
+                same_column = below and abs(row["x"] - line["x"]) <= 0.095
+                centered_heading = below and 0.27 <= line["x"] <= 0.55 and han_count >= 22 and row["x"] < line["x"]
+                side_by_side = (
+                    -0.05 <= row["y"] - line["y"] <= 0.23 and row["x"] - line["x"] >= 0.13
+                    and han_count >= 15 and line["height"] >= row["height"] * 1.5
+                )
+                if same_column or centered_heading or side_by_side:
+                    body.append(row)
+            if sum(len(row["text"]) for row in body) < 21:
+                continue
+            body_height = sorted(row["height"] for row in body)[len(body) // 2]
+            if not suggested and not named_activity and line["height"] < body_height * 1.12:
+                continue
+            name, suffix = remove_heading_suffix(title)
+            description = clean_line(suffix + "".join(row["text"].strip() for row in body))[:600]
+            if any(word in name for word in CAMP_KEYWORDS):
+                category = "bbq_camp"
+            elif any(word in name for word in activity_words):
+                category = "activity"
+            elif "主题餐厅" in description and not named_activity:
+                category = "meal"
+            else:
+                category, _ = infer_category(name, None, False)
+            candidates.append(Candidate(name, description, category, page, "medium"))
+            break
+    return deduplicate_candidates(candidates)
+
+
 def deduplicate_candidates(candidates: list[Candidate]) -> list[Candidate]:
     result: list[Candidate] = []
     seen: set[str] = set()
@@ -299,6 +376,8 @@ def build_draft(
     candidates: list[Candidate],
     image_paths_by_page: dict[int, list[str]] | None = None,
     image_overrides: dict[str, list[str]] | None = None,
+    *,
+    generation_method: str = "pdftotext-heading-heuristic",
 ) -> dict:
     product = PRODUCTS[product_key]
     components = []
@@ -318,7 +397,7 @@ def build_draft(
             "source_pages": [candidate.page],
             "status": "draft",
             "relation_label": "产品库",
-            "generation_method": "pdftotext-heading-heuristic",
+            "generation_method": generation_method,
             "needs_review": candidate.confidence != "high",
             "review_confidence": candidate.confidence,
             "combination": {
@@ -344,7 +423,7 @@ def build_draft(
         },
         "source_pdf": relative_source_path(source_pdf),
         "source_page_count": len(pages),
-        "generation_method": "pdftotext-heading-heuristic",
+        "generation_method": generation_method,
         "needs_review": True,
         "review_notes": [
             "生成结果是候选组件草稿，需要人工确认组件边界、分类和描述。",
@@ -451,6 +530,20 @@ def find_pdftoppm() -> str | None:
     return candidate if Path(candidate).exists() else None
 
 
+def stage_ocr_covers(product_key: str, source_pdf: Path, candidates: list[Candidate], digest: str, pdftoppm: str) -> dict[int, list[str]]:
+    """Store covers by PDF version so earlier components keep their original images."""
+    pages = sorted({candidate.page for candidate in candidates if candidate.category not in SHARED_COMPONENT_CATEGORIES})
+    folder = COMPONENT_IMAGE_DIR / product_key / f"ocr-{digest[:16]}"
+    targets = {page: folder / f"page-{page:02d}.jpg" for page in pages}
+    missing = [page for page, path in targets.items() if not path.is_file()]
+    if missing:
+        with tempfile.TemporaryDirectory(prefix="ocr-component-covers-") as work:
+            images = render_pages(source_pdf, missing, pdftoppm, Path(work))
+            for page, image in images.items():
+                copy_file_atomic(image, targets[page])
+    return {page: [path.relative_to(DEMO_DIR).as_posix()] for page, path in targets.items()}
+
+
 def render_pdf_previews(product_key: str, source_pdf: Path) -> Path | None:
     executable = find_pdftoppm()
     if not executable:
@@ -512,7 +605,7 @@ def apply_draft(product_key: str, source_pdf: Path, draft: dict) -> list[Path]:
         if component.get("category") not in SHARED_COMPONENT_CATEGORIES
     ]
     if not components:
-        raise RuntimeError("未从产品库 PDF 提取到目的地专属组件，已停止应用，避免清空现有组件。")
+        raise GenerationError("未从产品库 PDF 提取到目的地专属组件，已保留现有组件。")
 
     product = PRODUCTS[product_key]
     destination_id = product["destination_id"]
@@ -527,6 +620,7 @@ def apply_draft(product_key: str, source_pdf: Path, draft: dict) -> list[Path]:
     if destination_data is None:
         destination_data = destination_record(product)
 
+    append_only = draft.get("generation_method") == "pdf-ocr"
     old_ids = {
         item["id"]
         for item in data["components"]
@@ -559,6 +653,18 @@ def apply_draft(product_key: str, source_pdf: Path, draft: dict) -> list[Path]:
             ) and existing_component.get("id"):
                 old_ids.add(existing_component["id"])
 
+    if append_only:
+        old_ids.clear()
+        existing_ids = {item["id"] for item in data["components"]}
+        existing_names = {
+            re.sub(r"\s+", "", item["name"]).casefold()
+            for item in data["components"] if belongs_to_destination(item, destination_id)
+        }
+        components = [
+            item for item in components
+            if item["id"] not in existing_ids and re.sub(r"\s+", "", item["name"]).casefold() not in existing_names
+        ]
+
     data["components"] = [item for item in data["components"] if item["id"] not in old_ids]
 
     active_components = []
@@ -577,12 +683,14 @@ def apply_draft(product_key: str, source_pdf: Path, draft: dict) -> list[Path]:
     if matching_destination is None:
         matching_destination = destination_record(product)
         data["destinations"].append(matching_destination)
-    component_images = []
+    component_images = list(matching_destination.get("image_candidates") or []) if append_only else []
     for component in active_components:
         for image_path in component.get("image_candidates", []):
             if image_path not in component_images:
                 component_images.append(image_path)
-    destination_image = component_images[0] if component_images else product.get("image") or DEFAULT_IMAGE
+    destination_image = (matching_destination.get("image") if append_only else None) or (
+        component_images[0] if component_images else product.get("image") or DEFAULT_IMAGE
+    )
     matching_destination.update(
         {
             "key": product_key,
@@ -615,10 +723,6 @@ def apply_draft(product_key: str, source_pdf: Path, draft: dict) -> list[Path]:
                 "count": matching_destination["count"],
             }
         )
-        existing_ids = destination_data.get("component_ids", [])
-        destination_data["component_ids"] = [
-            component_id for component_id in existing_ids if component_id not in old_ids
-        ] + [component["id"] for component in active_components]
 
     component_dir.mkdir(parents=True, exist_ok=True)
     stale_files = []
@@ -627,10 +731,7 @@ def apply_draft(product_key: str, source_pdf: Path, draft: dict) -> list[Path]:
             existing_component = json.loads(component_file.read_text(encoding="utf-8"))
         except json.JSONDecodeError:
             continue
-        if (
-            existing_component.get("source_scope") == "product_library"
-            or existing_component.get("category") in SHARED_COMPONENT_CATEGORIES
-        ):
+        if existing_component.get("id") in old_ids:
             stale_files.append(component_file)
     for component_file in stale_files:
         component_file.unlink()
@@ -685,14 +786,42 @@ def main() -> int:
     source_pdf = source_pdf.expanduser().resolve()
 
     pages = extract_pages(source_pdf)
+    scan_pages = [number for number, page in enumerate(pages, 1) if not page.strip()]
     candidates = extract_candidates(pages)
-    image_paths_by_page = (
-        extract_component_images(args.product, source_pdf, len(pages))
-        if args.apply
-        else None
-    )
+    generation_method = "pdftotext-heading-heuristic"
+    pdftoppm = None
+    digest = None
+    if scan_pages:
+        reviewed = load_reviewed_candidates(args.product, source_pdf, len(pages)) if len(scan_pages) == len(pages) else []
+        if reviewed:
+            candidates = reviewed
+            generation_method = "reviewed-image-pdf"
+        else:
+            pdftoppm = find_pdftoppm()
+            if not pdftoppm:
+                raise GenerationError("这份 PDF 包含图片页面。请安装 Poppler 并将 pdftoppm 加入 PATH 后重试。")
+            with source_pdf.open("rb") as pdf:
+                digest = hashlib.file_digest(pdf, "sha256").hexdigest()
+            recognized = recognize_pages(source_pdf, scan_pages, digest, pdftoppm)
+            scanned_candidates = extract_ocr_candidates(recognized)
+            if scanned_candidates or not candidates:
+                candidates = deduplicate_candidates(candidates + scanned_candidates)
+                generation_method = "pdf-ocr"
+
+    if args.apply and not any(item.category not in SHARED_COMPONENT_CATEGORIES for item in candidates):
+        raise GenerationError("未识别到可生成的项目标题，请检查 PDF 的清晰度和项目说明。已保留现有组件。")
+
+    image_paths_by_page = None
+    if args.apply:
+        if generation_method == "pdf-ocr" and digest and pdftoppm:
+            image_paths_by_page = stage_ocr_covers(args.product, source_pdf, candidates, digest, pdftoppm)
+        else:
+            image_paths_by_page = extract_component_images(args.product, source_pdf, len(pages))
     image_overrides = load_image_overrides()
-    draft = build_draft(args.product, source_pdf, pages, candidates, image_paths_by_page, image_overrides)
+    draft = build_draft(
+        args.product, source_pdf, pages, candidates, image_paths_by_page, image_overrides,
+        generation_method=generation_method,
+    )
     output = (args.output or DRAFTS_DIR / f"{args.product}.json").expanduser()
     output.parent.mkdir(parents=True, exist_ok=True)
     output.write_text(json.dumps(draft, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
@@ -717,7 +846,10 @@ def main() -> int:
 if __name__ == "__main__":
     try:
         raise SystemExit(main())
+    except (GenerationError, OcrError) as error:
+        print(error, file=sys.stderr)
+        raise SystemExit(1) from None
     except subprocess.CalledProcessError as error:
         detail = error.stderr.decode("utf-8", errors="replace").strip()
-        print(f"pdftotext 执行失败：{detail}", file=sys.stderr)
+        print(f"产品文件处理失败：{detail}", file=sys.stderr)
         raise SystemExit(error.returncode or 1)

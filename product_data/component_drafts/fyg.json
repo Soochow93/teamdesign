@@ -1,0 +1,453 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-01",
+  "product": {
+    "key": "fyg",
+    "name": "浮云谷",
+    "destination_id": "dest_fyg"
+  },
+  "source_pdf": "productlibrary/浮云谷景区简介4.13.pdf",
+  "source_page_count": 22,
+  "generation_method": "reviewed-image-pdf",
+  "needs_review": true,
+  "review_notes": [
+    "生成结果是候选组件草稿，需要人工确认组件边界、分类和描述。",
+    "项目来源内容不会自动并入产品库组件。"
+  ],
+  "components": [
+    {
+      "id": "comp_generated_fyg_item_5d1e7e9e5c",
+      "name": "浮云谷休闲乐园",
+      "destination_id": "dest_fyg",
+      "destination_ids": [
+        "dest_fyg"
+      ],
+      "category": "scenic_experience",
+      "category_label": "景区",
+      "description": "位于安吉天子湖镇安澜湖旅游度假区，结合亲水游乐、户外休闲与景观体验。",
+      "source_scope": "product_library",
+      "source_pdf": "productlibrary/浮云谷景区简介4.13.pdf",
+      "source_pages": [
+        2
+      ],
+      "status": "draft",
+      "relation_label": "产品库",
+      "generation_method": "reviewed-image-pdf",
+      "needs_review": false,
+      "review_confidence": "high",
+      "combination": {
+        "randomizable": true,
+        "requires_confirmation": [],
+        "incompatible_with": [],
+        "notes": "生成草稿，发布前请人工确认名称、分类和描述。"
+      },
+      "image_candidates": [
+        "assets/components/pages/fyg/page-02-01.jpg"
+      ],
+      "image": "assets/components/pages/fyg/page-02-01.jpg"
+    },
+    {
+      "id": "comp_generated_fyg_item_bf9915be9e",
+      "name": "世纪漂流",
+      "destination_id": "dest_fyg",
+      "destination_ids": [
+        "dest_fyg"
+      ],
+      "category": "activity",
+      "category_label": "活动",
+      "description": "浮云谷的山地漂流线路。产品介绍标注全程约 2300 米，沿途设有不同主题的漂流场景。",
+      "source_scope": "product_library",
+      "source_pdf": "productlibrary/浮云谷景区简介4.13.pdf",
+      "source_pages": [
+        6
+      ],
+      "status": "draft",
+      "relation_label": "产品库",
+      "generation_method": "reviewed-image-pdf",
+      "needs_review": false,
+      "review_confidence": "high",
+      "combination": {
+        "randomizable": true,
+        "requires_confirmation": [],
+        "incompatible_with": [],
+        "notes": "生成草稿，发布前请人工确认名称、分类和描述。"
+      },
+      "image_candidates": [
+        "assets/components/pages/fyg/page-06-01.jpg"
+      ],
+      "image": "assets/components/pages/fyg/page-06-01.jpg"
+    },
+    {
+      "id": "comp_generated_fyg_item_b883b448d2",
+      "name": "坞里海湾",
+      "destination_id": "dest_fyg",
+      "destination_ids": [
+        "dest_fyg"
+      ],
+      "category": "scenic_experience",
+      "category_label": "景区",
+      "description": "亲水游乐区，设有造浪池、儿童漂流区、飞瀑漂流和螺旋滑梯。",
+      "source_scope": "product_library",
+      "source_pdf": "productlibrary/浮云谷景区简介4.13.pdf",
+      "source_pages": [
+        7
+      ],
+      "status": "draft",
+      "relation_label": "产品库",
+      "generation_method": "reviewed-image-pdf",
+      "needs_review": false,
+      "review_confidence": "high",
+      "combination": {
+        "randomizable": true,
+        "requires_confirmation": [],
+        "incompatible_with": [],
+        "notes": "生成草稿，发布前请人工确认名称、分类和描述。"
+      },
+      "image_candidates": [
+        "assets/components/pages/fyg/page-07-01.jpg"
+      ],
+      "image": "assets/components/pages/fyg/page-07-01.jpg"
+    },
+    {
+      "id": "comp_generated_fyg_item_fe0f1971d8",
+      "name": "拾光河谷",
+      "destination_id": "dest_fyg",
+      "destination_ids": [
+        "dest_fyg"
+      ],
+      "category": "scenic_experience",
+      "category_label": "景区",
+      "description": "汇集多种游乐设施和互动体验，可按开放情况选择游玩项目。",
+      "source_scope": "product_library",
+      "source_pdf": "productlibrary/浮云谷景区简介4.13.pdf",
+      "source_pages": [
+        9
+      ],
+      "status": "draft",
+      "relation_label": "产品库",
+      "generation_method": "reviewed-image-pdf",
+      "needs_review": false,
+      "review_confidence": "high",
+      "combination": {
+        "randomizable": true,
+        "requires_confirmation": [],
+        "incompatible_with": [],
+        "notes": "生成草稿，发布前请人工确认名称、分类和描述。"
+      },
+      "image_candidates": [
+        "assets/components/pages/fyg/page-09-01.jpg"
+      ],
+      "image": "assets/components/pages/fyg/page-09-01.jpg"
+    },
+    {
+      "id": "comp_generated_fyg_item_eb373aefd2",
+      "name": "主题餐厅",
+      "destination_id": "dest_fyg",
+      "destination_ids": [
+        "dest_fyg"
+      ],
+      "category": "meal",
+      "category_label": "餐饮",
+      "description": "园区内的景观餐厅，从用餐区可以欣赏园区景色。",
+      "source_scope": "product_library",
+      "source_pdf": "productlibrary/浮云谷景区简介4.13.pdf",
+      "source_pages": [
+        10
+      ],
+      "status": "draft",
+      "relation_label": "产品库",
+      "generation_method": "reviewed-image-pdf",
+      "needs_review": false,
+      "review_confidence": "high",
+      "combination": {
+        "randomizable": true,
+        "requires_confirmation": [],
+        "incompatible_with": [],
+        "notes": "生成草稿，发布前请人工确认名称、分类和描述。"
+      },
+      "image_candidates": [
+        "assets/components/pages/fyg/page-10-01.jpg"
+      ],
+      "image": "assets/components/pages/fyg/page-10-01.jpg"
+    },
+    {
+      "id": "comp_generated_fyg_item_8a4af48a78",
+      "name": "海的尽头",
+      "destination_id": "dest_fyg",
+      "destination_ids": [
+        "dest_fyg"
+      ],
+      "category": "scenic_experience",
+      "category_label": "景区",
+      "description": "园区内的开阔草坪景观，可用于休闲游览和活动布置。",
+      "source_scope": "product_library",
+      "source_pdf": "productlibrary/浮云谷景区简介4.13.pdf",
+      "source_pages": [
+        11
+      ],
+      "status": "draft",
+      "relation_label": "产品库",
+      "generation_method": "reviewed-image-pdf",
+      "needs_review": false,
+      "review_confidence": "high",
+      "combination": {
+        "randomizable": true,
+        "requires_confirmation": [],
+        "incompatible_with": [],
+        "notes": "生成草稿，发布前请人工确认名称、分类和描述。"
+      },
+      "image_candidates": [
+        "assets/components/pages/fyg/page-11-01.jpg"
+      ],
+      "image": "assets/components/pages/fyg/page-11-01.jpg"
+    },
+    {
+      "id": "comp_generated_fyg_item_326f50c200",
+      "name": "安澜印象",
+      "destination_id": "dest_fyg",
+      "destination_ids": [
+        "dest_fyg"
+      ],
+      "category": "scenic_experience",
+      "category_label": "景区",
+      "description": "园区内的商业与休闲空间，产品介绍展示了餐饮及休闲业态。",
+      "source_scope": "product_library",
+      "source_pdf": "productlibrary/浮云谷景区简介4.13.pdf",
+      "source_pages": [
+        13
+      ],
+      "status": "draft",
+      "relation_label": "产品库",
+      "generation_method": "reviewed-image-pdf",
+      "needs_review": false,
+      "review_confidence": "high",
+      "combination": {
+        "randomizable": true,
+        "requires_confirmation": [],
+        "incompatible_with": [],
+        "notes": "生成草稿，发布前请人工确认名称、分类和描述。"
+      },
+      "image_candidates": [
+        "assets/components/pages/fyg/page-13-01.jpg"
+      ],
+      "image": "assets/components/pages/fyg/page-13-01.jpg"
+    },
+    {
+      "id": "comp_generated_fyg_item_93e19f12ac",
+      "name": "营地公园",
+      "destination_id": "dest_fyg",
+      "destination_ids": [
+        "dest_fyg"
+      ],
+      "category": "bbq_camp",
+      "category_label": "营地 / 烧烤",
+      "description": "以露营为主题的户外营地，设有露营地、林间休闲草坪和轻食服务空间。",
+      "source_scope": "product_library",
+      "source_pdf": "productlibrary/浮云谷景区简介4.13.pdf",
+      "source_pages": [
+        14
+      ],
+      "status": "draft",
+      "relation_label": "产品库",
+      "generation_method": "reviewed-image-pdf",
+      "needs_review": false,
+      "review_confidence": "high",
+      "combination": {
+        "randomizable": true,
+        "requires_confirmation": [],
+        "incompatible_with": [],
+        "notes": "生成草稿，发布前请人工确认名称、分类和描述。"
+      },
+      "image_candidates": [
+        "assets/components/pages/fyg/page-14-01.jpg"
+      ],
+      "image": "assets/components/pages/fyg/page-14-01.jpg"
+    },
+    {
+      "id": "comp_generated_fyg_item_596e21c97c",
+      "name": "水上运动俱乐部",
+      "destination_id": "dest_fyg",
+      "destination_ids": [
+        "dest_fyg"
+      ],
+      "category": "activity",
+      "category_label": "活动",
+      "description": "园区水上体验场地，产品介绍展示了水上板类等运动体验。",
+      "source_scope": "product_library",
+      "source_pdf": "productlibrary/浮云谷景区简介4.13.pdf",
+      "source_pages": [
+        15
+      ],
+      "status": "draft",
+      "relation_label": "产品库",
+      "generation_method": "reviewed-image-pdf",
+      "needs_review": false,
+      "review_confidence": "high",
+      "combination": {
+        "randomizable": true,
+        "requires_confirmation": [],
+        "incompatible_with": [],
+        "notes": "生成草稿，发布前请人工确认名称、分类和描述。"
+      },
+      "image_candidates": [
+        "assets/components/pages/fyg/page-15-01.jpg"
+      ],
+      "image": "assets/components/pages/fyg/page-15-01.jpg"
+    },
+    {
+      "id": "comp_generated_fyg_item_59f466382f",
+      "name": "爱的礼堂",
+      "destination_id": "dest_fyg",
+      "destination_ids": [
+        "dest_fyg"
+      ],
+      "category": "scenic_experience",
+      "category_label": "景区",
+      "description": "临水礼堂，产品介绍将其定位为仪式与纪念活动空间。",
+      "source_scope": "product_library",
+      "source_pdf": "productlibrary/浮云谷景区简介4.13.pdf",
+      "source_pages": [
+        17
+      ],
+      "status": "draft",
+      "relation_label": "产品库",
+      "generation_method": "reviewed-image-pdf",
+      "needs_review": false,
+      "review_confidence": "high",
+      "combination": {
+        "randomizable": true,
+        "requires_confirmation": [],
+        "incompatible_with": [],
+        "notes": "生成草稿，发布前请人工确认名称、分类和描述。"
+      },
+      "image_candidates": [
+        "assets/components/pages/fyg/page-17-01.jpg"
+      ],
+      "image": "assets/components/pages/fyg/page-17-01.jpg"
+    },
+    {
+      "id": "comp_generated_fyg_item_bf9b034c18",
+      "name": "星空艺术馆",
+      "destination_id": "dest_fyg",
+      "destination_ids": [
+        "dest_fyg"
+      ],
+      "category": "scenic_experience",
+      "category_label": "景区",
+      "description": "位于山间的艺术空间，可作为景观游览和艺术体验点。",
+      "source_scope": "product_library",
+      "source_pdf": "productlibrary/浮云谷景区简介4.13.pdf",
+      "source_pages": [
+        18
+      ],
+      "status": "draft",
+      "relation_label": "产品库",
+      "generation_method": "reviewed-image-pdf",
+      "needs_review": false,
+      "review_confidence": "high",
+      "combination": {
+        "randomizable": true,
+        "requires_confirmation": [],
+        "incompatible_with": [],
+        "notes": "生成草稿，发布前请人工确认名称、分类和描述。"
+      },
+      "image_candidates": [
+        "assets/components/pages/fyg/page-18-01.jpg"
+      ],
+      "image": "assets/components/pages/fyg/page-18-01.jpg"
+    },
+    {
+      "id": "comp_generated_fyg_item_8573e94244",
+      "name": "安鲵之家",
+      "destination_id": "dest_fyg",
+      "destination_ids": [
+        "dest_fyg"
+      ],
+      "category": "meal",
+      "category_label": "餐饮",
+      "description": "产品介绍将这处白色山房定位为溶洞主题餐厅。",
+      "source_scope": "product_library",
+      "source_pdf": "productlibrary/浮云谷景区简介4.13.pdf",
+      "source_pages": [
+        19
+      ],
+      "status": "draft",
+      "relation_label": "产品库",
+      "generation_method": "reviewed-image-pdf",
+      "needs_review": false,
+      "review_confidence": "high",
+      "combination": {
+        "randomizable": true,
+        "requires_confirmation": [],
+        "incompatible_with": [],
+        "notes": "生成草稿，发布前请人工确认名称、分类和描述。"
+      },
+      "image_candidates": [
+        "assets/components/pages/fyg/page-19-01.jpg"
+      ],
+      "image": "assets/components/pages/fyg/page-19-01.jpg"
+    },
+    {
+      "id": "comp_generated_fyg_item_0e3e6e36ac",
+      "name": "隐湖上",
+      "destination_id": "dest_fyg",
+      "destination_ids": [
+        "dest_fyg"
+      ],
+      "category": "scenic_experience",
+      "category_label": "景区",
+      "description": "依湖而建的休闲空间，可欣赏湖景与周边建筑景观。",
+      "source_scope": "product_library",
+      "source_pdf": "productlibrary/浮云谷景区简介4.13.pdf",
+      "source_pages": [
+        20
+      ],
+      "status": "draft",
+      "relation_label": "产品库",
+      "generation_method": "reviewed-image-pdf",
+      "needs_review": false,
+      "review_confidence": "high",
+      "combination": {
+        "randomizable": true,
+        "requires_confirmation": [],
+        "incompatible_with": [],
+        "notes": "生成草稿，发布前请人工确认名称、分类和描述。"
+      },
+      "image_candidates": [
+        "assets/components/pages/fyg/page-20-01.jpg"
+      ],
+      "image": "assets/components/pages/fyg/page-20-01.jpg"
+    },
+    {
+      "id": "comp_generated_fyg_item_503440e717",
+      "name": "雲尚山房",
+      "destination_id": "dest_fyg",
+      "destination_ids": [
+        "dest_fyg"
+      ],
+      "category": "scenic_experience",
+      "category_label": "景区",
+      "description": "湖畔山房建筑，产品介绍以建筑、山水与四季景观为特色。",
+      "source_scope": "product_library",
+      "source_pdf": "productlibrary/浮云谷景区简介4.13.pdf",
+      "source_pages": [
+        21
+      ],
+      "status": "draft",
+      "relation_label": "产品库",
+      "generation_method": "reviewed-image-pdf",
+      "needs_review": false,
+      "review_confidence": "high",
+      "combination": {
+        "randomizable": true,
+        "requires_confirmation": [],
+        "incompatible_with": [],
+        "notes": "生成草稿，发布前请人工确认名称、分类和描述。"
+      },
+      "image_candidates": [
+        "assets/components/pages/fyg/page-21-01.jpg"
+      ],
+      "image": "assets/components/pages/fyg/page-21-01.jpg"
+    }
+  ]
+}

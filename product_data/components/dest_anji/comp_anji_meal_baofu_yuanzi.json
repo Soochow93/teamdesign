@@ -23,12 +23,6 @@
   ],
   "used_in_projects": [],
   "image_candidates": [
-    "assets/components/pages/anji/page-27-01.jpg",
-    "assets/components/pages/anji/page-27-02.jpg",
-    "assets/components/pages/anji/page-27-03.jpg",
-    "assets/components/pages/anji/page-27-04.jpg",
-    "assets/components/pages/anji/page-27-05.jpg",
-    "assets/components/pages/anji/page-27-06.jpg",
     "assets/components/pages/anji/page-28-01.jpg",
     "assets/components/pages/anji/page-28-02.jpg",
     "assets/components/pages/anji/page-28-03.jpg",
@@ -36,5 +30,5 @@
     "assets/components/pages/anji/page-28-05.jpg",
     "assets/components/pages/anji/page-28-06.jpg"
   ],
-  "image": "assets/components/pages/anji/page-27-01.jpg"
+  "image": "assets/components/pages/anji/page-28-01.jpg"
 }

@@ -1,0 +1,31 @@
+{
+  "id": "comp_generated_fyg_item_93e19f12ac",
+  "name": "营地公园",
+  "destination_id": "dest_fyg",
+  "destination_ids": [
+    "dest_fyg"
+  ],
+  "category": "bbq_camp",
+  "category_label": "营地 / 烧烤",
+  "description": "以露营为主题的户外营地，设有露营地、林间休闲草坪和轻食服务空间。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/浮云谷景区简介4.13.pdf",
+  "source_pages": [
+    14
+  ],
+  "status": "active",
+  "relation_label": "产品库",
+  "generation_method": "reviewed-image-pdf",
+  "needs_review": false,
+  "review_confidence": "high",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": "生成草稿，发布前请人工确认名称、分类和描述。"
+  },
+  "image_candidates": [
+    "assets/components/pages/fyg/page-14-01.jpg"
+  ],
+  "image": "assets/components/pages/fyg/page-14-01.jpg"
+}

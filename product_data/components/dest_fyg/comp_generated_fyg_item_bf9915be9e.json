@@ -1,0 +1,31 @@
+{
+  "id": "comp_generated_fyg_item_bf9915be9e",
+  "name": "世纪漂流",
+  "destination_id": "dest_fyg",
+  "destination_ids": [
+    "dest_fyg"
+  ],
+  "category": "activity",
+  "category_label": "活动",
+  "description": "浮云谷的山地漂流线路。产品介绍标注全程约 2300 米，沿途设有不同主题的漂流场景。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/浮云谷景区简介4.13.pdf",
+  "source_pages": [
+    6
+  ],
+  "status": "active",
+  "relation_label": "产品库",
+  "generation_method": "reviewed-image-pdf",
+  "needs_review": false,
+  "review_confidence": "high",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": "生成草稿，发布前请人工确认名称、分类和描述。"
+  },
+  "image_candidates": [
+    "assets/components/pages/fyg/page-06-01.jpg"
+  ],
+  "image": "assets/components/pages/fyg/page-06-01.jpg"
+}

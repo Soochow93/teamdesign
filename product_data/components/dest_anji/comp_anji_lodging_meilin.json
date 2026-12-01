@@ -8,6 +8,7 @@
   "source_pdf": "productlibrary/安吉产品介绍.pdf",
   "source_pages": [
     20,
+    21,
     23
   ],
   "status": "active",
@@ -22,18 +23,12 @@
   "opening_year": 2015,
   "used_in_projects": [],
   "image_candidates": [
-    "assets/components/pages/anji/page-20-01.jpg",
-    "assets/components/pages/anji/page-20-02.jpg",
-    "assets/components/pages/anji/page-20-03.jpg",
-    "assets/components/pages/anji/page-20-04.jpg",
-    "assets/components/pages/anji/page-20-05.jpg",
-    "assets/components/pages/anji/page-20-06.jpg",
-    "assets/components/pages/anji/page-23-01.jpg",
-    "assets/components/pages/anji/page-23-02.jpg",
-    "assets/components/pages/anji/page-23-03.jpg",
-    "assets/components/pages/anji/page-23-04.jpg",
-    "assets/components/pages/anji/page-23-05.jpg",
-    "assets/components/pages/anji/page-23-06.jpg"
+    "assets/components/pages/anji/page-21-01.jpg",
+    "assets/components/pages/anji/page-21-02.jpg",
+    "assets/components/pages/anji/page-21-03.jpg",
+    "assets/components/pages/anji/page-21-04.jpg",
+    "assets/components/pages/anji/page-21-05.jpg",
+    "assets/components/pages/anji/page-21-06.jpg"
   ],
-  "image": "assets/components/pages/anji/page-20-01.jpg"
+  "image": "assets/components/pages/anji/page-21-01.jpg"
 }

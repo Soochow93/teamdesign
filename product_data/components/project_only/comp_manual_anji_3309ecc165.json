@@ -1,0 +1,28 @@
+{
+  "id": "comp_manual_anji_3309ecc165",
+  "name": "篝火晚会",
+  "destination_id": "dest_anji",
+  "destination_ids": [
+    "dest_anji"
+  ],
+  "category": "team_building_activity",
+  "category_label": "团建活动",
+  "description": "含篝火一堆、教练、音响和话筒，带玩游戏约1小时，内容可按现场氛围调整。",
+  "source_scope": "manual",
+  "source_pdf": "",
+  "source_pages": [],
+  "status": "active",
+  "relation_label": "人工维护",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": ""
+  },
+  "used_in_projects": [],
+  "image": "assets/components/covers/comp_manual_anji_3309ecc165-13a9f12a0641c15b-1.png",
+  "image_candidates": [
+    "assets/components/covers/comp_manual_anji_3309ecc165-13a9f12a0641c15b-1.png",
+    "assets/components/covers/comp_manual_anji_3309ecc165-13a9f12a0641c15b-2.png"
+  ]
+}

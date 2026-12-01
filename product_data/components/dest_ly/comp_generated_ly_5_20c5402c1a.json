@@ -1,0 +1,36 @@
+{
+  "id": "comp_generated_ly_5_20c5402c1a",
+  "name": "溧阳涵田度假村（5钻）",
+  "destination_id": "dest_ly",
+  "destination_ids": [
+    "dest_ly"
+  ],
+  "category": "lodging",
+  "category_label": "住宿",
+  "description": "位于天目湖畔涵田度假区内，2021年装修，517间客房，配套会议室、ktv、棋牌室、涵田半山温泉。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/溧阳产品介绍.pdf",
+  "source_pages": [
+    7
+  ],
+  "status": "active",
+  "relation_label": "产品库",
+  "generation_method": "pdftotext-heading-heuristic",
+  "needs_review": false,
+  "review_confidence": "high",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": "生成草稿，发布前请人工确认名称、分类和描述。"
+  },
+  "image_candidates": [
+    "assets/components/pages/ly/page-07-01.jpg",
+    "assets/components/pages/ly/page-07-02.jpg",
+    "assets/components/pages/ly/page-07-03.jpg",
+    "assets/components/pages/ly/page-07-04.jpg",
+    "assets/components/pages/ly/page-07-05.jpg",
+    "assets/components/pages/ly/page-07-06.jpg"
+  ],
+  "image": "assets/components/pages/ly/page-07-01.jpg"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "comp_generated_ly_item_6423b8d589",
+  "name": "南山竹海",
+  "destination_id": "dest_ly",
+  "destination_ids": [
+    "dest_ly"
+  ],
+  "category": "scenic_experience",
+  "category_label": "景区",
+  "description": "万亩翠竹、清澈湖水、清新空气，被誉为“华东第一竹海”。乘小火车入园，地面缆车往返游览熊猫 馆、在鸡鸣村看舞狮表演；也可以坐架空索道吴越第一峰，苏浙皖3省交界，海拔508米，观吴越风 光。",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/溧阳产品介绍.pdf",
+  "source_pages": [
+    1
+  ],
+  "status": "active",
+  "relation_label": "产品库",
+  "generation_method": "pdftotext-heading-heuristic",
+  "needs_review": true,
+  "review_confidence": "low",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": "生成草稿，发布前请人工确认名称、分类和描述。"
+  },
+  "image_candidates": [
+    "assets/components/pages/ly/page-01-01.jpg",
+    "assets/components/pages/ly/page-01-02.jpg",
+    "assets/components/pages/ly/page-01-03.jpg",
+    "assets/components/pages/ly/page-01-04.jpg",
+    "assets/components/pages/ly/page-01-05.jpg",
+    "assets/components/pages/ly/page-01-06.jpg"
+  ],
+  "image": "assets/components/pages/ly/page-01-01.jpg"
+}

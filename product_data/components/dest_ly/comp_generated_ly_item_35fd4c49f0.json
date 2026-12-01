@@ -1,0 +1,36 @@
+{
+  "id": "comp_generated_ly_item_35fd4c49f0",
+  "name": "涵田半山温泉",
+  "destination_id": "dest_ly",
+  "destination_ids": [
+    "dest_ly"
+  ],
+  "category": "wellness",
+  "category_label": "温泉 / 康养",
+  "description": "涵田半山温泉位于天目湖畔的涵田度假区，是华东地区知名的高端温泉度假胜地。一共有四十多个室外 泡池，部分泡池直接俯瞰天目湖，配套天目湖涵田度假村、SPA、健身房、棋牌室、KTV等，温泉区内 有休息厅，提供茶饮、小食。 窑湖小镇 窑湖小镇是由乌镇创始人陈向宏团队打造的主题乐园式度假小镇，主打\"山里的小镇，小镇里的乐园\"的 概念。核心亮点 1.乘云上小火车游览小镇，6.2公里环线穿越竹林、茶田与湖泊（约50分钟） 2.陶文化沉浸体验，宜兴是\"陶都\"，小镇把紫砂文化拆解成可触摸的体验 3.白天有各种表演，如果夜游还有水秀、烟花秀 Tips：窑湖小镇位于宜兴，但是距离溧阳非常近，天目湖-南山竹海约26分钟车程，天目湖-窑湖小镇约 34分钟车程。所以溧阳行程中也可以安排窑湖小镇哦～",
+  "source_scope": "product_library",
+  "source_pdf": "productlibrary/溧阳产品介绍.pdf",
+  "source_pages": [
+    2
+  ],
+  "status": "active",
+  "relation_label": "产品库",
+  "generation_method": "pdftotext-heading-heuristic",
+  "needs_review": true,
+  "review_confidence": "medium",
+  "combination": {
+    "randomizable": true,
+    "requires_confirmation": [],
+    "incompatible_with": [],
+    "notes": "生成草稿，发布前请人工确认名称、分类和描述。"
+  },
+  "image_candidates": [
+    "assets/components/pages/ly/page-02-01.jpg",
+    "assets/components/pages/ly/page-02-02.jpg",
+    "assets/components/pages/ly/page-02-03.jpg",
+    "assets/components/pages/ly/page-02-04.jpg",
+    "assets/components/pages/ly/page-02-05.jpg",
+    "assets/components/pages/ly/page-02-06.jpg"
+  ],
+  "image": "assets/components/pages/ly/page-02-01.jpg"
+}
