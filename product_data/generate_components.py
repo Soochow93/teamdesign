@@ -463,62 +463,65 @@ def find_pdfimages() -> str | None:
     return None
 
 
-def extract_component_images(product_key: str, source_pdf: Path, page_count: int) -> dict[int, list[str]]:
-    """Extract the landscape JPEGs embedded in each PDF page for component covers."""
+def extract_component_images(
+    product_key: str, source_pdf: Path, page_count: int, *, version: str | None = None
+) -> dict[int, list[str]]:
+    """Save embedded images in PDF extraction order, numbered within each page."""
     executable = find_pdfimages()
     asset_dir = COMPONENT_IMAGE_DIR / product_key
-    existing: dict[int, list[str]] = {}
-    for page_number in range(1, page_count + 1):
-        paths = sorted(asset_dir.glob(f"page-{page_number:02d}-*.jpg"))
-        if paths:
-            existing[page_number] = [
-                path.relative_to(DEMO_DIR).as_posix() for path in paths
-            ]
+    if version:
+        asset_dir /= f"ocr-{version[:16]}"
+    image_name = re.compile(r"page-(\d+)-(\d+)\.(?:jpg|png)")
+    existing: dict[int, list[Path]] = {}
+    for path in asset_dir.glob("page-*-*.*"):
+        match = image_name.fullmatch(path.name)
+        if match and 1 <= int(match[1]) <= page_count:
+            existing.setdefault(int(match[1]), []).append(path)
     if not executable:
-        return existing
+        for paths in existing.values():
+            paths.sort(key=lambda path: int(path.stem.rsplit("-", 1)[1]))
+        return {
+            page: [path.relative_to(DEMO_DIR).as_posix() for path in paths]
+            for page, paths in existing.items()
+        }
 
-    asset_dir.mkdir(parents=True, exist_ok=True)
-    extracted_images: dict[int, list[Path]] = {}
+    inventory = subprocess.run(
+        [executable, "-list", str(source_pdf)], check=True, capture_output=True, text=True
+    ).stdout
+    # Transparency masks are reported as separate entries alongside their images.
+    image_entries = re.findall(r"^\s*(\d+)\s+(\d+)\s+(?:image|stencil)\s", inventory, re.MULTILINE)
+    image_keys = [(int(page), int(number)) for page, number in image_entries]
+    if not image_keys:
+        return {}
+
+    image_paths_by_page: dict[int, list[str]] = {}
     with tempfile.TemporaryDirectory(prefix=f"component-images-{product_key}-") as temporary_dir:
-        temporary_path = Path(temporary_dir)
-        for page_number in range(1, page_count + 1):
-            page_temporary_path = temporary_path / f"page-{page_number:02d}"
-            page_temporary_path.mkdir()
-            prefix = page_temporary_path / "image"
-            subprocess.run(
-                [
-                    executable,
-                    "-j",
-                    "-f",
-                    str(page_number),
-                    "-l",
-                    str(page_number),
-                    str(source_pdf),
-                    str(prefix),
-                ],
-                check=True,
-                capture_output=True,
-            )
-            source_images = sorted(
-                path
-                for path in page_temporary_path.glob("image-*")
-                if path.suffix.lower() in {".jpg", ".jpeg"}
-            )[:6]
-            if source_images:
-                extracted_images[page_number] = source_images
-        if not extracted_images:
-            return existing
+        prefix = Path(temporary_dir) / "image"
+        subprocess.run(
+            [executable, "-j", "-png", "-p", str(source_pdf), str(prefix)],
+            check=True,
+            capture_output=True,
+        )
+        extracted = {}
+        for path in prefix.parent.iterdir():
+            match = re.fullmatch(r"image-(\d+)-(\d+)\.(jpg|png)", path.name)
+            if match:
+                extracted[int(match[1]), int(match[2])] = path
 
-        image_paths_by_page: dict[int, list[str]] = {}
-        for page_number, source_images in extracted_images.items():
-            for old_image in asset_dir.glob(f"page-{page_number:02d}-*.jpg"):
-                old_image.unlink()
-            page_paths: list[str] = []
-            for image_number, source_image in enumerate(source_images, 1):
-                target = asset_dir / f"page-{page_number:02d}-{image_number:02d}.jpg"
-                copy_file_atomic(source_image, target)
-                page_paths.append(target.relative_to(DEMO_DIR).as_posix())
-            image_paths_by_page[page_number] = page_paths
+        if any(key not in extracted for key in image_keys):
+            raise GenerationError("产品文件的部分图片未能提取，请检查文件后重试。")
+        for page, image_number in image_keys:
+            source_image = extracted[page, image_number]
+            page_paths = image_paths_by_page.setdefault(page, [])
+            target = asset_dir / f"page-{page:02d}-{len(page_paths) + 1:02d}{source_image.suffix}"
+            copy_file_atomic(source_image, target)
+            page_paths.append(target.relative_to(DEMO_DIR).as_posix())
+
+    for page, page_paths in image_paths_by_page.items():
+        current_paths = set(page_paths)
+        for old_image in existing.get(page, []):
+            if old_image.relative_to(DEMO_DIR).as_posix() not in current_paths:
+                old_image.unlink(missing_ok=True)
     return image_paths_by_page
 
 
@@ -813,10 +816,11 @@ def main() -> int:
 
     image_paths_by_page = None
     if args.apply:
-        if generation_method == "pdf-ocr" and digest and pdftoppm:
-            image_paths_by_page = stage_ocr_covers(args.product, source_pdf, candidates, digest, pdftoppm)
-        else:
-            image_paths_by_page = extract_component_images(args.product, source_pdf, len(pages))
+        ocr_version = digest if generation_method == "pdf-ocr" else None
+        image_paths_by_page = extract_component_images(args.product, source_pdf, len(pages), version=ocr_version)
+        if ocr_version and pdftoppm:
+            missing_covers = [candidate for candidate in candidates if candidate.page not in image_paths_by_page]
+            image_paths_by_page.update(stage_ocr_covers(args.product, source_pdf, missing_covers, ocr_version, pdftoppm))
     image_overrides = load_image_overrides()
     draft = build_draft(
         args.product, source_pdf, pages, candidates, image_paths_by_page, image_overrides,
